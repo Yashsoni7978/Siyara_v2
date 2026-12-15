@@ -52,25 +52,65 @@ const nextConfig = {
         destination: '/industries',
         permanent: true,
       },
-      // 3. Four approved consolidation redirects (Task 3)
+      // 3. Approved consolidation & GSC 404 recovery redirects
       {
-        source: '/insights/seo-geo-search-visibility-prepare-for-ai-search',
-        destination: '/insights/how-to-rank-chatgpt-perplexity-india',
+        source: '/insights/how-to-choose-digital-architecture-studio-rajasthan',
+        destination: '/insights/how-to-choose-a-web-design-agency-in-jaipur',
         permanent: true,
       },
       {
-        source: '/insights/what-makes-a-high-performing-website',
-        destination: '/insights/why-your-jaipur-business-needs-a-professional-website-in-2026',
+        source: '/insights/clinic-hospital-website-design-jaipur',
+        destination: '/insights/clinic-hospital-website-design-local-seo-jaipur',
+        permanent: true,
+      },
+      {
+        source: '/insights/real-estate-website-development-jaipur-rera',
+        destination: '/insights/real-estate-website-design-jaipur-lead-generation',
+        permanent: true,
+      },
+      {
+        source: '/insights/how-to-rank-chatgpt-perplexity-india',
+        destination: '/insights/how-to-rank-in-chatgpt-google-ai-overviews-india',
+        permanent: true,
+      },
+      {
+        source: '/pricing',
+        destination: '/insights/website-cost-jaipur',
+        permanent: true,
+      },
+      {
+        source: '/industries/realestate',
+        destination: '/industries/real-estate',
+        permanent: true,
+      },
+      {
+        source: '/industries/automotive',
+        destination: '/industries',
+        permanent: true,
+      },
+      {
+        source: '/services/google-business',
+        destination: '/services/seo-services',
+        permanent: true,
+      },
+      {
+        source: '/insights/why-businesses-collect-data-but-struggle-to-use-it',
+        destination: '/insights',
         permanent: true,
       },
       {
         source: '/insights/what-is-digital-architecture',
-        destination: '/about',
+        destination: '/services/web-design-development',
         permanent: true,
       },
       {
-        source: '/insights/how-to-choose-digital-architecture-studio-rajasthan',
-        destination: '/insights/how-to-choose-a-web-design-agency-in-jaipur',
+        source: '/insights/how-ai-automation-changing-modern-business',
+        destination: '/services',
+        permanent: true,
+      },
+      {
+        source: '/insights/business-automation-where-to-start',
+        destination: '/services',
         permanent: true,
       },
       // 4. Portfolio and service legacy aliases
@@ -130,6 +170,11 @@ const nextConfig = {
         permanent: true,
       },
       // 5. /blog -> /insights Canonical Unification
+      {
+        source: '/blog/what-is-digital-architecture',
+        destination: '/services/web-design-development',
+        permanent: true,
+      },
       {
         source: '/blog',
         destination: '/insights',

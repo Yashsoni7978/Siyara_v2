@@ -19,6 +19,9 @@ export const APPROVED_INDEXABLE_ARTICLES = new Set([
   'clinic-hospital-website-design-local-seo-jaipur',
   'how-to-rank-in-chatgpt-google-ai-overviews-india',
   'when-to-redesign-business-website-seo-checklist',
+  'what-makes-a-high-performing-website',
+  'nextjs-vs-wordpress-seo-core-web-vitals',
+  'coaching-institute-school-website-design-jaipur',
 ]);
 
 export const BLOG_CATEGORIES = [
@@ -1103,6 +1106,7 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-b5",
     "slug": "coaching-institute-school-website-design-jaipur",
+    "approved": true,
     "metaTitle": "Coaching Website Design Jaipur Guide",
     "metaDescription": "Coaching institute and school website design in Jaipur across Gopalpura, Lal Kothi, and Sikar Road with admission portals and lead funnels.",
     "title": "Coaching Institute & School Website Design in Jaipur: Admission Portal & Student Lead Playbook",
@@ -1558,7 +1562,8 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-c2",
     "slug": "nextjs-vs-wordpress-seo-core-web-vitals",
-    "metaTitle": "React vs WordPress SEO & CWV 2026",
+    "approved": true,
+    "metaTitle": "Next.js vs WordPress for SEO (2026)",
     "metaDescription": "React vs WordPress for SEO and Core Web Vitals in 2026: Indian business benchmarks, mobile LCP comparisons, and architectural speed analysis.",
     "title": "Modern React Frameworks vs WordPress for SEO & Core Web Vitals: 2026 Benchmarks",
     "category": "Technology",
@@ -1740,6 +1745,7 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-c4",
     "slug": "what-is-digital-architecture",
+    "approved": false,
     "metaTitle": "Integrated Web Systems Guide (2026)",
     "metaDescription": "What is web engineering? Siyara Innovations explains the 8-discipline integrated framework replacing fragmented web development and SEO for Indian brands.",
     "title": "What Are Integrated Web Systems? The Engineering Framework for Indian B2B Brands",
@@ -2713,6 +2719,7 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-original-3",
     "slug": "what-makes-a-high-performing-website",
+    "approved": true,
     "metaTitle": "What Makes a High-Performing Website",
     "metaDescription": "What makes a high-performing website in 2026? Core Web Vitals benchmarks, React edge caching, WhatsApp CRO funnels, and conversion metrics.",
     "title": "What Makes a High-Performing Website? 7 Technical & Commercial Factors in 2026",
