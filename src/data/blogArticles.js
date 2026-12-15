@@ -5,6 +5,20 @@
 export const APPROVED_INDEXABLE_ARTICLES = new Set([
   'how-to-get-more-enquiries-from-your-website',
   'what-is-brand-strategy-framework',
+  'local-seo-guide-jaipur-businesses',
+  'local-seo-jaipur-checklist',
+  'website-cost-jaipur',
+  'seo-services-cost-jaipur',
+  'best-web-design-company-jaipur',
+  'how-to-choose-a-web-design-agency-in-jaipur',
+  'top-technical-seo-agency-jaipur',
+  'why-your-jaipur-business-needs-a-professional-website-in-2026',
+  'website-development-cost-in-india-business-guide',
+  'seo-geo-search-visibility-prepare-for-ai-search',
+  'real-estate-website-design-jaipur-lead-generation',
+  'clinic-hospital-website-design-local-seo-jaipur',
+  'how-to-rank-in-chatgpt-google-ai-overviews-india',
+  'when-to-redesign-business-website-seo-checklist',
 ]);
 
 export const BLOG_CATEGORIES = [
@@ -300,8 +314,8 @@ export const BLOG_ARTICLES = [
   {
     "id": "featured-1",
     "slug": "new-digital-growth-strategy-technology",
-    "metaTitle": "AI Search & Digital Strategy India 2026",
-    "metaDescription": "How Siyara Innovations engineers AI-citability, modern React performance, and schema-first content for brands across India and Jaipur to win AI Search and organic search.",
+    "metaTitle": "AI Search & Digital Strategy 2026",
+    "metaDescription": "How Siyara Innovations engineers AI-citability, React performance, and schema-first content for Indian brands to win AI and organic search.",
     "title": "AI Search & Digital Strategy: The 2026 B2B Growth Playbook for India",
     "category": "Search & SEO",
     "excerpt": "Traditional digital silos are collapsing. Winning AI-search citations in India requires an integrated digital platform where strategic positioning, custom web engineering, and search optimization work as a unified machine.",
@@ -566,7 +580,7 @@ export const BLOG_ARTICLES = [
     "id": "art-a4",
     "slug": "ecommerce-website-development-cost-india",
     "metaTitle": "E-Commerce Website Cost India 2026",
-    "metaDescription": "E-commerce website cost in India from tailored project investment for Shopify to tailored project investment for headless modern React. Compare platforms, gateway fees, and scalability benchmarks.",
+    "metaDescription": "E-commerce website cost in India comparing Shopify and headless React builds. Review platform fees, payment gateways, and scalability benchmarks.",
     "title": "E-Commerce Website Development Cost in India (2026): The Complete Business Guide",
     "category": "E-commerce",
     "excerpt": "E-commerce website development cost in India ranges from tailored project investment for Shopify to tailored project investment for custom headless modern React. Compare platforms, gateway fees, and hidden costs.",
@@ -737,7 +751,7 @@ export const BLOG_ARTICLES = [
     "id": "art-b1",
     "slug": "jewellery-website-design-jaipur-johari-bazaar",
     "metaTitle": "Jewellery Website Design Jaipur Guide",
-    "metaDescription": "Jewellery website design in Jaipur for Johari Bazaar and Sitapura exporters. B2B wholesale portals, certified diamond filters, and luxury modern React e-commerce.",
+    "metaDescription": "Jewellery website design in Jaipur for Johari Bazaar and Sitapura exporters: B2B wholesale portals, diamond filters, and luxury React e-commerce.",
     "title": "Jewellery Website Design in Jaipur: Johari Bazaar & Sitapura B2B Export Playbook",
     "category": "Strategy",
     "excerpt": "How Jaipur jewellery houses in Johari Bazaar and Sitapura Gem & Jewellery SEZ build high-performance B2B wholesale portals and luxury direct-to-consumer websites that convert international buyers.",
@@ -1090,7 +1104,7 @@ export const BLOG_ARTICLES = [
     "id": "art-b5",
     "slug": "coaching-institute-school-website-design-jaipur",
     "metaTitle": "Coaching Website Design Jaipur Guide",
-    "metaDescription": "Coaching institute and school website design in Jaipur along Gopalpura Bypass, Lal Kothi, and Sikar Road. Student admission portals, test series, and lead funnels.",
+    "metaDescription": "Coaching institute and school website design in Jaipur across Gopalpura, Lal Kothi, and Sikar Road with admission portals and lead funnels.",
     "title": "Coaching Institute & School Website Design in Jaipur: Admission Portal & Student Lead Playbook",
     "category": "Strategy",
     "excerpt": "How competitive coaching academies (IIT-JEE, NEET, UPSC, RPSC) and private schools in Jaipur engineer high-converting student admission portals, test series, and inquiry funnels.",
@@ -1544,8 +1558,8 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-c2",
     "slug": "nextjs-vs-wordpress-seo-core-web-vitals",
-    "metaTitle": "modern React vs WordPress SEO & CWV 2026",
-    "metaDescription": "modern React vs WordPress for SEO and Core Web Vitals in 2026. Real Indian business benchmark data, mobile LCP comparisons, and architectural speed analysis.",
+    "metaTitle": "React vs WordPress SEO & CWV 2026",
+    "metaDescription": "React vs WordPress for SEO and Core Web Vitals in 2026: Indian business benchmarks, mobile LCP comparisons, and architectural speed analysis.",
     "title": "Modern React Frameworks vs WordPress for SEO & Core Web Vitals: 2026 Benchmarks",
     "category": "Technology",
     "excerpt": "Comprehensive benchmark analysis comparing modern React App Router against WordPress 6.x for Indian B2B websites. Core Web Vitals, server response times, and organic search impact.",
@@ -1726,7 +1740,7 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-c4",
     "slug": "what-is-digital-architecture",
-    "metaTitle": "What Are Integrated Web Systems? (2026)",
+    "metaTitle": "Integrated Web Systems Guide (2026)",
     "metaDescription": "What is web engineering? Siyara Innovations explains the 8-discipline integrated framework replacing fragmented web development and SEO for Indian brands.",
     "title": "What Are Integrated Web Systems? The Engineering Framework for Indian B2B Brands",
     "category": "Strategy",
@@ -1813,7 +1827,7 @@ export const BLOG_ARTICLES = [
     "id": "art-d1",
     "slug": "best-web-design-company-jaipur",
     "metaTitle": "Best Web Design Company Jaipur 2026",
-    "metaDescription": "Best web design company in Jaipur (2026): tech stack, mobile speed, and agency comparison. Compare modern React engineering studios vs legacy WordPress shops.",
+    "metaDescription": "Best web design company in Jaipur (2026): compare tech stacks, mobile speed, and custom React engineering studios vs legacy WordPress agencies.",
     "title": "Best Web Design Company in Jaipur (2026): Tech Stack, Speed & Agency Comparison",
     "category": "Web Development",
     "excerpt": "How to evaluate and choose a qualified web design agency in Jaipur in 2026. Comparing modern modern React engineering studios against legacy WordPress template shops across speed, security, and conversion.",
@@ -1901,7 +1915,7 @@ export const BLOG_ARTICLES = [
     "id": "art-d2",
     "slug": "top-technical-seo-agency-jaipur",
     "metaTitle": "Technical SEO Agency Guide Jaipur",
-    "metaDescription": "How to choose a technical SEO agency in Jaipur (2026): 7 non-negotiable criteria for crawl health, Core Web Vitals, schema architecture, and local rankings.",
+    "metaDescription": "How to choose a technical SEO agency in Jaipur (2026): 7 criteria for crawl health, Core Web Vitals, schema architecture, and local rankings.",
     "title": "How to Choose a Technical SEO Agency in Jaipur (2026): 7 Non-Negotiable Criteria",
     "category": "SEO & AI search optimization",
     "excerpt": "The B2B business owner’s guide to evaluating technical SEO and AI search optimization agencies in Jaipur. How to identify genuine technical search architects and avoid low-quality backlink resellers.",
@@ -2074,7 +2088,7 @@ export const BLOG_ARTICLES = [
     "id": "art-c5",
     "slug": "seo-geo-search-visibility-prepare-for-ai-search",
     "metaTitle": "SEO vs AI Search Technical Guide 2026",
-    "metaDescription": "Traditional SEO vs AI Search (Generative Engine Optimization): 2026 technical comparison and migration guide. Entity citations, robots.txt, and JSON-LD @graph.",
+    "metaDescription": "Traditional SEO vs AI Search (GEO): 2026 technical comparison and migration guide covering entity citations, robots.txt, and JSON-LD @graph.",
     "title": "Traditional SEO vs AI Search: The 2026 Comparison & Technical Migration Guide",
     "category": "Search & SEO",
     "excerpt": "The comprehensive technical comparison between traditional keyword-based SEO and modern Generative Engine Optimization (AI Search). Complete migration guide for Indian B2B companies.",
@@ -2252,7 +2266,7 @@ export const BLOG_ARTICLES = [
     "id": "art-d4",
     "slug": "why-your-jaipur-business-needs-a-professional-website-in-2026",
     "metaTitle": "Why Jaipur Brands Need Website 2026",
-    "metaDescription": "Why your Jaipur business needs a professional website in 2026: 5 commercial realities. Beat template competitors, win trust, and capture high-intent inquiries.",
+    "metaDescription": "Why your Jaipur business needs a professional website in 2026: 5 commercial realities to beat template rivals and capture high-intent leads.",
     "title": "Why Your Jaipur Business Needs a Professional Website in 2026: 5 Commercial Realities",
     "category": "Web Development",
     "excerpt": "The commercial realities facing business owners in Jaipur in 2026. Why an outdated website or social-media-only presence costs your business lakhs in lost revenue every month.",
@@ -2339,7 +2353,7 @@ export const BLOG_ARTICLES = [
     "id": "art-d5",
     "slug": "how-to-choose-a-web-design-agency-in-jaipur",
     "metaTitle": "Hiring a Web Agency in Jaipur Guide",
-    "metaDescription": "Website RFP, contract red flags, and SLA checklist: 8 questions before hiring a Jaipur web agency. Source-code ownership, hosting lock-in, and CWV guarantees.",
+    "metaDescription": "Website RFP and SLA checklist: 8 questions before hiring a Jaipur web agency covering code ownership, hosting lock-in, and speed guarantees.",
     "title": "Website RFP & Contract Red Flags: 8 Questions Before Hiring a Jaipur Web Agency",
     "category": "Web Development",
     "excerpt": "The non-negotiable RFP evaluation, contract red flags, and SLA checklist for business owners before hiring a web design agency in Jaipur. Protect your source code, avoid hosting lock-in, and mandate speed SLAs.",
@@ -2426,7 +2440,7 @@ export const BLOG_ARTICLES = [
     "id": "art-c7",
     "slug": "website-development-cost-in-india-business-guide",
     "metaTitle": "Website Cost in India 2026 Guide",
-    "metaDescription": "Website development cost factors in India: an honest guide comparing CMS templates, custom modern React web applications, hosting tiers, and ongoing maintenance.",
+    "metaDescription": "Website development cost factors in India: an honest guide comparing CMS templates, custom React web apps, hosting tiers, and maintenance.",
     "title": "Website Development Cost in India (2026): The Honest Business Guide",
     "category": "Web Development",
     "excerpt": "The complete 2026 guide to website development costs in India. Detailed pricing tables by tech stack, city tier comparisons, recurring expenses, and ROI frameworks.",
@@ -2607,7 +2621,7 @@ export const BLOG_ARTICLES = [
     "id": "art-original-1",
     "slug": "building-digital-strategy-drives-growth",
     "metaTitle": "Digital Strategy for B2B Growth India",
-    "metaDescription": "Building a digital strategy that drives B2B growth in India. Align brand positioning, modern React engineering, AI Search search authority, and CRM automation.",
+    "metaDescription": "Building a digital strategy for B2B growth in India: align brand positioning, React engineering, AI search authority, and CRM automation.",
     "title": "Building a Digital Strategy That Actually Drives B2B Growth in India",
     "category": "Strategy",
     "excerpt": "The pragmatic B2B digital strategy framework for Indian business leaders. Moving beyond vanity marketing metrics to build an integrated commercial pipeline that compounds revenue.",
@@ -2700,7 +2714,7 @@ export const BLOG_ARTICLES = [
     "id": "art-original-3",
     "slug": "what-makes-a-high-performing-website",
     "metaTitle": "What Makes a High-Performing Website",
-    "metaDescription": "What makes a high-performing website in 2026? Core Web Vitals benchmarks, modern React edge caching, WhatsApp CRO funnels, and conversion structure metrics.",
+    "metaDescription": "What makes a high-performing website in 2026? Core Web Vitals benchmarks, React edge caching, WhatsApp CRO funnels, and conversion metrics.",
     "title": "What Makes a High-Performing Website? 7 Technical & Commercial Factors in 2026",
     "category": "Web Development",
     "excerpt": "The 7 technical engineering and commercial conversion standards that define a high-performing business website in 2026: Core Web Vitals, modern React edge caching, and WhatsApp CRO metrics.",
@@ -2789,6 +2803,439 @@ export const BLOG_ARTICLES = [
       "modern React Edge Performance",
       "WhatsApp Conversion Funnel",
       "High Speed Web Architecture"
+    ]
+  },
+  {
+    "id": "art-32",
+    "slug": "real-estate-website-design-jaipur-lead-generation",
+    "metaTitle": "Real Estate Web Design in Jaipur",
+    "metaDescription": "Jaipur builders lose ₹1–3 lakh a month in ad spend when clicks land on slow sites and heavy PDFs; here is what a lead-ready property website needs.",
+    "title": "Real Estate Web Design in Jaipur",
+    "category": "Real Estate Web Design",
+    "excerpt": "Jaipur builders lose ₹1–3 lakh a month in ad spend when clicks land on slow sites and heavy PDFs; here is what a lead-ready property website needs.",
+    "date": "Dec 2026",
+    "updatedAt": "2026-12-15",
+    "readTime": "6 min read",
+    "approved": true,
+    "author": {
+      "name": "Siyara Innovations",
+      "role": "Editorial Team",
+      "avatar": "/logo.webp",
+      "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
+    },
+    "image": "/images/blog/real-estate-web-design-jaipur-hero.webp",
+    "executiveSummary": "A real estate website in Jaipur should load its main content in under 1.5 seconds on a mid-range Android phone over 4G, show the RERA registration number and QR code above the fold, and let a buyer filter by BHK and budget without downloading a brochure. Expect to pay ₹45,000 to ₹1,80,000 or more, depending on how many projects, filters and integrations you need. A single-project landing page sits at the lower end. A multi-project township site with floor plans, unit filters and enquiry routing sits at the upper end. The reason to spend it is ad efficiency. Say you spend ₹2 lakh a month on Meta and Google and pay ₹25 a click. That buys 8,000 clicks. If the page converts 1%, each enquiry costs ₹2,500. At 3%, it costs about ₹833. The website decides which number you get.",
+    "sections": [
+      {
+        "id": "why-jaipur-real-estate-ads-waste-money",
+        "title": "Why do Jaipur real estate ads waste money after the click?",
+        "content": [
+          "<p>The ad is rarely the problem. A buyer in Mansarovar taps a Meta ad on a mid-range Android phone, and the landing page is a WordPress theme with a 6 MB slider and a link to a 15 MB brochure.</p>",
+          "<p>Do the arithmetic. 15 MB is 120 megabits. At a real-world 5 to 10 Mbps on 4G, that PDF needs 12 to 24 seconds before the buyer sees page one. Most people close it before then.</p>",
+          "<p>You paid for that click. The loss never appears in Ads Manager as a failure. It just shows up as a high cost per enquiry.</p>"
+        ]
+      },
+      {
+        "id": "how-fast-should-property-website-load",
+        "title": "How fast should a property website load on mobile?",
+        "content": [
+          "<p>Google rates a Largest Contentful Paint of 2.5 seconds or less as good. Our target for paid-traffic pages is tighter: main content visible in 1.5 seconds on a throttled mid-range phone. Ad visitors have no loyalty to your brand yet.</p>",
+          "<p>What gets you there:</p>",
+          "<ul><li>Hero image under 150 KB in WebP or AVIF, with fixed dimensions.</li><li>No auto-playing sliders. One strong render, one clear button.</li><li>Two font files at most, served from your own domain.</li><li>Chat widgets and tracking scripts loaded after the first tap, not before.</li><li>Brochures compressed under 2 MB, and only offered after the buyer asks.</li></ul>",
+          "<p>Test with PageSpeed Insights field data, then with Lighthouse on mobile settings. Check the real-user numbers before you trust the lab score.</p>"
+        ]
+      },
+      {
+        "id": "where-should-rera-number-go",
+        "title": "Where should the RERA number go?",
+        "content": [
+          "<p>Section 11(2) of the RERA Act requires promoters to show the project registration number and the Authority's website address in advertisements and prospectuses. In May 2025, Rajasthan RERA also decided that project ads must carry a QR code, the registration number and the RERA website address in a clearly readable size.</p>",
+          "<p>On a website, that means:</p>",
+          "<ul><li>A header strip or hero line with the number on every project page.</li><li>The QR code placed where a buyer can scan it from a laptop screen as well.</li><li>The same details repeated in the footer and on every ad creative that points to the page.</li></ul>",
+          "<p>Rules get amended, so confirm the current format with your compliance consultant before launch. Buyers also check this number. A visible one shortens the trust conversation.</p>"
+        ]
+      },
+      {
+        "id": "lead-ready-property-page-table",
+        "title": "What does a lead-ready property page include?",
+        "content": [
+          "<p><strong>Comparison of weak vs. lead-ready property page elements:</strong></p><div class=\"overflow-x-auto\"><table class=\"w-full text-left border-collapse border border-white/15 text-sm\"><thead><tr class=\"border-b border-white/20 bg-white/5\"><th class=\"p-3 font-semibold text-[#E5C378]\">Element</th><th class=\"p-3 font-semibold text-[#E5C378]\">Weak version</th><th class=\"p-3 font-semibold text-[#E5C378]\">Lead-ready version</th></tr></thead><tbody><tr class=\"border-b border-white/10\"><td class=\"p-3\">Brochure</td><td class=\"p-3\">15 MB PDF link</td><td class=\"p-3\">Web page first, compressed PDF on request</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Floor plans</td><td class=\"p-3\">Images in a gallery</td><td class=\"p-3\">Filter by BHK, size and facing</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Price</td><td class=\"p-3\">\"Call for price\"</td><td class=\"p-3\">Price sheet sent on WhatsApp after name and number</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Enquiry</td><td class=\"p-3\">Six-field form</td><td class=\"p-3\">Name and phone, then WhatsApp opens with context</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">RERA</td><td class=\"p-3\">Small footer text</td><td class=\"p-3\">Number and QR above the fold</td></tr><tr><td class=\"p-3\">Contact</td><td class=\"p-3\">Email in footer</td><td class=\"p-3\">Sticky call and WhatsApp buttons on mobile</td></tr></tbody></table></div>"
+        ]
+      },
+      {
+        "id": "whatsapp-price-sheet-gating",
+        "title": "How does WhatsApp price-sheet gating work?",
+        "content": [
+          "<p>The buyer taps \"Get price sheet\", enters a name and mobile number, and lands in WhatsApp with a pre-filled message naming the project and BHK. Your team replies with the price sheet in minutes.</p>",
+          "<p>You will lose some casual viewers. That is the point. What you keep are numbers you can call from Vaishali Nagar or C-Scheme while the buyer is still interested.</p>",
+          "<p>Keep the sheet under 2 MB. Reply fast. A buyer who gets the sheet after three hours has already messaged two other developers.</p>"
+        ]
+      },
+      {
+        "id": "property-site-schema-markup",
+        "title": "Which schema markup should a property site use?",
+        "content": [
+          "<p>Mark up the business with Organization or RealEstateAgent, and each project page with ApartmentComplex or Residence, plus RealEstateListing and Offer where you publish prices. Google does not show a special rich result for these types. The value is clarity about what the page covers, and the markup must match what visitors can see.</p>"
+        ]
+      },
+      {
+        "id": "jaipur-real-estate-website-cost",
+        "title": "What does a Jaipur real estate website cost?",
+        "content": [
+          "<p>Typical builds run ₹45,000 to ₹1,80,000 or more. Four things move the number: how many projects, whether you need BHK and floor-plan filters, how many integrations you want (CRM, WhatsApp, ad pixels), and how much custom 3D or walkthrough content you supply.</p>",
+          "<p>A single-project page for a launch campaign needs far less than a township site with phased inventory. Ask any agency to price those separately. If you want a scoped quote, see our <a href=\"/services/web-design-development\">web design and development</a> work for <a href=\"/industries/real-estate\">real estate developers</a>, then <a href=\"/contact\">contact us</a> with your project list and monthly ad budget.</p>"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How fast should a real estate website load in India?",
+        "a": "Aim for main content in under 1.5 seconds on a mid-range Android over 4G. Google's own good threshold for Largest Contentful Paint is 2.5 seconds, so that gives you margin. Compress images, drop sliders, and delay chat and tracking scripts until after the first interaction."
+      },
+      {
+        "q": "Do I need to show my RERA number on the website?",
+        "a": "Yes. Section 11(2) requires the registration number and the Authority's website in advertisements and prospectuses, and Rajasthan RERA decided in 2025 that project ads must also carry a QR code. Put them on every project page and ad creative, and confirm current format rules with your consultant."
+      },
+      {
+        "q": "Should I put the brochure PDF behind a form?",
+        "a": "Gate the price sheet, not the whole site. Show floor plans, location and amenities openly so buyers can judge fit. Then offer a compressed PDF or WhatsApp price sheet after they share a name and number. That way you qualify leads without hiding useful information."
+      },
+      {
+        "q": "How much does a real estate website cost in Jaipur?",
+        "a": "Most projects fall between ₹45,000 and ₹1,80,000 or more. A single-project landing page costs less. A multi-project site with BHK filters, floor-plan search and CRM or WhatsApp routing costs more. Scope, integrations and the amount of custom content decide the final figure."
+      },
+      {
+        "q": "Does property schema markup improve rankings?",
+        "a": "Not directly. Google has no special rich result for property schema. It helps search systems understand the project, location and offer, provided the markup matches visible page content. Treat it as clean data hygiene that supports your pages, never as a ranking shortcut."
+      }
+    ],
+    "tags": [
+      "Real Estate Web Design Jaipur",
+      "RERA Website Compliance",
+      "WhatsApp Lead Generation",
+      "Property Landing Page Speed",
+      "Jaipur Builders"
+    ]
+  },
+  {
+    "id": "art-33",
+    "slug": "clinic-hospital-website-design-local-seo-jaipur",
+    "metaTitle": "Clinic & Hospital Web Design Jaipur",
+    "metaDescription": "How Jaipur clinics and hospitals turn symptom and doctor searches into booked OPD slots with treatment pages, registration numbers and one-tap booking.",
+    "title": "Clinic & Hospital Web Design Jaipur",
+    "category": "Healthcare Web Design",
+    "excerpt": "How Jaipur clinics and hospitals turn symptom and doctor searches into booked OPD slots with treatment pages, registration numbers and one-tap booking.",
+    "date": "Dec 2026",
+    "updatedAt": "2026-12-15",
+    "readTime": "7 min read",
+    "approved": true,
+    "author": {
+      "name": "Siyara Innovations",
+      "role": "Editorial Team",
+      "avatar": "/logo.webp",
+      "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
+    },
+    "image": "/images/blog/clinic-hospital-web-design-jaipur-hero.webp",
+    "executiveSummary": "A Jaipur clinic converts local searches into booked appointments when its website does five things. It gives each treatment its own page. It shows each doctor's qualifications and medical registration number. It offers one-tap WhatsApp and call booking on mobile. It carries MedicalClinic and Physician JSON-LD that matches the visible page. And it keeps name, address, phone and timings identical to the Google Business Profile. Someone searching \"root canal near Malviya Nagar\" or \"paediatrician in Mansarovar\" on a phone wants to confirm who the doctor is, what the visit involves and how to reach the clinic. They decide in under a minute. A page that answers those three things and offers a booking button usually beats a longer page that lists 15 procedures and hides the phone number in the footer. Claims about outcomes, patient testimonials and before-and-after photos need caution, because the NMC tightened its advertising rules in October 2026.",
+    "sections": [
+      {
+        "id": "why-patients-leave-clinic-website",
+        "title": "Why do patients leave a clinic website without booking?",
+        "content": [
+          "<p>Look at the usual layout. One \"Services\" page lists 15 treatments in bullets. The doctor's profile says \"experienced specialist\". The only contact route is a form that asks for email, date and a message.</p>",
+          "<p>A patient in Vaishali Nagar searching for a specific procedure lands on that page, cannot find the answer, and calls the next clinic on Google Maps. Search Console shows impressions. The phone shows silence.</p>"
+        ]
+      },
+      {
+        "id": "doctor-profile-trust-details",
+        "title": "What should a doctor profile show for trust?",
+        "content": [
+          "<p>Medical search is a trust decision. Show:</p>",
+          "<ul><li>Full name, qualifications and years of practice.</li><li>State Medical Council or National Medical Register number.</li><li>Hospital or clinic affiliations that are verifiable.</li><li>A short note on the conditions the doctor treats.</li></ul>",
+          "<p>The NMC's October 2026 advertising guidelines require doctors and clinical establishments to disclose name, qualifications, registration status and SMR/NMR number in electronic media posts. Putting these on the website is sensible and aligns with that direction. Have the doctor confirm every line.</p>"
+        ]
+      },
+      {
+        "id": "separate-treatment-pages",
+        "title": "Why does each treatment need its own page?",
+        "content": [
+          "<p>A page about \"dental services\" competes for nothing in particular. A page about dental implants answers one question well, and search engines can match it to that query.</p>",
+          "<p>Each treatment page should cover who it suits, what the procedure involves, typical visit count, recovery in plain language, and when to see a doctor first. Link it to the doctor who performs it.</p>",
+          "<p><strong>Comparison of treatment page structure:</strong></p><div class=\"overflow-x-auto\"><table class=\"w-full text-left border-collapse border border-white/15 text-sm\"><thead><tr class=\"border-b border-white/20 bg-white/5\"><th class=\"p-3 font-semibold text-[#E5C378]\">Approach</th><th class=\"p-3 font-semibold text-[#E5C378]\">One page with 15 procedures</th><th class=\"p-3 font-semibold text-[#E5C378]\">Separate treatment pages</th></tr></thead><tbody><tr class=\"border-b border-white/10\"><td class=\"p-3\">Search match</td><td class=\"p-3\">Weak for every query</td><td class=\"p-3\">Clear match per query</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Patient clarity</td><td class=\"p-3\">Scrolling to find the answer</td><td class=\"p-3\">Direct answer, direct booking button</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Content quality</td><td class=\"p-3\">Thin lines per treatment</td><td class=\"p-3\">Room for real detail</td></tr><tr><td class=\"p-3\">Maintenance</td><td class=\"p-3\">Edits affect everything</td><td class=\"p-3\">Update one treatment at a time</td></tr></tbody></table></div>"
+        ]
+      },
+      {
+        "id": "medical-advertising-limits",
+        "title": "What are the medical advertising limits?",
+        "content": [
+          "<p>Indian rules restrict how doctors may promote themselves. The NMC's October 2026 guidelines bar patient testimonials, fake or paid reviews, guaranteed outcomes and identifiable patient photographs in advertising, and bring AI-generated promotional content into scope.</p>",
+          "<p>So do not add a \"Patient Stories\" carousel or before-and-after galleries without legal advice. Do not mark up patient testimonials as Review schema. Focus on factual content: qualifications, procedures, facility details, timings and how to book. Ask the practice to check final copy against current NMC and Clinical Establishments requirements.</p>"
+        ]
+      },
+      {
+        "id": "mobile-booking-flow",
+        "title": "How should booking work on mobile?",
+        "content": [
+          "<p>Offer two taps: call, or WhatsApp with a pre-filled message such as \"Appointment for root canal consultation\". Place both in a sticky bar on every treatment page.</p>",
+          "<p>A short form can sit below as a backup. Keep it to name, phone and preferred time. Staff should reply within a few minutes during clinic hours, and the page should state those hours.</p>"
+        ]
+      },
+      {
+        "id": "clinic-schema-markup",
+        "title": "Which schema should a clinic site use?",
+        "content": [
+          "<p>Use MedicalClinic (or Dentist or Hospital where it fits) for the practice, Physician for each doctor, and MedicalProcedure or plain Service content for treatments. Include address, geo coordinates, opening hours and phone, exactly as they appear on the page.</p>",
+          "<p>Schema does not create rankings. It reduces ambiguity about who you are and where you practise. If the markup contradicts the page, remove it.</p>"
+        ]
+      },
+      {
+        "id": "google-business-profile-consistency",
+        "title": "How do you keep Google Business Profile consistent?",
+        "content": [
+          "<p>Search results in Malviya Nagar, C-Scheme and Mansarovar are heavily shaped by the map pack. Mismatched names (\"Dr Sharma Dental\" on Google, \"Sharma Dental Care\" on the site) split your signals.</p>",
+          "<ul><li>Match business name, address, phone and timings across the site, GBP and directories.</li><li>Choose primary and secondary categories that reflect real services.</li><li>Add the booking link to the profile and keep holiday hours current.</li><li>Reply to reviews in neutral, factual language. Do not offer incentives for them.</li></ul>",
+          "<p>To see how we approach this, read about our <a href=\"/services/web-design-development\">web design and development</a> and <a href=\"/services/seo-services\">SEO services</a> for <a href=\"/industries/healthcare\">healthcare practices</a>, then <a href=\"/contact\">contact us</a>.</p>"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should each treatment have its own page on a clinic website?",
+        "a": "Yes. A dedicated page for root canal, implants or a specific procedure matches one search intent and lets you explain who it suits, what happens and when to see a doctor. A single page listing 15 procedures rarely answers any of them well enough to convert."
+      },
+      {
+        "q": "Do I need to show the doctor's registration number online?",
+        "a": "It is strongly advisable. The NMC's October 2026 guidelines require disclosure of name, qualifications and SMR or NMR registration number in electronic media posts. Showing it on doctor profiles also builds patient trust. Have each doctor verify the number and credentials before publishing."
+      },
+      {
+        "q": "Can a clinic website show patient testimonials?",
+        "a": "Be careful. The NMC's October 2026 guidelines restrict patient testimonials and endorsements in promotion, and bar fake or paid reviews. Do not publish testimonial sections, before-and-after images or outcome guarantees without checking current rules with a legal adviser or your medical council."
+      },
+      {
+        "q": "Which schema markup works for a clinic?",
+        "a": "Use MedicalClinic or a fitting subtype for the practice and Physician for each doctor, with address, hours and phone matching the page. It helps search systems understand the entity. It does not guarantee rankings or rich results, so keep the markup accurate and minimal."
+      },
+      {
+        "q": "How do I get more appointments from Google Maps?",
+        "a": "Keep your Business Profile complete and consistent with the website. Use accurate categories, add a booking link, maintain hours, and respond to reviews factually. On the site, put one-tap call and WhatsApp buttons on every treatment page so a map click becomes a booking."
+      }
+    ],
+    "tags": [
+      "Healthcare Web Design Jaipur",
+      "Clinic Local SEO",
+      "NMC Guidelines",
+      "MedicalClinic Schema",
+      "OPD Appointment Booking"
+    ]
+  },
+  {
+    "id": "art-34",
+    "slug": "how-to-rank-in-chatgpt-google-ai-overviews-india",
+    "metaTitle": "Rank in ChatGPT & AI Overviews India",
+    "metaDescription": "A practical 2027 GEO playbook for Indian B2B firms: clear entities, direct-answer blocks, accurate schema and mentions that AI answers can cite.",
+    "title": "Rank in ChatGPT & AI Overviews India",
+    "category": "SEO & GEO",
+    "excerpt": "A practical 2027 GEO playbook for Indian B2B firms: clear entities, direct-answer blocks, accurate schema and mentions that AI answers can cite.",
+    "date": "Dec 2026",
+    "updatedAt": "2026-12-15",
+    "readTime": "7 min read",
+    "approved": true,
+    "author": {
+      "name": "Siyara Innovations",
+      "role": "Editorial Team",
+      "avatar": "/logo.webp",
+      "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
+    },
+    "image": "/images/blog/rank-chatgpt-ai-overviews-india-hero.webp",
+    "executiveSummary": "To appear when buyers ask ChatGPT, Perplexity, Gemini or Google AI Overviews for recommendations, make your business easy to identify, verify and quote. State plainly who you are, what you offer, where you operate and who you serve, using the same wording on your website, Google Business Profile and directories. Under each question-style heading, put a self-contained answer of 130 to 170 words that includes numbers, timelines and constraints. Add Organization, Service and FAQPage JSON-LD that matches visible content. Then earn mentions on third-party sites that buyers trust. Be realistic about the limits. Google's May 2026 guidance for AI search says no special schema is required for AI Overviews, and nobody can promise a citation. The playbook below improves your odds. It does not guarantee placement, and it works best when your service pages already say something specific.",
+    "sections": [
+      {
+        "id": "what-buyers-ask-ai-tools",
+        "title": "What are buyers actually asking AI tools?",
+        "content": [
+          "<p>They ask questions like \"Which web agency in Jaipur builds Next.js sites for clinics?\" or \"What does GST software implementation cost for a 30-person firm?\" These queries are longer and more specific than \"web design Jaipur\".</p>",
+          "<p>An AI answer picks passages that match the question and appear reliable. Your page competes at the passage level, not as a whole.</p>"
+        ]
+      },
+      {
+        "id": "why-keyword-stuffing-fails-ai-search",
+        "title": "Why does keyword stuffing fail in AI search?",
+        "content": [
+          "<p>Repeating \"best SEO agency in Jaipur\" fourteen times gives a model nothing to extract. It needs a definition, a claim it can verify and a source it can trust.</p>",
+          "<p><strong>Old habits vs. what answer engines can use:</strong></p><div class=\"overflow-x-auto\"><table class=\"w-full text-left border-collapse border border-white/15 text-sm\"><thead><tr class=\"border-b border-white/20 bg-white/5\"><th class=\"p-3 font-semibold text-[#E5C378]\">Old habit</th><th class=\"p-3 font-semibold text-[#E5C378]\">What answer engines can use</th></tr></thead><tbody><tr class=\"border-b border-white/10\"><td class=\"p-3\">Keyword repeated in every paragraph</td><td class=\"p-3\">One clear definition of the service</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Vague claims (\"best, top-rated\")</td><td class=\"p-3\">Specific scope, price bands, timelines</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Thin location pages</td><td class=\"p-3\">Real details about who you serve and where</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Self-praise only</td><td class=\"p-3\">Independent mentions and reviews</td></tr><tr><td class=\"p-3\">FAQ as decoration</td><td class=\"p-3\">Direct answers under real questions</td></tr></tbody></table></div>"
+        ]
+      },
+      {
+        "id": "how-to-define-your-business-entity",
+        "title": "How do you define your business so models can identify it?",
+        "content": [
+          "<p>Write one entity description and reuse it. For example: \"Siyara Innovations is a Jaipur-based web engineering, branding and search visibility studio serving small and mid-sized businesses.\"</p>",
+          "<p>Use that wording, adjusted for length, on your homepage, About page, Google Business Profile, LinkedIn and every directory listing. Keep your business name, location and category identical everywhere. Conflicting descriptions weaken the match.</p>"
+        ]
+      },
+      {
+        "id": "direct-answer-block-structure",
+        "title": "What does a 130 to 170 word answer block look like?",
+        "content": [
+          "<p>Place it directly under a question heading, such as \"How much does a Next.js website cost in Jaipur?\" The first sentence answers the question. The rest adds the range, the factors that move it and the time it takes.</p>",
+          "<p>Avoid pronouns that need earlier context. If the block is copied alone, it should still make sense. This is a drafting discipline, not a documented ranking factor, but it makes your content easier to lift accurately.</p>"
+        ]
+      },
+      {
+        "id": "structured-data-for-ai-search",
+        "title": "Which structured data should you add?",
+        "content": [
+          "<p>Add Organization, Service and, where the page has questions and answers, FAQPage. Google stopped showing FAQ rich results in May 2026, so do not add FAQ markup expecting dropdowns in search.</p>",
+          "<p>It remains valid Schema.org markup, and Google says unused structured data causes no harm. The real rule: markup must match what the visitor sees. Validate it, then stop. More schema does not mean more visibility.</p>"
+        ]
+      },
+      {
+        "id": "third-party-mentions-and-authority",
+        "title": "How do third-party mentions change the odds?",
+        "content": [
+          "<p>Models weigh what others say about you. Aim for a few credible, relevant sources:</p>",
+          "<ul><li>Complete listings on Clutch, Google Business Profile and industry directories.</li><li>Client case studies with permission, including real results.</li><li>Guest articles or quotes in Indian trade publications.</li><li>Genuine reviews from clients who agree to give them.</li></ul>",
+          "<p>Free listings that repeat your exact entity description help consistency. Paid link schemes do not help and can hurt.</p>"
+        ]
+      },
+      {
+        "id": "testing-ai-search-visibility",
+        "title": "How do you test whether it works?",
+        "content": [
+          "<p>Once a month, run 10 buyer-style questions in ChatGPT, Perplexity, Gemini and Google. Record whether you appear, which page is cited and what is wrong in the answer. Fix the page that should have answered.</p>",
+          "<p>Track branded search and enquiries in Search Console and Analytics too. Our guide on <a href=\"/insights/seo-geo-search-visibility-prepare-for-ai-search\">how to prepare for AI search</a> covers the baseline, and our <a href=\"/services/seo-services\">SEO services</a> team can audit your entity signals. When you are ready, <a href=\"/contact\">contact us</a>.</p>"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I pay to appear in ChatGPT or Google AI Overviews?",
+        "a": "No. You cannot buy placement in organic AI answers. You can improve your chances by publishing clear, accurate pages, keeping your business details consistent across the web, and earning credible third-party mentions. Treat any agency that guarantees a citation with suspicion."
+      },
+      {
+        "q": "Do I need special schema markup for AI Overviews?",
+        "a": "No. Google's May 2026 guidance says no special markup is needed to appear in AI Overviews or AI Mode. Standard Organization and Service schema still helps clarify your entity, provided it matches the visible page. It is supporting evidence, not a switch."
+      },
+      {
+        "q": "Does FAQ schema still help?",
+        "a": "Google stopped showing FAQ rich results in May 2026, so it will not create search dropdowns. The markup is still valid, and Google says unused structured data does no harm. Write the questions and answers for readers first, and keep the markup accurate."
+      },
+      {
+        "q": "How long should a direct-answer block be?",
+        "a": "About 130 to 170 words works well. It should answer the question in the first sentence, then add numbers, conditions and timelines. Make it understandable without the surrounding page. Longer blocks dilute the answer, and shorter ones often leave out the details buyers need."
+      },
+      {
+        "q": "How do I check if AI tools mention my business?",
+        "a": "Ask 10 realistic buyer questions in ChatGPT, Perplexity, Gemini and Google each month. Note whether you appear, what is said and which sources are cited. Fix gaps by improving the relevant page and your external listings. Repeat monthly, because answers change."
+      }
+    ],
+    "tags": [
+      "Generative Engine Optimization",
+      "ChatGPT Search India",
+      "Google AI Overviews",
+      "Entity SEO",
+      "Direct Answer Blocks"
+    ]
+  },
+  {
+    "id": "art-35",
+    "slug": "when-to-redesign-business-website-seo-checklist",
+    "metaTitle": "Website Redesign & SEO Migration Guide",
+    "metaDescription": "Spot when an old WordPress or template site is costing you enquiries, and rebuild on Next.js while protecting rankings with this migration checklist.",
+    "title": "Website Redesign & SEO Migration Guide",
+    "category": "Website Redesign",
+    "excerpt": "Spot when an old WordPress or template site is costing you enquiries, and rebuild on Next.js while protecting rankings with this migration checklist.",
+    "date": "Dec 2026",
+    "updatedAt": "2026-12-15",
+    "readTime": "7 min read",
+    "approved": true,
+    "author": {
+      "name": "Siyara Innovations",
+      "role": "Editorial Team",
+      "avatar": "/logo.webp",
+      "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
+    },
+    "image": "/images/blog/website-redesign-seo-migration-guide-hero.webp",
+    "executiveSummary": "Redesign your website when it fails Core Web Vitals on mobile, depends on plugin stacks that slow every page, looks dated next to competitors, or loses leads through broken forms. Google's good thresholds are Largest Contentful Paint at 2.5 seconds or less, Interaction to Next Paint at 200 milliseconds or less, and Cumulative Layout Shift at 0.1 or less, measured on real users. If you rebuild on Next.js, protect your rankings with a migration process. Inventory every live URL, map each one to its new address with a one-to-one permanent redirect, keep titles, H1s, canonicals and JSON-LD for pages that already rank, and watch Search Console coverage daily for the first week and then through day 30. Small ranking movement is common. Large drops usually trace back to missed redirects, changed content or a noindex tag left over from staging.",
+    "sections": [
+      {
+        "id": "when-current-site-costs-enquiries",
+        "title": "How do you know your current site is costing enquiries?",
+        "content": [
+          "<p>Run four checks.</p>",
+          "<ol><li>Open PageSpeed Insights and read the field data for mobile. If LCP, INP or CLS is in the red, your visitors feel it.</li><li>Count active plugins. Thirty or more, each loading scripts on every page, is a common cause of slowness.</li><li>Submit your own contact form from a phone. Confirm the email or WhatsApp message actually arrives.</li><li>Compare your site with the top three competitors on a mid-range Android phone over 4G, not on your office Wi-Fi.</li></ol>",
+          "<p>If two of those fail, a rebuild is likely cheaper than another year of patches.</p>"
+        ]
+      },
+      {
+        "id": "redesign-vs-content-problem",
+        "title": "Is it a redesign problem or a content problem?",
+        "content": [
+          "<p>Not every weak site needs new code. A site with clean performance and clear pages may only need sharper copy and better internal links.</p>",
+          "<p>Rebuild when speed, structure or maintainability is the blocker. Rewrite when the code is fine and the pages say little. Many projects need both, but separate the two so you know what you are paying for. Visual trust matters too, and our <a href=\"/services/branding\">branding</a> work covers logo, colour and type systems that keep a new site from looking like a template.</p>"
+        ]
+      },
+      {
+        "id": "pre-launch-migration-checklist",
+        "title": "What should you do before launch?",
+        "content": [
+          "<p>Order matters here. Finish this list before you switch anything live:</p>",
+          "<ol><li>Inventory every URL. Export from the sitemap, Search Console, analytics and a crawl. Include old PDFs, images that earn links, and blog posts.</li><li>Rank them. Mark pages with traffic, backlinks or enquiries. These get the most care.</li><li>Map 1-to-1. Each old URL points to its closest new equivalent. Avoid sending everything to the homepage.</li><li>Keep what works. Carry over title, H1, meta description, canonical and JSON-LD for ranking pages. Change copy only when you can test the effect.</li><li>Build redirects. Next.js permanent redirects return a 308 status, which Google treats like a 301.</li><li>Test on staging. Crawl the staging site, block it from indexing, and verify every redirect and canonical.</li><li>Prepare tracking. Re-install analytics and form tracking before launch, not after.</li></ol>"
+        ]
+      },
+      {
+        "id": "launch-day-and-search-console-monitoring",
+        "title": "What should you do on launch day and after?",
+        "content": [
+          "<p>Remove the staging block. Submit the new sitemap. Crawl the live site and check redirects again. Test every form and WhatsApp button on a real phone.</p>",
+          "<p><strong>Post-launch Search Console monitoring schedule:</strong></p><div class=\"overflow-x-auto\"><table class=\"w-full text-left border-collapse border border-white/15 text-sm\"><thead><tr class=\"border-b border-white/20 bg-white/5\"><th class=\"p-3 font-semibold text-[#E5C378]\">Period</th><th class=\"p-3 font-semibold text-[#E5C378]\">What to check in Search Console</th></tr></thead><tbody><tr class=\"border-b border-white/10\"><td class=\"p-3\">Day 1</td><td class=\"p-3\">Sitemap accepted, homepage and key pages indexable</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Days 2–7</td><td class=\"p-3\">Coverage errors, 404s, redirect issues, crawl stats</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Days 8–14</td><td class=\"p-3\">Impressions and clicks for top 20 pages against the old baseline</td></tr><tr><td class=\"p-3\">Days 15–30</td><td class=\"p-3\">Indexed page count, ranking pages, new errors, lead volume</td></tr></tbody></table></div>",
+          "<p>Fix 404s the same day you find them. Update backlinks you control, such as social profiles and directory listings, to the new URLs.</p>"
+        ]
+      },
+      {
+        "id": "mistakes-causing-ranking-losses",
+        "title": "What mistakes cause the biggest ranking losses?",
+        "content": [
+          "<ul><li>Changing URL structure without redirects.</li><li>Dropping old blog posts that bring traffic.</li><li>Rewriting every title and H1 at once.</li><li>Leaving a noindex tag from staging on live pages.</li><li>Losing JSON-LD or canonical tags in the new templates.</li></ul>",
+          "<p>Most of these are process failures, not technology failures. A checklist and a second person verifying it catches them.</p>"
+        ]
+      },
+      {
+        "id": "when-to-start-website-redesign",
+        "title": "When should you start?",
+        "content": [
+          "<p>If your enquiries peak in a particular season, do not launch a rebuild in the middle of it. Plan the migration for a quieter month, with a rollback copy ready. See examples in our <a href=\"/work\">work</a>, read about <a href=\"/services/web-design-development\">web design and development</a>, and <a href=\"/contact\">contact us</a> if you want a migration plan for your current site.</p>"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I know if my website needs a redesign?",
+        "a": "Check mobile Core Web Vitals in PageSpeed Insights, count plugins, test your contact form from a phone, and compare against competitors. If speed fails, forms break or maintenance is painful, a redesign is likely justified. If the code is sound, improve content first."
+      },
+      {
+        "q": "Will redesigning my website hurt my Google rankings?",
+        "a": "It can, but a careful migration keeps the risk low. Map every old URL to a new one with a permanent redirect, keep ranking pages' titles, H1s, canonicals and structured data, and monitor Search Console. Small fluctuations in the first weeks are normal."
+      },
+      {
+        "q": "Should I use 301 or 308 redirects in Next.js?",
+        "a": "Use permanent redirects. Next.js sends a 308 for permanent redirects, and Google treats 301 and 308 as permanent signals. What matters is mapping each old URL to the closest new page, one to one, not the specific status number you choose."
+      },
+      {
+        "q": "How long should I monitor Search Console after launch?",
+        "a": "Monitor daily for the first week and then through day 30. Check sitemap status, indexing, 404s, redirect issues, crawl stats and performance for your top pages against the old baseline. Fix problems the same day you find them, and keep a note of every change you make."
+      },
+      {
+        "q": "Is Next.js better than WordPress for business sites?",
+        "a": "It depends. Next.js can deliver faster pages and tighter control, but it needs developer support for changes. WordPress suits teams that edit content themselves. Choose based on who maintains the site, your performance needs, and what your SEO and lead goals demand. Neither guarantees rankings."
+      }
+    ],
+    "tags": [
+      "Website Redesign Checklist",
+      "SEO Migration Guide",
+      "Next.js vs WordPress",
+      "Core Web Vitals",
+      "301 Redirect Mapping"
     ]
   }
 ];

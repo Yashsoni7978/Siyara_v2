@@ -50,12 +50,10 @@ export async function generateMetadata({ params }) {
 
   const isNoindex = !APPROVED_INDEXABLE_ARTICLES.has(slug);
   return {
-    ...(isNoindex && {
-      robots: {
-        index: false,
-        follow: true,
-      },
-    }),
+    robots: {
+      index: !isNoindex,
+      follow: true,
+    },
     title: formattedTitle,
     description: formattedDesc,
     alternates: {

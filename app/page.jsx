@@ -13,6 +13,12 @@ const SelectedWork = dynamic(() => import('../src/components/home/SelectedWork')
 const Industries = dynamic(() => import('../src/components/home/Industries'));
 const FinalCTA = dynamic(() => import('../src/components/home/FinalCTA'));
 
+export const metadata = {
+  alternates: {
+    canonical: 'https://www.siyaradigitals.com',
+  },
+};
+
 export default function HomePage() {
   return (
     <>

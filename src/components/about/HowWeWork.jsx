@@ -17,7 +17,7 @@ export default function HowWeWork() {
       description:
         'Diagnosing competitive whitespace, value propositions, and customer expectations to define the foundational strategic roadmap.',
       feedsInto: 'Creative & Content',
-      link: '/services/brand-strategy',
+      link: '/services/branding',
     },
     {
       id: '02',
@@ -44,7 +44,7 @@ export default function HowWeWork() {
       description:
         'Optimizing structured data for Google and AI engines (ChatGPT, Perplexity) paired with targeted performance campaigns to capture qualified demand.',
       feedsInto: 'Automation & Business Systems',
-      link: '/services/seo-geo',
+      link: '/services/seo-services',
     },
     {
       id: '05',

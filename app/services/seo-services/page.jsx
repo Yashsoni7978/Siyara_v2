@@ -133,8 +133,22 @@ export default function SeoServicesPage() {
         </div>
       </section>
 
-      {/* 2. OVERVIEW & METHODOLOGY */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-5xl mx-auto mb-16 sm:mb-24">
+      {/* 2. DIRECT ANSWER & METHODOLOGY */}
+      <section className="px-4 sm:px-8 lg:px-16 max-w-5xl mx-auto mb-16 sm:mb-24 space-y-8">
+        <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0D1412] border border-[#0C6B52]/40 relative overflow-hidden shadow-2xl">
+          <div className="relative z-10 space-y-4 text-[#ECE7D8]/90 font-sans text-sm sm:text-base leading-relaxed font-light">
+            <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase block">
+              DIRECT OVERVIEW
+            </span>
+            <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
+              What Makes Technical &amp; Local SEO Effective for Jaipur &amp; Indian Businesses?
+            </h2>
+            <p>
+              Effective SEO for Jaipur and pan-India businesses combines fast technical architecture, verified local entity signals, and structured content written for both search engines and AI answer platforms. Rather than relying on generic blog volume or risky backlink schemes, Siyara Innovations audits crawl health, Core Web Vitals, internal linking, and canonical hygiene first so every priority service and industry page indexes cleanly. We then align Google Business Profile categories, consistent NAP citations, and Schema.org JSON-LD graphs—linking Organization, LocalBusiness, Service, and FAQPage entities—to strengthen Google 3-Pack and organic visibility. Paired with conversion-focused commercial landing pages, clean URL hierarchies, and direct-answer editorial guides, this technical foundation captures high-intent searches from buyers actively comparing service providers in your city, driving qualified WhatsApp consultations and structured form enquiries that compound month over month without escalating paid ad spend.
+            </p>
+          </div>
+        </div>
+
         <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0B110F] border border-[#D9B45F]/30 relative overflow-hidden shadow-2xl">
           <div className="relative z-10 space-y-6 text-[#ECE7D8]/90 font-sans text-sm sm:text-base leading-relaxed font-light">
             <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal mb-4">

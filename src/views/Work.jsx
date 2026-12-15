@@ -26,6 +26,7 @@ import { siteConfig } from '../data/siteConfig';
 import {
   projectsData,
   CLASSIFICATION_CONFIG,
+  getClassificationCategories,
   getDisciplineCategories,
   getFeaturedProjects,
 } from '../data/projectsData';
@@ -165,6 +166,7 @@ export default function Work() {
 
   // Discipline Category items with counts
   const disciplineCategories = useMemo(() => getDisciplineCategories(), []);
+  const classificationCategories = useMemo(() => getClassificationCategories(), []);
   const featuredProjects = useMemo(() => getFeaturedProjects(), []);
 
   // Verified dynamic statistics derived from projectsData
@@ -276,7 +278,7 @@ export default function Work() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-white/10"
+              className={`grid grid-cols-2 ${internalPlatformCount > 0 ? 'sm:grid-cols-4' : 'sm:grid-cols-3'} gap-6 pt-8 border-t border-white/10`}
             >
               <div>
                 <span className="font-roboto text-2xl sm:text-3xl font-bold text-[#E5C378] block">
@@ -305,14 +307,16 @@ export default function Work() {
                 </span>
               </div>
 
-              <div>
-                <span className="font-roboto text-2xl sm:text-3xl font-bold text-[#E5C378] block">
-                  {internalPlatformCount}
-                </span>
-                <span className="text-[11px] font-roboto tracking-wider uppercase text-[#C5D2CE]/80 font-medium mt-1 block">
-                  Internal Production Platform
-                </span>
-              </div>
+              {internalPlatformCount > 0 && (
+                <div>
+                  <span className="font-roboto text-2xl sm:text-3xl font-bold text-[#E5C378] block">
+                    {internalPlatformCount}
+                  </span>
+                  <span className="text-[11px] font-roboto tracking-wider uppercase text-[#C5D2CE]/80 font-medium mt-1 block">
+                    Internal Production Platform
+                  </span>
+                </div>
+              )}
             </motion.div>
 
           </div>
@@ -685,12 +689,7 @@ export default function Work() {
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              {[
-                { id: 'ALL', label: `All Showcases (${totalShowcases})` },
-                { id: 'LIVE_DEMO', label: `Live Demonstrations (${liveDemoCount})` },
-                { id: 'INTERNAL', label: `Internal Platform (${internalPlatformCount})` },
-                { id: 'CONCEPT', label: `Design Concepts (${conceptCount})` },
-              ].map((typeItem) => {
+              {classificationCategories.map((typeItem) => {
                 const isActive = selectedType === typeItem.id;
 
                 return (
@@ -703,7 +702,7 @@ export default function Work() {
                         : 'bg-white/70 hover:bg-white text-[#080B0A]/80 border border-[#080B0A]/8'
                     }`}
                   >
-                    {typeItem.label}
+                    {typeItem.name} ({typeItem.count})
                   </button>
                 );
               })}
@@ -727,21 +726,31 @@ export default function Work() {
                 Portfolio Scope &amp; Transparency Standard
               </span>
               <span className="font-mono text-[11px] text-[#080B0A]/60">
-                85 Showcases · Verified Dynamic Data
+                {totalShowcases} Live Studio Showcases · Verified Dynamic Data
               </span>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {liveDemoCount > 0 && (
+                <div>
+                  <strong className="text-[#080B0A] font-roboto block mb-1">Live Demonstrations ({liveDemoCount})</strong>
+                  Fully interactive web applications deployed on live infrastructure to demonstrate layout hierarchy, user journeys, and technical speed across {industryCategoryCount} industry verticals.
+                </div>
+              )}
+              {internalPlatformCount > 0 && (
+                <div>
+                  <strong className="text-[#080B0A] font-roboto block mb-1">Internal Production Platforms ({internalPlatformCount})</strong>
+                  Live, production-grade digital platforms engineered and operated in-house for studio initiatives.
+                </div>
+              )}
+              {conceptCount > 0 && (
+                <div>
+                  <strong className="text-[#080B0A] font-roboto block mb-1">Design Concepts ({conceptCount})</strong>
+                  Strategic design prototypes exploring visual identity, user experience, and responsive interface workflows.
+                </div>
+              )}
               <div>
-                <strong className="text-[#080B0A] font-roboto block mb-1">Internal Production Platform (1)</strong>
-                A live, production-grade digital platform engineered and operated in-house for studio leadership initiatives.
-              </div>
-              <div>
-                <strong className="text-[#080B0A] font-roboto block mb-1">Live Demonstrations (16)</strong>
-                Fully interactive web applications deployed on live infrastructure to demonstrate layout hierarchy, user journeys, and technical speed.
-              </div>
-              <div>
-                <strong className="text-[#080B0A] font-roboto block mb-1">Design Concepts (68)</strong>
-                Strategic design prototypes exploring visual identity, user experience, and responsive interface workflows across 11 industry verticals.
+                <strong className="text-[#080B0A] font-roboto block mb-1">Engineering &amp; Transparency Standard</strong>
+                Every showcase above is deployed on live infrastructure and tagged honestly as a studio demonstration—never misrepresented as a third-party client testimonial.
               </div>
             </div>
           </div>

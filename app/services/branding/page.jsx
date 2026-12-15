@@ -17,7 +17,7 @@ import JsonLd, { buildBreadcrumbs, buildServiceSchema, buildFaqSchema } from '..
 
 export const metadata = {
   title: 'Brand Strategy & Logo Design',
-  description: 'Bespoke brand strategy and visual identity design in Jaipur. We create distinct logos, design systems, messaging guidelines, and brand assets that build trust.',
+  description: 'Bespoke brand strategy and visual identity design in Jaipur. We craft distinct logos, design systems, and messaging guidelines that build lasting trust.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/services/branding',
   },
@@ -26,7 +26,7 @@ export const metadata = {
     url: 'https://www.siyaradigitals.com/services/branding',
     siteName: 'Siyara Innovations',
     title: 'Brand Strategy & Logo Design | Siyara Innovations',
-    description: 'Bespoke brand strategy and visual identity design in Jaipur. We create distinct logos, design systems, messaging guidelines, and brand assets that build trust.',
+    description: 'Bespoke brand strategy and visual identity design in Jaipur. We craft distinct logos, design systems, and messaging guidelines that build lasting trust.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
@@ -40,7 +40,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Brand Strategy & Logo Design Jaipur | Siyara Innovations',
-    description: 'Bespoke brand strategy and visual identity design in Jaipur. We create distinct logos, design systems, messaging guidelines, and brand assets that build trust.',
+    description: 'Bespoke brand strategy and visual identity design in Jaipur. We craft distinct logos, design systems, and messaging guidelines that build lasting trust.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
@@ -132,8 +132,22 @@ export default function BrandingServicePage() {
         </div>
       </section>
 
-      {/* 2. OVERVIEW & STRATEGIC RATIONALE */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-5xl mx-auto mb-16 sm:mb-24">
+      {/* 2. DIRECT ANSWER & STRATEGIC RATIONALE */}
+      <section className="px-4 sm:px-8 lg:px-16 max-w-5xl mx-auto mb-16 sm:mb-24 space-y-8">
+        <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0D1412] border border-[#0C6B52]/40 relative overflow-hidden shadow-2xl">
+          <div className="relative z-10 space-y-4 text-[#ECE7D8]/90 font-sans text-sm sm:text-base leading-relaxed font-light">
+            <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase block">
+              DIRECT OVERVIEW
+            </span>
+            <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
+              How Does Strategic Brand Identity Help Jaipur Businesses Command Higher Trust?
+            </h2>
+            <p>
+              Strategic brand identity transforms a business from a price-compared vendor into a recognizable category authority. When prospective buyers in Jaipur and across India evaluate clinics, real estate developers, interior studios, or B2B firms, they form credibility judgments within seconds based on visual coherence, typography, and messaging clarity. Siyara Innovations builds complete brand systems—combining competitive market positioning, verbal tone, primary and responsive logo marks, color tokens, and practical brand guidelines—before any interface or campaign is designed. By uniting strategic differentiation with disciplined visual craft, your website, social channels, client proposals, and physical collateral reinforce one consistent standard. This cohesion shortens sales cycles, reduces buyer skepticism, protects pricing power against generic competitors, and gives your team a repeatable, high-trust visual foundation that scales cleanly across digital touchpoints and physical environments as your business expands into new regional and national markets.
+            </p>
+          </div>
+        </div>
+
         <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0B110F] border border-[#D9B45F]/30 relative overflow-hidden shadow-2xl">
           <div className="relative z-10 space-y-6 text-[#ECE7D8]/90 font-sans text-sm sm:text-base leading-relaxed font-light">
             <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal mb-4">

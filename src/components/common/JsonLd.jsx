@@ -27,7 +27,7 @@ export function getRootOrganizationGraph() {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': ['Organization', 'ProfessionalService'],
+        '@type': ['Organization', 'ProfessionalService', 'LocalBusiness'],
         '@id': 'https://www.siyaradigitals.com/#organization',
         'name': 'Siyara Innovations',
         'alternateName': [
@@ -48,6 +48,13 @@ export function getRootOrganizationGraph() {
         'description':
           'Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India, serving small and growing businesses across India.',
         'email': 'info@siyaradigitals.com',
+        'telephone': '+91-95872-69209',
+        'address': {
+          '@type': 'PostalAddress',
+          'addressLocality': 'Jaipur',
+          'addressRegion': 'Rajasthan',
+          'addressCountry': 'IN',
+        },
         'areaServed': [
           { '@type': 'City', 'name': 'Jaipur' },
           { '@type': 'State', 'name': 'Rajasthan' },

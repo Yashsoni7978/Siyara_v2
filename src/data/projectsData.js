@@ -543,7 +543,7 @@ export const getDisciplineCategories = () => {
     { id: 'BRAND', name: 'Brand & Creative', count: counts.BRAND },
     { id: 'GROWTH', name: 'Marketing & Growth', count: counts.GROWTH },
     { id: 'CONCEPTS', name: 'Concepts & Experiments', count: counts.CONCEPTS },
-  ];
+  ].filter((cat) => cat.id === 'ALL' || cat.count > 0);
 };
 
 export const getFeaturedProjects = () => {
