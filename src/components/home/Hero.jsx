@@ -29,60 +29,20 @@ export default function Hero() {
     isFirstRender.current = false;
   }, []);
 
-  // The 5 official service slides with dedicated visual assets and copy
+  // The 4 official service slides with dedicated visual assets and copy
   const slides = [
     {
       id: '01',
-      category: 'DIGITAL MARKETING & PERFORMANCE',
-      headline: 'Make Every Campaign Count.',
+      category: 'WEB ENGINEERING · SEO · BRANDING',
+      headline: 'Fast websites that get found and get enquiries',
       description:
-        'Strategic digital campaigns that reach the right audience, generate quality leads and turn marketing investment into measurable growth.',
+        'We build custom Next.js websites, fix technical and local SEO, shape clear brand identities and set up enquiry flows for businesses across India and worldwide.',
       primaryCta: {
-        text: 'Explore Marketing',
-        href: '/services/social-media-marketing',
+        text: 'Start a Project',
+        href: '/contact',
       },
       secondaryCta: {
-        text: 'View Our Approach',
-        href: '/about',
-      },
-      image: '/images/hero/hero-marketing-performance.webp',
-      alt: 'Luxury Marketing Analytics Dashboard with Lead Metrics',
-      objectPosition: 'object-[78%_center] sm:object-right lg:object-[80%_center]',
-      overlayGradient:
-        'linear-gradient(90deg, rgba(8, 11, 10, 0.52) 0%, rgba(8, 11, 10, 0.38) 35%, rgba(6, 24, 18, 0.12) 55%, transparent 75%)',
-    },
-    {
-      id: '02',
-      category: 'BRAND STRATEGY',
-      headline: 'Build a Brand People Remember.',
-      description:
-        'Define your positioning, establish a distinctive identity and create a brand that earns recognition and trust.',
-      primaryCta: {
-        text: 'Build Your Brand',
-        href: '/services/branding',
-      },
-      secondaryCta: {
-        text: 'Explore Case Studies',
-        href: '/work',
-      },
-      image: '/images/hero/hero-brand-strategy.webp',
-      alt: 'Luxury Emerald Green Brand Book and Bespoke Stationery',
-      objectPosition: 'object-[70%_center] sm:object-center lg:object-[75%_center]',
-      overlayGradient:
-        'linear-gradient(90deg, rgba(6, 20, 15, 0.55) 0%, rgba(6, 20, 15, 0.40) 35%, rgba(6, 28, 20, 0.14) 55%, transparent 75%)',
-    },
-    {
-      id: '03',
-      category: 'WEBSITE DESIGN & DEVELOPMENT',
-      headline: 'Digital Experiences That Move Business Forward.',
-      description:
-        'High-performing websites built around thoughtful design, seamless experiences and business objectives.',
-      primaryCta: {
-        text: 'Build Your Website',
-        href: '/services/web-design-development',
-      },
-      secondaryCta: {
-        text: 'Explore Our Work',
+        text: 'See Live Builds',
         href: '/work',
       },
       image: '/images/hero/hero-web-development.webp',
@@ -92,44 +52,64 @@ export default function Hero() {
         'linear-gradient(90deg, rgba(8, 11, 10, 0.46) 0%, rgba(8, 11, 10, 0.32) 35%, rgba(6, 24, 18, 0.10) 55%, transparent 75%)',
     },
     {
-      id: '04',
-      category: 'CRM & LEAD MANAGEMENT',
-      headline: 'Turn Every Enquiry Into Opportunity.',
+      id: '02',
+      category: 'WEBSITE DESIGN & DEVELOPMENT',
+      headline: 'Custom websites that load fast on any phone',
       description:
-        'Organise leads, streamline follow-ups and manage your business pipeline with connected systems built for growth.',
+        'Hand-built in Next.js and Tailwind with no page-builder bloat. Every page is tested on mid-range phones and slow connections before it goes live.',
       primaryCta: {
-        text: 'Explore CRM Solutions',
-        href: '/services/crm-lead-systems',
+        text: 'Explore Web Design',
+        href: '/services/web-design-development',
       },
       secondaryCta: {
-        text: 'Book a Consultation',
-        href: '/contact',
+        text: 'See Live Builds',
+        href: '/work',
       },
       image: '/images/hero/hero-crm-lead-management.webp',
-      alt: 'Luxury Lead Analytics Dashboard and Customer Pipeline Showcase',
+      alt: 'Custom Next.js Web Performance and Lead Analytics Showcase',
       objectPosition: 'object-[75%_center] sm:object-right lg:object-[78%_center]',
       overlayGradient:
         'linear-gradient(90deg, rgba(8, 11, 10, 0.50) 0%, rgba(8, 11, 10, 0.35) 35%, rgba(8, 11, 10, 0.12) 55%, transparent 75%)',
     },
     {
-      id: '05',
-      category: 'SOCIAL MEDIA & CONTENT',
-      headline: 'Create Content That Gets Noticed.',
+      id: '03',
+      category: 'SEO & AI SEARCH',
+      headline: 'Be the business Google and AI recommend',
       description:
-        'Build a stronger digital presence through thoughtful creative, engaging content and consistent social media communication.',
+        'Technical audits, local and Maps visibility, structured data and clear answer content, so buyers find you in Google results and in AI search answers.',
       primaryCta: {
-        text: 'Explore Content Services',
-        href: '/services/content-creative',
+        text: 'Explore SEO Services',
+        href: '/services/seo-services',
       },
       secondaryCta: {
-        text: 'See Our Creative Work',
+        text: 'See Live Builds',
         href: '/work',
       },
-      image: '/images/hero/hero-social-content.webp',
-      alt: 'Digital Campaign Content Performance and Social Media Showcase',
+      image: '/images/hero/hero-marketing-performance.webp',
+      alt: 'Search Visibility and Analytics Dashboard Showcase',
       objectPosition: 'object-[78%_center] sm:object-right lg:object-[80%_center]',
       overlayGradient:
-        'linear-gradient(90deg, rgba(8, 11, 10, 0.50) 0%, rgba(8, 11, 10, 0.35) 35%, rgba(6, 24, 18, 0.12) 55%, transparent 75%)',
+        'linear-gradient(90deg, rgba(8, 11, 10, 0.52) 0%, rgba(8, 11, 10, 0.38) 35%, rgba(6, 24, 18, 0.12) 55%, transparent 75%)',
+    },
+    {
+      id: '04',
+      category: 'BRANDING & SOCIAL GROWTH',
+      headline: 'A brand that looks like you, not a template',
+      description:
+        'Logo, colour, type and a consistent social presence, built around how your customers decide, so your website and profiles look like one business.',
+      primaryCta: {
+        text: 'Explore Branding',
+        href: '/services/branding',
+      },
+      secondaryCta: {
+        text: 'See Live Builds',
+        href: '/work',
+      },
+      image: '/images/hero/hero-brand-strategy.webp',
+      alt: 'Luxury Emerald Green Brand Book and Bespoke Stationery',
+      objectPosition: 'object-[70%_center] sm:object-center lg:object-[75%_center]',
+      overlayGradient:
+        'linear-gradient(90deg, rgba(6, 20, 15, 0.55) 0%, rgba(6, 20, 15, 0.40) 35%, rgba(6, 28, 20, 0.14) 55%, transparent 75%)',
     },
   ];
 
@@ -350,7 +330,7 @@ export default function Hero() {
             <div className="font-sans text-xs sm:text-[13px] text-[#D4AF37] tracking-[0.2em] font-medium mr-1 sm:mr-2 drop-shadow-sm">
               <span className="text-[#F3EFE4] font-semibold">{slide.id}</span>
               <span className="text-white/35 mx-1.5">/</span>
-              <span className="text-white/55">05</span>
+              <span className="text-white/55">04</span>
             </div>
 
             {/* Prev Button */}

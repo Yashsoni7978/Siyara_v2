@@ -27,10 +27,10 @@ export default function Footer() {
   ];
 
   const resourceLinks = [
-    { name: 'Website Enquiries Playbook', href: '/insights/how-to-get-more-enquiries-from-your-website' },
-    { name: 'Brand Strategy Framework', href: '/insights/what-is-brand-strategy-framework' },
-    { name: 'Website Cost in Jaipur', href: '/insights/website-cost-jaipur' },
-    { name: 'Choosing a Web Agency', href: '/insights/how-to-choose-a-web-design-agency-in-jaipur' },
+    { name: 'Website Cost in India Guide', href: '/insights/website-development-cost-in-india-business-guide' },
+    { name: 'Rank in ChatGPT & AI Overviews', href: '/insights/how-to-rank-in-chatgpt-google-ai-overviews-india' },
+    { name: 'Website Redesign & SEO Guide', href: '/insights/when-to-redesign-business-website-seo-checklist' },
+    { name: 'Next.js vs WordPress for SEO', href: '/insights/nextjs-vs-wordpress-seo-core-web-vitals' },
   ];
 
   return (
@@ -57,7 +57,7 @@ export default function Footer() {
               </Link>
 
               <p className="font-sans text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed mb-6 max-w-sm">
-                A web design and SEO agency building high-performance digital solutions for businesses in Jaipur and across India.
+                Siyara Innovations is a web design, SEO and branding studio building fast, search-ready websites for businesses across India and worldwide.
               </p>
             </div>
 

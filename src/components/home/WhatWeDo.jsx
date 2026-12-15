@@ -35,41 +35,13 @@ export default function WhatWeDo() {
     return () => observer.disconnect();
   }, []);
 
-  // The 6 official core services with exact required copy and mapped luxury artwork
+  // The 4 official core services mapped to indexable service routes
   const services = [
     {
       id: '01',
-      title: 'Growth Systems & CRO',
-      description:
-        'Data-driven CRO, funnel analysis and analytics architecture to turn existing website traffic into paying clients and measurable commercial return.',
-      href: '/services/crm-lead-systems',
-      icon: TrendingUp,
-      isDark: false, // Light Ivory Card
-      image: '/images/services/service-growth-systems.webp',
-      imageAlt: 'Luxury marble plinth with green marble growth chart and golden upward arrow',
-      objectPosition: 'object-[75%_center] sm:object-[70%_bottom] lg:object-right-bottom',
-      overlayGradient:
-        'linear-gradient(180deg, rgba(243, 239, 228, 0.35) 0%, rgba(243, 239, 228, 0.10) 25%, rgba(243, 239, 228, 0.70) 52%, rgba(243, 239, 228, 0.94) 74%, #F3EFE4 100%)',
-    },
-    {
-      id: '02',
-      title: 'Brand Strategy & Identity',
-      description:
-        'Distinctive positioning, visual identities and design guidelines that help businesses command recognition and stand out in competitive markets.',
-      href: '/services/branding',
-      icon: Sparkles,
-      isDark: true, // Dark Emerald Card
-      image: '/images/services/service-brand-strategy.webp',
-      imageAlt: 'Luxury emerald green leather brand book, gold monogram and bespoke stationery',
-      objectPosition: 'object-[75%_center] sm:object-right',
-      overlayGradient:
-        'linear-gradient(180deg, rgba(6, 26, 19, 0.35) 0%, rgba(6, 26, 19, 0.10) 25%, rgba(6, 24, 18, 0.68) 52%, rgba(6, 20, 15, 0.94) 74%, #061A13 100%)',
-    },
-    {
-      id: '03',
       title: 'Website Design & Development',
       description:
-        'Custom, lightning-fast Next.js digital platforms engineered for flawless mobile experience, search visibility and conversion.',
+        'Custom Next.js sites with fast mobile pages, clean page structure, working forms and WhatsApp or call buttons that turn visits into conversations.',
       href: '/services/web-design-development',
       icon: Code2,
       isDark: false, // Light Ivory Card
@@ -80,10 +52,10 @@ export default function WhatWeDo() {
         'linear-gradient(180deg, rgba(243, 239, 228, 0.35) 0%, rgba(243, 239, 228, 0.10) 25%, rgba(243, 239, 228, 0.70) 52%, rgba(243, 239, 228, 0.94) 74%, #F3EFE4 100%)',
     },
     {
-      id: '04',
-      title: 'SEO & GEO Optimization',
+      id: '02',
+      title: 'SEO & AI Search Visibility',
       description:
-        'Advanced technical SEO and Generative Engine Optimization ensuring your brand ranks across Google search, AI Overviews and answer engines.',
+        'Technical fixes, page-level optimisation, Google Business Profile work and structured data, so search engines and AI tools can understand and recommend you.',
       href: '/services/seo-services',
       icon: Search,
       isDark: true, // Dark Emerald Card
@@ -94,29 +66,29 @@ export default function WhatWeDo() {
         'linear-gradient(180deg, rgba(6, 26, 19, 0.35) 0%, rgba(6, 26, 19, 0.10) 25%, rgba(6, 24, 18, 0.68) 52%, rgba(6, 20, 15, 0.94) 74%, #061A13 100%)',
     },
     {
-      id: '05',
-      title: 'Digital Marketing & Growth',
+      id: '03',
+      title: 'Brand Identity & Positioning',
       description:
-        'High-intent paid search, targeted media campaigns and performance creative focused on acquiring qualified business enquiries at low CAC.',
-      href: '/services/social-media-marketing',
-      icon: Megaphone,
+        'Logo, colour, typography and a clear message about what you sell and who it is for, applied consistently across your site and social profiles.',
+      href: '/services/branding',
+      icon: Sparkles,
       isDark: false, // Light Ivory Card
-      image: '/images/services/service-digital-marketing.webp',
-      imageAlt: 'Digital campaign performance analytics dashboard with Google and Meta badges',
+      image: '/images/services/service-brand-strategy.webp',
+      imageAlt: 'Luxury emerald green leather brand book, gold monogram and bespoke stationery',
       objectPosition: 'object-[75%_center] sm:object-right',
       overlayGradient:
         'linear-gradient(180deg, rgba(243, 239, 228, 0.35) 0%, rgba(243, 239, 228, 0.10) 25%, rgba(243, 239, 228, 0.70) 52%, rgba(243, 239, 228, 0.94) 74%, #F3EFE4 100%)',
     },
     {
-      id: '06',
-      title: 'AI & Business Automation',
+      id: '04',
+      title: 'Social Media & Paid Growth',
       description:
-        'Bespoke AI-powered customer workflows, CRM integration and operational automation to eliminate manual tasks and scale efficiently.',
-      href: '/services/ai-automation',
-      icon: Bot,
+        'Content calendars, creative and Meta or Google ad campaigns that point to pages built to convert, with tracking so you can see what produces enquiries.',
+      href: '/services/social-media-marketing',
+      icon: Megaphone,
       isDark: true, // Dark Emerald Card
-      image: '/images/services/service-ai-automation.webp',
-      imageAlt: 'Tablet and smartphone showcasing automated lead workflows and CRM pipelines',
+      image: '/images/services/service-digital-marketing.webp',
+      imageAlt: 'Digital campaign performance analytics dashboard with Google and Meta badges',
       objectPosition: 'object-[75%_center] sm:object-right',
       overlayGradient:
         'linear-gradient(180deg, rgba(6, 26, 19, 0.35) 0%, rgba(6, 26, 19, 0.10) 25%, rgba(6, 24, 18, 0.68) 52%, rgba(6, 20, 15, 0.94) 74%, #061A13 100%)',
@@ -153,16 +125,15 @@ export default function WhatWeDo() {
             {/* Small Label */}
             <div className="flex items-center gap-3 mb-5 sm:mb-6">
               <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.24em] text-[#D4AF37] uppercase">
-                02 — OUR SERVICES
+                01 — WHAT WE DO
               </span>
               <span className="w-10 sm:w-14 h-[1px] bg-[#D4AF37]/50 inline-block" />
             </div>
 
             {/* Main Headline */}
             <h2 className="font-roboto text-3xl sm:text-5xl lg:text-[50px] xl:text-[56px] text-[#F3EFE4] font-normal leading-[1.08] tracking-tight">
-              One integrated studio,<br />
-              six disciplines<br />
-              working <span className="text-[#D4AF37] italic font-roboto">together.</span>
+              Four services, built to<br />
+              bring in <span className="text-[#D4AF37] italic font-roboto">real enquiries</span>
             </h2>
           </motion.div>
 
@@ -175,7 +146,7 @@ export default function WhatWeDo() {
             className="lg:col-span-5 xl:col-span-5 flex flex-col justify-end lg:items-start space-y-5"
           >
             <p className="font-lora text-xs sm:text-sm text-[#A5B8AA] font-light leading-relaxed max-w-md">
-              Siyara Innovations brings strategy, creativity and technology together to help businesses build stronger brands, better digital experiences and measurable growth.
+              We build the website, make it findable, shape the brand around it and run the channels that send people to it.
             </p>
 
             <div>
@@ -190,8 +161,8 @@ export default function WhatWeDo() {
           </motion.div>
         </div>
 
-        {/* 6-Card Grid: Desktop 3x2, Tablet 2 Cols, Mobile 1 Col */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        {/* 4-Card Grid: Desktop 2x2, Mobile 1 Col */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
           {services.map((service, index) => {
             const Icon = service.icon;
             const isDark = service.isDark;

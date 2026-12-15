@@ -23,9 +23,9 @@ export default function SelectedWork() {
       id: '01',
       slug: 'anchor-ritvika-solanki',
       name: 'Anchor Ritvika Solanki',
-      industry: 'Events & Media',
+      industry: 'Events & Personal Brand',
       category: 'EVENT & MEDIA PLATFORM',
-      challenge: 'Needed a performant portfolio platform to showcase stage productions, high-profile wedding events, and manage media inquiries.',
+      challenge: 'A personal-brand site for an event host, with event categories, a showreel section and a one-tap WhatsApp booking path.',
       delivered: 'Bespoke Next.js media portfolio with high-speed video embeds, stage lookbooks, and direct inquiry capture pipeline.',
       verifiedDeliverable: 'Live Portfolio · Media Architecture · Direct Booking Pipeline',
       tags: ['Next.js Platform', 'Media Architecture', 'Inquiry Pipeline'],
@@ -37,9 +37,9 @@ export default function SelectedWork() {
       id: '02',
       slug: 'aranya-resort',
       name: 'Aranya Resort & Retreat',
-      industry: 'Hospitality',
+      industry: 'Hospitality & Direct Bookings',
       category: 'HOSPITALITY & LUXURY',
-      challenge: 'Udaipur sanctuary built around Mewar architecture required an online presence reflecting its heritage luxury and suites.',
+      challenge: 'A resort site built around room pages, an experiences section and a booking enquiry that sends guests straight to the property team.',
       delivered: 'Architectural web experience, suite discovery, Mewar heritage storytelling, and direct reservation engine integration.',
       verifiedDeliverable: 'Heritage Architecture · Reservation Engine · 0.4s Initial Paint',
       tags: ['Hospitality Platform', 'Reservation Engine', 'Heritage Branding'],
@@ -51,9 +51,9 @@ export default function SelectedWork() {
       id: '03',
       slug: 'ember-ivory-events',
       name: 'Ember & Ivory Events',
-      industry: 'Luxury Events',
+      industry: 'Luxury Event Planning',
       category: 'EVENTS & EXPERIENCES',
-      challenge: 'Luxury event production studio needed a visual storytelling showcase for high-concept destination celebrations.',
+      challenge: "A planner's site with clear service tiers, a fast mobile portfolio gallery and a short brief form for new enquiries.",
       delivered: 'Editorial event portfolio, curated campaign galleries, celebration lookbooks, and high-touch inquiry capture.',
       verifiedDeliverable: 'Editorial Event Showcase · High-Touch Lead Funnel · Curated Lookbook',
       tags: ['Editorial Showcase', 'Lead Funnel', 'Campaign Galleries'],
@@ -65,9 +65,9 @@ export default function SelectedWork() {
       id: '04',
       slug: 'tarini',
       name: 'Tarini Bridal Studio',
-      industry: 'Fashion Couture',
+      industry: 'Fashion & Appointments',
       category: 'FASHION & COUTURE',
-      challenge: 'Bridal couture label required an elegant digital storefront to showcase bespoke collections and drive boutique consultations.',
+      challenge: 'A boutique site with collection pages, a lookbook and a simple appointment request, designed for shoppers browsing on their phones.',
       delivered: 'Digital couture storefront, curated collection browsing, client wishlist flow, and consultation booking integration.',
       verifiedDeliverable: 'Couture Storefront · Wishlist Flow · Boutique Consultation Pipeline',
       tags: ['Couture Storefront', 'Wishlist Flow', 'Appointment Booking'],
@@ -79,9 +79,9 @@ export default function SelectedWork() {
       id: '05',
       slug: 'noor',
       name: 'Noor Restaurant',
-      industry: 'Food & Beverage',
+      industry: 'Fine Dining & Table Reservations',
       category: 'FOOD & BEVERAGE',
-      challenge: 'Contemporary Indian dining venue in Jaipur required a distinctive digital brand presence and dining reservation workflow.',
+      challenge: 'A restaurant site with a readable menu, a gallery and a reservation flow that works in two taps from a phone.',
       delivered: 'Gastronomy-focused brand identity, interactive dining and banquet menus, and table reservation integration.',
       verifiedDeliverable: 'Restaurant Brand Strategy · Interactive Menus · Table Booking System',
       tags: ['Restaurant Branding', 'Interactive Menus', 'Table Reservations'],
@@ -93,9 +93,9 @@ export default function SelectedWork() {
       id: '06',
       slug: 'meridian-properties',
       name: 'Meridian Properties',
-      industry: 'Real Estate',
+      industry: 'Real Estate Listings & Lead Capture',
       category: 'REAL ESTATE & PROPTECH',
-      challenge: 'Jaipur property brokerage required live listing discovery, fast client-side filters, and Schema.org real estate rich snippets.',
+      challenge: 'A property site with filterable listings, unit detail pages and a lead form that captures name and phone before sharing price details.',
       delivered: 'Dynamic property platform with 12 live listings, instant search and filtering, and comprehensive Schema.org infrastructure.',
       verifiedDeliverable: 'Live Property Engine · Schema.org Real Estate Data · 0.4s Fast Initial Paint',
       tags: ['Property Engine', 'Schema.org Markup', 'Fast Initial Paint'],
@@ -198,11 +198,11 @@ export default function SelectedWork() {
           {/* Eyebrow */}
           <div className="flex items-center gap-3 mb-5 sm:mb-6">
             <span className="text-xs font-roboto font-medium tracking-[0.24em] text-[#D4AF37]">
-              07
+              05
             </span>
             <span className="w-8 h-[1px] bg-[#D4AF37]/40" />
             <span className="text-[11px] sm:text-xs font-roboto font-semibold tracking-[0.22em] text-[#D4AF37] uppercase">
-              SELECTED ENGAGEMENTS &amp; PLATFORMS
+              SELECTED WORK
             </span>
           </div>
 
@@ -211,15 +211,15 @@ export default function SelectedWork() {
             {/* Left Column: Heading */}
             <div className="lg:col-span-7 xl:col-span-7">
               <h2 className="font-roboto text-3xl sm:text-5xl lg:text-[50px] xl:text-[56px] text-[#F3EFE4] font-normal leading-[1.08] tracking-tight">
-                Brands, Platforms &amp;<br />
-                <span className="italic font-roboto text-[#D4AF37]">Real Impact.</span>
+                Live builds you can<br />
+                <span className="italic font-roboto text-[#D4AF37]">open and test.</span>
               </h2>
             </div>
 
             {/* Right Column: Supporting Description + Explore All Link */}
             <div className="lg:col-span-5 xl:col-span-5 flex flex-col justify-between items-start lg:items-end">
               <p className="font-lora text-xs sm:text-sm text-[#A5B8AA]/85 font-normal leading-relaxed max-w-sm mb-3 lg:text-right">
-                A curated showcase of commercial digital platforms, brand architecture and web systems engineered across high-potential industries.
+                These are live, interactive industry builds from our studio. Each one shows layout speed, mobile experience and enquiry structure for a different type of business.
               </p>
 
               <Link
@@ -363,7 +363,7 @@ export default function SelectedWork() {
                       {/* Bottom Action Affordance */}
                       <div className="mt-4 pt-3 flex items-center justify-between border-t border-white/[0.08]">
                         <span className="text-xs font-roboto font-semibold tracking-[0.14em] text-[#D4AF37] group-hover:text-[#E5C378] uppercase inline-flex items-center gap-1.5 transition-colors">
-                          <span>Explore Case Study</span>
+                          <span>Inspect Build</span>
                           <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
                         </span>
 

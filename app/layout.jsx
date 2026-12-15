@@ -25,10 +25,10 @@ const lora = Lora({
 export const metadata = {
   metadataBase: new URL('https://www.siyaradigitals.com'),
   title: {
-    default: 'Web Design & SEO Agency in Jaipur | Siyara Innovations',
+    default: 'Web Design, SEO & Branding Studio | Siyara Innovations',
     template: '%s | Siyara Innovations',
   },
-  description: 'Siyara Innovations is a web design and SEO agency in Jaipur. We build fast websites, manage SEO, and grow brands for businesses in Jaipur and pan-India.',
+  description: 'Siyara Innovations builds fast custom Next.js websites, technical SEO and clear brand identities for businesses across India and worldwide.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com',
   },
@@ -36,22 +36,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com',
     siteName: 'Siyara Innovations',
-    title: 'Web Design & SEO Agency in Jaipur | Siyara Innovations',
-    description: 'Siyara Innovations is a web design and SEO agency in Jaipur. We build fast websites, manage SEO, and grow brands for businesses in Jaipur and pan-India.',
+    title: 'Web Design, SEO & Branding Studio | Siyara Innovations',
+    description: 'Siyara Innovations builds fast custom Next.js websites, technical SEO and clear brand identities for businesses across India and worldwide.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Siyara Innovations · Web Design & SEO Agency in Jaipur',
+        alt: 'Siyara Innovations · Web Design, SEO & Branding Studio',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web Design & SEO Agency in Jaipur | Siyara Innovations',
-    description: 'Siyara Innovations is a web design and SEO agency in Jaipur. We build fast websites, manage SEO, and grow brands for businesses in Jaipur and pan-India.',
+    title: 'Web Design, SEO & Branding Studio | Siyara Innovations',
+    description: 'Siyara Innovations builds fast custom Next.js websites, technical SEO and clear brand identities for businesses across India and worldwide.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
   icons: {

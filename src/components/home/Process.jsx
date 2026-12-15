@@ -11,39 +11,31 @@ export default function Process() {
   const steps = [
     {
       id: '01',
-      title: 'DISCOVER',
-      description: 'We understand your business, goals and challenges.',
+      title: 'Audit & Scope',
+      description:
+        'We review your current site, search data and goals, then agree pages, features, timeline and cost. You receive a written scope before any design work starts.',
       icon: Search,
     },
     {
       id: '02',
-      title: 'STRATEGIZE',
-      description: 'Research, analysis and data-driven strategy that creates impact.',
+      title: 'Structure & Design',
+      description:
+        'We plan page structure, content and the enquiry path first, then design layouts for mobile and desktop. You review and approve before anything is built.',
       icon: Compass,
     },
     {
       id: '03',
-      title: 'DESIGN',
-      description: 'Creative UI/UX and visual design that reflects your brand.',
-      icon: Edit3,
-    },
-    {
-      id: '04',
-      title: 'DEVELOP',
-      description: 'Clean code, fast performance and scalable development.',
+      title: 'Build & Speed Testing',
+      description:
+        'We build in Next.js, then test speed, forms, tracking and layout on real phones and connections. Issues are fixed before launch, not after your first ad click.',
       icon: Code,
     },
     {
-      id: '05',
-      title: 'LAUNCH',
-      description: 'Testing, optimization and launching with perfection.',
+      id: '04',
+      title: 'Launch & Search Setup',
+      description:
+        'We launch with redirects, sitemap, Google Search Console, analytics and structured data in place, then check indexing and errors in the first weeks after go-live.',
       icon: Rocket,
-    },
-    {
-      id: '06',
-      title: 'GROW',
-      description: 'Continuous optimization and growth that maximizes ROI.',
-      icon: TrendingUp,
     },
   ];
 
@@ -63,11 +55,11 @@ export default function Process() {
           className="flex items-center gap-3 mb-8 sm:mb-10"
         >
           <span className="text-xs font-sans font-medium tracking-[0.24em] text-[#D9B45F]">
-            05
+            07
           </span>
           <span className="h-[1px] w-8 bg-[#D9B45F]/50" />
           <span className="text-[11px] sm:text-[12px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase">
-            How We Work
+            HOW WE WORK
           </span>
         </motion.div>
 
@@ -81,11 +73,11 @@ export default function Process() {
             className="lg:col-span-7"
           >
             <h2 className="font-roboto text-3xl sm:text-5xl lg:text-7xl text-[#F3EFE3] font-normal leading-[1.05] sm:leading-[0.98] mb-4 break-words">
-              Our proven 6-step <br />
-              process to <span className="text-[#D9B45F] font-normal">success.</span>
+              Four steps from <br />
+              audit to <span className="text-[#D9B45F] font-normal">launch.</span>
             </h2>
             <p className="font-lora text-sm sm:text-base text-[#9D9B91] font-light max-w-lg leading-relaxed">
-              A structured approach that ensures clarity, quality and measurable results at every step.
+              Every project follows the same short path, so you know what happens, what you get and when.
             </p>
           </motion.div>
 
@@ -131,7 +123,7 @@ export default function Process() {
                 transition: { staggerChildren: 0.1 },
               },
             }}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 lg:gap-4 relative z-10"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6 relative z-10"
           >
             {steps.map((step, idx) => {
               const Icon = step.icon;
@@ -176,7 +168,7 @@ export default function Process() {
                   </h3>
 
                   {/* Description */}
-                  <p className="font-lora text-[11px] text-[#9D9B91] font-light leading-relaxed max-w-[160px]">
+                  <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed max-w-[260px]">
                     {step.description}
                   </p>
                 </motion.div>

@@ -159,7 +159,7 @@ export default function Navbar() {
               onClick={(e) => handleLinkClick(e, { id: 'contact', href: '/contact' })}
               className="inline-flex items-center justify-center gap-2 px-4.5 xl:px-5 py-2.5 rounded-lg border border-[#0B5A43] hover:border-[#19A878] bg-[#063C2D]/35 hover:bg-[#063C2D]/70 text-[#F3EFE4] hover:text-[#FFFFFF] text-[10.5px] xl:text-[11px] font-sans font-semibold tracking-[0.14em] uppercase transition-all duration-300 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878] group"
             >
-              <span>BOOK STRATEGY SESSION</span>
+              <span>Start a Project</span>
               <ArrowUpRight className="w-3.5 h-3.5 stroke-[2] text-[#F3EFE4] group-hover:text-[#FFFFFF] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </Link>
           </div>
@@ -284,7 +284,7 @@ export default function Navbar() {
                 onClick={(e) => handleLinkClick(e, { id: 'contact', href: '/contact' })}
                 className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-[#0B5A43] hover:border-[#19A878] bg-[#063C2D]/40 hover:bg-[#063C2D]/70 text-[#F3EFE4] text-xs font-sans font-semibold tracking-[0.16em] uppercase transition-all duration-300 min-h-[48px] shadow-sm"
               >
-                <span>BOOK STRATEGY SESSION</span>
+                <span>Start a Project</span>
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>

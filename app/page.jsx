@@ -4,92 +4,103 @@ import Marquee from '../src/components/home/Marquee';
 import SectionConnector from '../src/components/common/SectionConnector';
 
 const WhatWeDo = dynamic(() => import('../src/components/home/WhatWeDo'));
-const WhySiyara = dynamic(() => import('../src/components/home/WhySiyara'));
-const ClientExperiences = dynamic(() => import('../src/components/home/ClientExperiences'));
 const Problem = dynamic(() => import('../src/components/home/Problem'));
-const Process = dynamic(() => import('../src/components/home/Process'));
+const WhySiyara = dynamic(() => import('../src/components/home/WhySiyara'));
 const Results = dynamic(() => import('../src/components/home/Results'));
 const SelectedWork = dynamic(() => import('../src/components/home/SelectedWork'));
 const Industries = dynamic(() => import('../src/components/home/Industries'));
+const Process = dynamic(() => import('../src/components/home/Process'));
 const FinalCTA = dynamic(() => import('../src/components/home/FinalCTA'));
 
 export const metadata = {
+  title: {
+    absolute: 'Web Design, SEO & Branding Studio | Siyara Innovations',
+  },
+  description:
+    'Siyara Innovations builds fast custom Next.js websites, technical SEO and clear brand identities for businesses across India and worldwide.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com',
+  },
+  openGraph: {
+    type: 'website',
+    url: 'https://www.siyaradigitals.com',
+    siteName: 'Siyara Innovations',
+    title: 'Web Design, SEO & Branding Studio | Siyara Innovations',
+    description:
+      'Siyara Innovations builds fast custom Next.js websites, technical SEO and clear brand identities for businesses across India and worldwide.',
+    images: [
+      {
+        url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Siyara Innovations · Web Design, SEO & Branding Studio',
+      },
+    ],
+    locale: 'en_IN',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Web Design, SEO & Branding Studio | Siyara Innovations',
+    description:
+      'Siyara Innovations builds fast custom Next.js websites, technical SEO and clear brand identities for businesses across India and worldwide.',
+    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
 export default function HomePage() {
   return (
     <>
-      {/* 01 HERO - 5-SLIDE SLIDER */}
+      {/* 00 HERO - 4-SLIDE SLIDER */}
       <Hero />
 
-      {/* 02 MARQUEE */}
+      {/* MARQUEE */}
       <Marquee />
 
-      {/* 03 WHAT WE DO - 6 LUXURY CARDS */}
+      {/* 01 WHAT WE DO - 4 CORE SERVICES */}
       <div className="content-visibility-auto">
         <WhatWeDo />
       </div>
 
-      {/* Connector 03: DARK → IVORY */}
+      {/* Connector: DARK → IVORY */}
       <SectionConnector fromDark={true} />
 
-      {/* 04 WHY SIYARA - EXPANDABLE PANELS */}
-      <div className="content-visibility-auto">
-        <WhySiyara />
-      </div>
-
-      {/* Connector 04: IVORY → DARK */}
-      <SectionConnector fromDark={false} />
-
-      {/* 05 CLIENT EXPERIENCES */}
-      <div className="content-visibility-auto">
-        <ClientExperiences />
-      </div>
-
-      {/* Connector 05: DARK → IVORY */}
-      <SectionConnector fromDark={true} />
-
-      {/* 06 THE PROBLEM - INTERACTIVE CHALLENGES */}
+      {/* 02 THE PROBLEM */}
       <div className="content-visibility-auto">
         <Problem />
       </div>
 
-      {/* Connector 06: IVORY → DARK */}
+      {/* 03 WHY SIYARA */}
+      <div className="content-visibility-auto">
+        <WhySiyara />
+      </div>
+
+      {/* 04 OUR STANDARDS */}
+      <div className="content-visibility-auto">
+        <Results />
+      </div>
+
+      {/* Connector: IVORY → DARK */}
       <SectionConnector fromDark={false} />
+
+      {/* 05 SELECTED WORK */}
+      <div className="content-visibility-auto">
+        <SelectedWork />
+      </div>
+
+      {/* 06 INDUSTRIES */}
+      <div className="content-visibility-auto">
+        <Industries />
+      </div>
 
       {/* 07 HOW WE WORK */}
       <div className="content-visibility-auto">
         <Process />
       </div>
 
-      {/* Connector 07: DARK → IVORY */}
+      {/* Connector: DARK → IVORY */}
       <SectionConnector fromDark={true} />
 
-      {/* 08 MEASURABLE STANDARDS */}
-      <div className="content-visibility-auto">
-        <Results />
-      </div>
-
-      {/* Connector 08: IVORY → DARK */}
-      <SectionConnector fromDark={false} />
-
-      {/* 09 SELECTED PORTFOLIO CAROUSEL */}
-      <div className="content-visibility-auto">
-        <SelectedWork />
-      </div>
-
-      {/* 10 INDUSTRIES WE SERVE */}
-      <div className="content-visibility-auto">
-        <Industries />
-      </div>
-
-      {/* CONNECTOR: DARK → IVORY */}
-      <SectionConnector fromDark={true} />
-
-      {/* 11 FINAL CTA */}
+      {/* 08 START A PROJECT */}
       <div className="content-visibility-auto">
         <FinalCTA />
       </div>

@@ -13,51 +13,51 @@ export default function WhySiyara() {
   const principles = [
     {
       id: '01',
-      titleLine1: 'Strategy',
-      titleLine2: 'First',
-      fullTitle: 'Strategy First',
-      lead: 'Clarity before execution.',
+      titleLine1: 'Custom Next.js',
+      titleLine2: 'Code',
+      fullTitle: 'Custom Next.js Code',
+      lead: 'Faster than theme-based sites',
       description:
-        'Every project starts with research, business understanding, competitor analysis and a clear strategic direction.',
+        'Pages are written for your business, not stitched from plugins. That keeps files small, mobile loading quick and the site easy to maintain as it grows.',
       image: '/images/why-siyara/strategy.webp',
-      link: '/services/branding',
-      isEmerald: false, // Card 01 – Strategy First: Deep Ivory (#F3EFE4)
+      link: '/services/web-design-development',
+      isEmerald: false, // Card 01: Deep Ivory (#F3EFE4)
     },
     {
       id: '02',
-      titleLine1: 'Integrated',
-      titleLine2: 'Team',
-      fullTitle: 'Integrated Team',
-      lead: 'Different disciplines. One direction.',
+      titleLine1: 'Built for',
+      titleLine2: 'Enquiries First',
+      fullTitle: 'Built for Enquiries First',
+      lead: 'Every page has one job',
       description:
-        'Strategists, designers and developers work together from the same brief, ensuring consistency across every stage.',
+        'Each page has a clear next step, whether that is a call, a WhatsApp message or a form. We design the path to the enquiry before the visuals.',
       image: '/images/why-siyara/team.webp',
-      link: '/about',
-      isEmerald: true, // Card 02 – Integrated Team: Deep Emerald (#063C2D)
+      link: '/work',
+      isEmerald: true, // Card 02: Deep Emerald (#063C2D)
     },
     {
       id: '03',
-      titleLine1: 'Built to',
-      titleLine2: 'Perform',
-      fullTitle: 'Built to Perform',
-      lead: 'Designed for more than appearance.',
+      titleLine1: 'SEO Wired In',
+      titleLine2: 'From Day One',
+      fullTitle: 'SEO Wired In From Day One',
+      lead: 'Not added after launch',
       description:
-        'We build brands, websites and digital systems with performance, usability, search visibility and business growth in mind.',
+        'Page titles, headings, internal links, speed and Schema.org markup are built into the code at launch, so you are not paying to fix them later.',
       image: '/images/why-siyara/perform.webp',
-      link: '/services/web-design-development',
-      isEmerald: false, // Card 03 – Built to Perform: Deep Ivory (#F3EFE4)
+      link: '/services/seo-services',
+      isEmerald: false, // Card 03: Deep Ivory (#F3EFE4)
     },
     {
       id: '04',
-      titleLine1: 'Long-Term',
-      titleLine2: 'Partnership',
-      fullTitle: 'Long-Term Partnership',
-      lead: "The work doesn't end at launch.",
+      titleLine1: 'Direct Access',
+      titleLine2: 'to Builders',
+      fullTitle: 'Direct Access to Builders',
+      lead: 'You talk to the people building',
       description:
-        'We continue supporting optimisation, improvements, reporting and ongoing digital growth.',
+        'You discuss scope and progress with the people doing the work. That keeps decisions fast and removes the message-passing that slows most agency projects.',
       image: '/images/why-siyara/partnership.webp',
       link: '/contact',
-      isEmerald: true, // Card 04 – Long-Term Partnership: Deep Emerald (#063C2D)
+      isEmerald: true, // Card 04: Deep Emerald (#063C2D)
     },
   ];
 
@@ -91,7 +91,7 @@ export default function WhySiyara() {
           {/* Small Section Label */}
           <div className="flex items-center gap-3 mb-6 sm:mb-8">
             <span className="text-xs font-sans font-medium tracking-[0.24em] text-[#7A5813]">
-              02
+              03
             </span>
             <span className="w-8 h-[1px] bg-[#B9923F]/40" />
             <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.22em] text-[#080B0A] uppercase">
@@ -103,10 +103,10 @@ export default function WhySiyara() {
             {/* LEFT COLUMN: Editorial Headline */}
             <div className="lg:col-span-7 xl:col-span-7">
               <h2 className="font-roboto text-4xl sm:text-5xl lg:text-[56px] xl:text-[62px] text-[#080B0A] font-normal leading-[1.05] tracking-tight">
-                More than services.<br />
-                A partner for<br />
+                Why businesses<br />
+                pick us over<br />
                 <span className="italic font-roboto text-[#063C2D]">
-                  what&apos;s next
+                  page builders
                   <span className="text-[#D4AF37] font-normal not-italic">.</span>
                 </span>
               </h2>
@@ -116,7 +116,7 @@ export default function WhySiyara() {
             <div className="lg:col-span-5 xl:col-span-5 flex flex-col justify-between items-start lg:pl-6 xl:pl-8">
               <div className="border-l border-[#B9923F]/35 pl-5 sm:pl-6 mb-6 sm:mb-8">
                 <p className="font-lora text-xs sm:text-sm text-[#080B0A]/75 font-light leading-relaxed max-w-md">
-                  We bring strategy, design, technology and growth together — so your business doesn&apos;t just look better, it performs better.
+                  We write real code, plan for search from the first wireframe and keep every decision tied to enquiries.
                 </p>
               </div>
 

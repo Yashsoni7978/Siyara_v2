@@ -11,31 +11,31 @@ export default function Results() {
   const metrics = [
     {
       id: '01',
-      metric: '< 1.8s',
-      label: 'TARGET LCP PERFORMANCE',
-      description: 'Strict Core Web Vitals optimization on every production build.',
+      metric: '< 1.5s',
+      label: 'MOBILE LCP TARGET ON 4G',
+      description: 'We test main content loading on mid-range phones over real 4G, not on office Wi-Fi.',
       icon: Cpu,
     },
     {
       id: '02',
       metric: '100%',
-      label: 'STRUCTURED SEO DATA',
-      description: 'Comprehensive Schema.org graphs for Google & AI search visibility.',
-      icon: Search,
+      label: 'CUSTOM NEXT.JS & TAILWIND',
+      description: 'No bloated page-builder themes, so pages stay light and easy to change.',
+      icon: ShieldCheck,
     },
     {
       id: '03',
       metric: '16',
-      label: 'DELIVERED PROJECTS',
-      description: 'Interactive commercial platforms with live verified demonstrations.',
+      label: 'LIVE STUDIO SHOWCASES',
+      description: 'Open them on your phone and judge speed, layout and enquiry flow before you hire us.',
       icon: Target,
     },
     {
       id: '04',
-      metric: '0',
-      label: 'TEMPLATE MONOTONY',
-      description: '100% bespoke engineering in Next.js, Tailwind CSS & headless architecture.',
-      icon: ShieldCheck,
+      metric: 'Direct',
+      label: 'SEARCH & SCHEMA.ORG BUILT IN',
+      description: 'Titles, headings and structured data are part of the build, not a later add-on.',
+      icon: Search,
     },
   ];
 
@@ -52,10 +52,10 @@ export default function Results() {
         {/* Section Header */}
         <div className="mb-6 sm:mb-8 text-center max-w-2xl mx-auto">
           <span className="text-[11px] font-roboto font-semibold tracking-[0.24em] text-[#063C2D] uppercase block mb-1.5 sm:mb-2">
-            ENGINEERING EXCELLENCE
+            04 — OUR STANDARDS
           </span>
           <h2 className="font-roboto text-2xl sm:text-3xl lg:text-4xl font-normal text-[#080B0A] tracking-tight leading-tight">
-            Measurable Standards &amp; Quality Benchmarks
+            What we hold every build to
           </h2>
         </div>
 
@@ -97,7 +97,7 @@ export default function Results() {
             href="/work"
             className="inline-flex items-center gap-2 text-xs font-roboto font-semibold tracking-[0.16em] uppercase text-[#063C2D] hover:text-[#19A878] transition-colors"
           >
-            <span>Explore All 16 Delivered Projects</span>
+            <span>See all live builds</span>
             <ArrowUpRight className="w-4 h-4" />
           </Link>
         </div>
