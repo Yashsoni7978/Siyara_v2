@@ -15,7 +15,7 @@ export default function Problem() {
       title: 'Weak Positioning',
       description:
         'Unclear brand messaging and inconsistent identity make it difficult for customers to understand why they should choose your business.',
-      solutionHref: '/services/brand-strategy',
+      solutionHref: '/services/branding',
       solutionLabel: 'HOW WE SOLVE THIS',
     },
     {
@@ -31,7 +31,7 @@ export default function Problem() {
       title: 'Low Search Visibility',
       description:
         'Without a strong SEO foundation, your business becomes difficult to discover through Google and modern search platforms.',
-      solutionHref: '/services/seo-geo',
+      solutionHref: '/services/seo-services',
       solutionLabel: 'HOW WE SOLVE THIS',
     },
     {

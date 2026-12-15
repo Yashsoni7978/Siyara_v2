@@ -21,7 +21,7 @@ export const metadata = {
     index: false,
     follow: true,
   },
-  title: 'Manufacturing & Export Web Design Jaipur',
+  title: 'Manufacturing Web Design Jaipur',
   description: 'Industrial Next.js websites, B2B procurement catalog architectures, and international export SEO for manufacturers in Jaipur, Rajasthan.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/manufacturing',

@@ -29,7 +29,7 @@ export default function Capabilities() {
         {
           name: 'Brand Strategy & Identity',
           description: 'Market positioning, naming, and visual identity systems that build brand equity.',
-          href: '/services/brand-strategy',
+          href: '/services/branding',
           icon: Palette,
         },
         {
@@ -65,7 +65,7 @@ export default function Capabilities() {
         {
           name: 'SEO & GEO (AI Search)',
           description: 'Schema.org structured data, local authority, and AI search indexing.',
-          href: '/services/seo-geo',
+          href: '/services/seo-services',
           icon: Search,
         },
         {

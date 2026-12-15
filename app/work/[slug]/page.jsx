@@ -22,10 +22,10 @@ import { siteConfig } from '../../../src/data/siteConfig';
 
 function getServiceRoute(serviceName) {
   const s = (serviceName || '').toLowerCase();
-  if (s.includes('brand') || s.includes('identity')) return '/services/brand-strategy';
+  if (s.includes('brand') || s.includes('identity')) return '/services/branding';
   if (s.includes('content') || s.includes('creative') || s.includes('editorial')) return '/services/content-creative';
   if (s.includes('e-commerce') || s.includes('store') || s.includes('shop') || s.includes('boutique') || s.includes('checkout')) return '/services/ecommerce-development';
-  if (s.includes('seo') || s.includes('geo') || s.includes('search')) return '/services/seo-geo';
+  if (s.includes('seo') || s.includes('geo') || s.includes('search')) return '/services/seo-services';
   if (s.includes('ai') || s.includes('automation') || s.includes('workflow')) return '/services/ai-automation';
   if (s.includes('performance') || s.includes('media') || s.includes('ads')) return '/services/performance-marketing';
   if (s.includes('growth') || s.includes('analytics') || s.includes('conversion') || s.includes('lead')) return '/services/growth-optimization';
@@ -51,16 +51,48 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const title = `${project.name || project.title} · ${project.industry} Showcase`;
+  const projectName = project.name || project.title;
+  const htmlLen = (s) => s.replace(/&/g, '&amp;').length;
+  const fullCandidate = `${projectName} · ${project.industry} Showcase`;
+  const shortCandidate = `${projectName} · ${project.industry}`;
+  const titleObj =
+    htmlLen(`${fullCandidate} | Siyara Innovations`) <= 60
+      ? fullCandidate
+      : htmlLen(`${shortCandidate} | Siyara Innovations`) <= 60
+      ? shortCandidate
+      : {
+          absolute:
+            htmlLen(`${shortCandidate} | Siyara`) <= 60
+              ? `${shortCandidate} | Siyara`
+              : htmlLen(`${projectName} | Siyara Innovations`) <= 60
+              ? `${projectName} | Siyara Innovations`
+              : `${projectName} | Siyara`.slice(0, 60),
+        };
+  const ogTitle =
+    typeof titleObj === 'string' ? `${titleObj} | Siyara Innovations` : titleObj.absolute;
+
   const systemDescriptor = project.classification === 'INTERNAL_PROJECT'
     ? 'internal brand platform'
     : project.classification === 'LIVE_DEMO'
     ? 'interactive web showcase'
     : 'digital design concept';
-  const description = `${project.description} Explore this ${project.industry} ${systemDescriptor} presented by Siyara Innovations.`;
+  const rawDescription = `${project.description} Explore this ${project.industry} ${systemDescriptor} by Siyara Innovations.`;
+  const trimAtWord = (text, max = 155) => {
+    if (htmlLen(text) <= max) return text;
+    const sliced = text.slice(0, max - 5);
+    const lastSpace = sliced.lastIndexOf(' ');
+    const base = lastSpace > 90 ? sliced.slice(0, lastSpace) : sliced;
+    return `${base.replace(/[,;:\s-]+$/, '')}.`;
+  };
+  const description =
+    htmlLen(rawDescription) <= 155
+      ? rawDescription
+      : htmlLen(project.description) <= 155
+      ? project.description
+      : trimAtWord(project.description, 155);
 
   return {
-    title,
+    title: titleObj,
     description,
     alternates: {
       canonical: `https://www.siyaradigitals.com/work/${project.slug}`,
@@ -68,7 +100,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       type: 'article',
       url: `https://www.siyaradigitals.com/work/${project.slug}`,
-      title,
+      title: ogTitle,
       description,
       siteName: 'Siyara Innovations',
       images: [
@@ -83,7 +115,7 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: ogTitle,
       description,
       images: [project.image || 'https://www.siyaradigitals.com/images/siyara_og_image.png'],
     },

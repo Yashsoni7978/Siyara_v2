@@ -20,7 +20,7 @@ export const metadata = {
     index: false,
     follow: true,
   },
-  title: 'Education & Institute Web Design Jaipur',
+  title: 'Education Web Design Jaipur',
   description: 'Scalable Next.js websites, student admission funnels, and local education SEO for schools, coaching centers, and colleges in Jaipur, Rajasthan.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/education',
