@@ -22,6 +22,11 @@ export const APPROVED_INDEXABLE_ARTICLES = new Set([
   'what-makes-a-high-performing-website',
   'nextjs-vs-wordpress-seo-core-web-vitals',
   'coaching-institute-school-website-design-jaipur',
+  'custom-nextjs-website-price-india',
+  'fix-crawled-currently-not-indexed-google-search-console',
+  'ecommerce-website-development-cost-india',
+  'luxury-interior-designer-portfolio-website-jaipur',
+  'wedding-event-planner-website-design-jaipur',
 ]);
 
 export const BLOG_CATEGORIES = [
@@ -409,7 +414,8 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-a2",
     "slug": "custom-nextjs-website-price-india",
-    "metaTitle": "modern React Website Price India 2026",
+    "approved": true,
+    "metaTitle": "Next.js Website Cost in India (2026)",
     "metaDescription": "Custom website pricing in India: explore scope drivers, engineering ROI, headless architecture factors, and hosting considerations.",
     "title": "Custom Web Application Pricing in India (2026): What B2B Brands Actually Pay",
     "category": "Web Development",
@@ -454,7 +460,7 @@ export const BLOG_ARTICLES = [
         "content": [
           "Website development pricing for modern React varies widely depending on agency location within India:",
           "<ul><li><strong>Bengaluru, Mumbai & Delhi NCR Agencies:</strong> Top-tier agencies in Tier-1 tech hubs typically quote between tailored project investment and tailored project investment for standard corporate modern React websites, with blended developer hourly rates ranging from custom scope tiers/hr. High commercial real estate and talent acquisition overheads inflate these figures.</li><li><strong>Jaipur Engineering Studios (Siyara Innovations):</strong> Jaipur has emerged as a premier hub for elite full-stack engineering talent without Tier-1 overhead bloat. Studios like Siyara Innovations deliver identical architectural quality, modern React App Router mastery, and bespoke UI design at custom scope tiers—providing enterprise-grade web engineering at nearly 50% lower capital outlay.</li><li><strong>Freelancers & Junior Developers:</strong> Independent developers across India quote custom scope tiers for modern React builds. However, these implementations frequently lack semantic schema architecture, proper edge caching configurations, production error telemetry, and long-term maintenance accountability.</li></ul>",
-          "Learn more about evaluating engineering partners in our guide on <a href=\"/insights/how-to-choose-digital-architecture-studio-rajasthan\">choosing a digital studio in Rajasthan</a>."
+          "Learn more about evaluating engineering partners in our guide on <a href=\"/insights/how-to-choose-a-web-design-agency-in-jaipur\">choosing a web design agency in Jaipur</a>."
         ]
       },
       {
@@ -582,7 +588,8 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-a4",
     "slug": "ecommerce-website-development-cost-india",
-    "metaTitle": "E-Commerce Website Cost India 2026",
+    "approved": true,
+    "metaTitle": "E-Commerce Website Cost India (2026)",
     "metaDescription": "E-commerce website cost in India comparing Shopify and headless React builds. Review platform fees, payment gateways, and scalability benchmarks.",
     "title": "E-Commerce Website Development Cost in India (2026): The Complete Business Guide",
     "category": "E-commerce",
@@ -595,7 +602,7 @@ export const BLOG_ARTICLES = [
       "avatar": "/logo.webp",
       "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
     },
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1200&q=80",
+    "image": "/images/blog/ecommerce-website-cost-india-hero.webp",
     "executiveSummary": "E-commerce website development cost in India in 2026 spans from tailored project investment for a straightforward Shopify or WooCommerce template setup to tailored project investment for a bespoke headless modern React digital commerce platform. Choosing the correct technology platform depends on catalog size, SKU complexity, transaction volume, and performance requirements. While Shopify and WooCommerce serve entry-level D2C retailers effectively, high-growth Indian brands—such as luxury gemstone and jewellery exporters in Jaipur, boutique ethnic fashion houses, and specialty B2B manufacturers—increasingly migrate to custom headless modern React architectures. By separating the high-speed React front-end from backend commerce engines, headless stores achieve sub-1.5s mobile page loads, eliminate monthly third-party app subscription creep, and deliver superior conversion rates across mobile 4G/5G networks. Siyara Innovations designs and engineers custom e-commerce platforms engineered for rapid scale, seamless Indian payment gateway integrations (Razorpay, Cashfree, PhonePe), and maximum organic search visibility.",
     "keyTakeaways": [
       "Platform pricing tiers: Shopify (custom scope tiers setup + tailored project investment/mo), WooCommerce (custom scope tiers setup + hosting), Headless modern React (custom scope tiers custom).",
@@ -635,7 +642,7 @@ export const BLOG_ARTICLES = [
         "content": [
           "Jaipur is a global manufacturing center for coloured gemstones, fine jewellery, block-printed textiles, and handcrafted furniture. E-commerce portals for these export industries require specialized architectural capabilities:",
           "<ul><li><strong>Digital Request for Quote (RFQ) & Tiered Wholesale Pricing:</strong> Allowing international wholesale buyers to request volume pricing based on order quantity or diamond carat weight.</li><li><strong>Multi-Currency Display & Geolocation Detection:</strong> Automatically displaying prices in USD, EUR, GBP, or AED based on the visitor’s IP address, while complying with Reserve Bank of India (RBI) export invoicing guidelines.</li><li><strong>High-Resolution Zoom & 360-Degree Video Showcases:</strong> Streaming ultra-high-definition gemstone and jewelry visuals without sacrificing mobile Core Web Vitals performance.</li></ul>",
-          "Explore how Siyara Innovations architects specialized digital platforms in our <a href=\"/insights/jewellery-website-design-in-jaipur-johari-bazaar-sitapura-b2b-export-playbook\">Jaipur jewellery website playbook</a>."
+          "Explore how Siyara Innovations builds specialized e-commerce platforms in our <a href=\"/services/web-design-development\">custom web design and development services</a>."
         ]
       }
     ],
@@ -1289,9 +1296,10 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-b7",
     "slug": "luxury-interior-designer-portfolio-website-jaipur",
-    "metaTitle": "Interior Designer Website Jaipur Guide",
-    "metaDescription": "Luxury interior designer portfolio website design in Jaipur. Full-bleed gallery architecture, zero layout shifts, and high-ticket client lead funnels.",
-    "title": "Luxury Interior Designer Portfolio Website in Jaipur: Gallery Architecture & Lead Generation Guide",
+    "approved": true,
+    "metaTitle": "Interior Designer Website Guide",
+    "metaDescription": "Luxury interior designer portfolio website design in Jaipur. Full-bleed gallery layouts, zero layout shifts, and high-ticket client lead funnels.",
+    "title": "Interior Designer Portfolio Website Guide: Galleries & Lead Generation",
     "category": "Design",
     "excerpt": "How high-end interior architects and luxury design studios in C-Scheme, Civil Lines, and Vaishali Nagar build portfolio platforms that attract high-net-worth residential and commercial commissions.",
     "date": "October 13, 2026",
@@ -1302,7 +1310,7 @@ export const BLOG_ARTICLES = [
       "avatar": "/logo.webp",
       "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
     },
-    "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80",
+    "image": "/images/blog/interior-designer-website-guide-hero.webp",
     "executiveSummary": "Jaipur’s luxury architectural and interior design sector is booming, fueled by sprawling private villas in Civil Lines and C-Scheme, luxury penthouse developments in Jagatpura, and high-concept heritage hospitality projects across Rajasthan. For luxury interior design studios, an online presence cannot merely be an Instagram profile or a generic template website. High-Net-Worth Individuals (HNWIs) and commercial developers evaluate an interior architect’s design sensibilities, attention to detail, and sophistication through their digital platform. A bespoke portfolio website engineered by Siyara Innovations features editorial full-bleed visual layouts, zero Cumulative Layout Shift (CLS < 0.01), comprehensive project case studies detailing design narratives and floor plans, and curated consultation intake funnels that filter for high-budget residential and commercial commissions.",
     "keyTakeaways": [
       "Luxury interior design clients judge an architect’s aesthetic credibility within 3 seconds based on website typography, spacing, and image rendering.",
@@ -1384,7 +1392,8 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-b8",
     "slug": "wedding-event-planner-website-design-jaipur",
-    "metaTitle": "Wedding Planner Website Jaipur Guide",
+    "approved": true,
+    "metaTitle": "Event Planner Website Design Guide",
     "metaDescription": "Wedding and event planner website design in Jaipur for royal destination weddings. High-ticket NRI lead funnels, venue calculators, and WhatsApp booking.",
     "title": "Wedding & Event Planner Website Design in Jaipur: Destination Wedding Lead Generation Playbook",
     "category": "Strategy",
@@ -1397,7 +1406,7 @@ export const BLOG_ARTICLES = [
       "avatar": "/logo.webp",
       "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
     },
-    "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80",
+    "image": "/images/blog/event-planner-website-design-hero.webp",
     "executiveSummary": "Jaipur is the undisputed royal destination wedding capital of the world, hosting ultra-high-net-worth weddings across legendary heritage properties including Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, and luxury desert resorts in Kukas and Amer. For wedding planners and event architects in Rajasthan, an online presence is not a casual digital brochure—it is a high-stakes sales platform competing for high-budget wedding budgets from affluent families across India, the UK, the United States, and the UAE. Websites built on sluggish templates with cluttered photo galleries and slow mobile speeds fail to convey the meticulous luxury execution that HNWI wedding clients demand. Siyara Innovations designs and engineers bespoke wedding planning platforms featuring cinematic video reels, interactive royal venue capacity guides, automated WhatsApp wedding concierge funnels, and international SEO architecture that commands global visibility.",
     "keyTakeaways": [
       "Destination wedding clients evaluate planner sophistication through digital storytelling, visual aesthetics, and seamless mobile responsiveness.",
@@ -1657,7 +1666,8 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-c3",
     "slug": "fix-crawled-currently-not-indexed-google-search-console",
-    "metaTitle": "Fix Crawled Not Indexed India Guide",
+    "approved": true,
+    "metaTitle": "Fix Crawled Currently Not Indexed",
     "metaDescription": "How to fix Crawled Currently Not Indexed in Google Search Console for Indian websites. Resolve thin content, internal PageRank dilution, and schema issues.",
     "title": "Fix \"Crawled Currently Not Indexed\" in Google Search Console: Indian Website Remediation Guide",
     "category": "Search & SEO",
@@ -1694,7 +1704,7 @@ export const BLOG_ARTICLES = [
         "title": "02. The Five Root Causes of Indexing Refusal on Indian Websites",
         "content": [
           "Our technical audits across hundreds of Indian domains reveal five recurring architectural failures causing \"Crawled - currently not indexed\":",
-          "<ol><li><strong>Thin & Substandard Content (The 300-Word Trap):</strong> Service or location pages containing only 200–400 words of superficial marketing copy. Google’s Helpful Content system demotes thin commercial pages that fail to answer user intent thoroughly. Every commercial page should exceed 950+ words of structured, data-dense content.</li><li><strong>Internal PageRank Starvation (Orphan URLs):</strong> URLs buried four or more clicks deep in the site architecture with zero internal links from the homepage or main navigation. If your own website does not link contextually to a page, Google assumes it is unimportant.</li><li><strong>Programmatic Keyword Cannibalization:</strong> Generating dozens of nearly identical city or neighborhood pages (e.g., \"Web Design in Malviya Nagar\", \"Web Design in Vaishali Nagar\", \"Web Design in Mansarovar\") with identical paragraphs where only the location name is swapped. Google identifies these as doorway pages and suppresses indexation.</li><li><strong>Slow JavaScript Hydration Timeouts:</strong> Complex client-side JavaScript applications that take more than 5 seconds to render on Google’s headless Web Rendering Service (WRS). If the crawler encounters a blank white screen before hydration finishes, it indexes nothing.</li><li><strong>Conflicting Canonical or Meta Robot Directives:</strong> Discrepancies between self-referencing canonical tags, sitemap entries, and internal anchor text.</li></ol>",
+          "<ol><li><strong>Thin & Substandard Content (The 300-Word Trap):</strong> Service or location pages containing only 200–400 words of superficial marketing copy. Google’s Helpful Content system demotes thin commercial pages that fail to answer user intent thoroughly. Every commercial page should exceed 950+ words of structured, data-dense content.</li><li><strong>Internal PageRank Starvation (Orphan URLs):</strong> URLs buried four or more clicks deep in the site architecture with zero internal links from the homepage or main navigation. If your own website does not link contextually to a page, Google assumes it is unimportant.</li><li><strong>Programmatic Keyword Cannibalization:</strong> Generating dozens of nearly identical city or neighborhood pages (e.g., \"Web Design in South Jaipur\", \"Web Design in Vaishali Nagar\", \"Web Design in Mansarovar\") with identical paragraphs where only the location name is swapped. Google identifies these as doorway pages and suppresses indexation.</li><li><strong>Slow JavaScript Hydration Timeouts:</strong> Complex client-side JavaScript applications that take more than 5 seconds to render on Google’s headless Web Rendering Service (WRS). If the crawler encounters a blank white screen before hydration finishes, it indexes nothing.</li><li><strong>Conflicting Canonical or Meta Robot Directives:</strong> Discrepancies between self-referencing canonical tags, sitemap entries, and internal anchor text.</li></ol>",
           "Explore our front-end architecture standards in our <a href=\"/services/web-design-development\">custom web development services</a>."
         ]
       },
