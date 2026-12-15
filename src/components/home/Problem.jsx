@@ -12,42 +12,34 @@ export default function Problem() {
   const challenges = [
     {
       id: '01',
-      title: 'Weak Positioning',
+      title: 'Slow, bloated websites burning ad spend',
       description:
-        'Unclear brand messaging and inconsistent identity make it difficult for customers to understand why they should choose your business.',
-      solutionHref: '/services/branding',
-      solutionLabel: 'HOW WE SOLVE THIS',
-    },
-    {
-      id: '02',
-      title: 'Poor Digital Experience',
-      description:
-        'An outdated or poorly structured website creates friction, reduces trust and loses potential enquiries.',
+        'Heavy themes, oversized images and stacked plugins make pages crawl on a mid-range phone. Visitors leave before the page loads, and you still pay for every click.',
       solutionHref: '/services/web-design-development',
       solutionLabel: 'HOW WE SOLVE THIS',
     },
     {
-      id: '03',
-      title: 'Low Search Visibility',
+      id: '02',
+      title: 'Invisible on Google Search, Maps and AI answers',
       description:
-        'Without a strong SEO foundation, your business becomes difficult to discover through Google and modern search platforms.',
+        'Weak page structure, missing or inconsistent business details and no clear answers mean competitors get shown instead. Buyers asking Google or an AI tool never see your name.',
       solutionHref: '/services/seo-services',
       solutionLabel: 'HOW WE SOLVE THIS',
     },
     {
-      id: '04',
-      title: 'Disconnected Marketing',
+      id: '03',
+      title: 'Generic visual identity that looks like a template',
       description:
-        'Disconnected campaigns, social channels and advertising efforts make it difficult to generate consistent results.',
-      solutionHref: '/services/performance-marketing',
+        'When your logo, colours and wording look like every other business in your category, buyers cannot tell why you are different and compare only on price.',
+      solutionHref: '/services/branding',
       solutionLabel: 'HOW WE SOLVE THIS',
     },
     {
-      id: '05',
-      title: 'Manual Operations',
+      id: '04',
+      title: 'Traffic and social activity that never turn into enquiries',
       description:
-        'Repetitive processes and disconnected tools consume valuable time and prevent businesses from scaling efficiently.',
-      solutionHref: '/services/ai-automation',
+        'Posts and ads attract attention, but the profile, landing page and follow-up are not set up to capture it. Likes pile up while the phone stays quiet.',
+      solutionHref: '/services/social-media-marketing',
       solutionLabel: 'HOW WE SOLVE THIS',
     },
   ];
@@ -84,7 +76,7 @@ export default function Problem() {
             {/* Section Eyebrow */}
             <div className="flex items-center gap-3 mb-6 sm:mb-8">
               <span className="text-xs font-sans font-medium tracking-[0.24em] text-[#B9923F]">
-                04
+                02
               </span>
               <span className="h-[1px] w-8 bg-[#0B5A43]/30" />
               <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.22em] text-[#080B0A] uppercase">
@@ -94,19 +86,19 @@ export default function Problem() {
 
             {/* Main Headline */}
             <h2 className="font-roboto text-3xl sm:text-5xl lg:text-[50px] xl:text-[58px] text-[#080B0A] font-normal leading-[1.08] tracking-tight mb-4 sm:mb-6">
-              Your business<br />
-              doesn&apos;t need just<br />
-              <span className="italic font-roboto text-[#19A878]">a website.</span>
+              Where websites<br />
+              quietly lose<br />
+              <span className="italic font-roboto text-[#19A878]">you money</span>
             </h2>
 
             {/* Supporting Line */}
-            <p className="font-lora text-[11px] sm:text-xs font-semibold tracking-[0.22em] text-[#080B0A]/75 uppercase mb-6 sm:mb-8">
-              IT NEEDS A DIGITAL SYSTEM THAT PERFORMS.
+            <p className="font-lora text-xs sm:text-sm font-medium text-[#080B0A]/85 leading-relaxed max-w-md mb-4 sm:mb-5">
+              Most businesses do not have a traffic problem. They have a leak between the click and the enquiry.
             </p>
 
             {/* Context Paragraph */}
             <p className="font-lora text-xs sm:text-sm text-[#101613]/75 font-light leading-relaxed max-w-md mb-8 sm:mb-10">
-              Most businesses already have a website. The real challenge is that it doesn&apos;t bring the right people, doesn&apos;t communicate your brand clearly, and doesn&apos;t work as hard as it should.
+              Ads, search and social can send people to you. If the page is slow, unclear or hard to contact, those visits are paid for and wasted.
             </p>
 
             {/* Concluding Statement Callout */}

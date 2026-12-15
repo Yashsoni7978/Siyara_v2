@@ -13,39 +13,35 @@ export default function Industries() {
   const industries = [
     {
       id: '01',
-      name: 'REAL ESTATE',
+      name: 'REAL ESTATE & DEVELOPERS',
+      description:
+        'Buyers want floor plans, prices, RERA details and a fast way to talk. Pages must load quickly and capture leads without a heavy brochure.',
       href: '/industries/real-estate',
       image: '/images/industries/real-estate.webp',
     },
     {
       id: '02',
-      name: 'HEALTHCARE & CLINICS',
+      name: 'CLINICS & HEALTHCARE',
+      description:
+        'Patients search symptoms and doctors, then look for credentials, treatment detail and an easy way to book. Treatment pages and one-tap contact matter.',
       href: '/industries/healthcare',
       image: '/images/industries/healthcare.webp',
     },
     {
       id: '03',
-      name: 'JEWELLERY & LUXURY',
-      href: '/industries/jewellery-luxury',
-      image: '/images/industries/jewellery-luxury.webp',
-    },
-    {
-      id: '04',
-      name: 'INTERIOR DESIGN',
+      name: 'INTERIOR DESIGN & ARCHITECTURE',
+      description:
+        'Clients judge taste in seconds. They need sharp project galleries, honest scope and process information, and a simple route to book a consultation.',
       href: '/industries/interior-design',
       image: '/images/industries/interior-design.webp',
     },
     {
-      id: '05',
-      name: 'EVENTS & EXPERIENCES',
+      id: '04',
+      name: 'EVENTS & HOSPITALITY',
+      description:
+        'Planners and venues sell on visuals and trust. Buyers want fast-loading galleries, clear packages and a direct path to check availability.',
       href: '/industries/event-management',
       image: '/images/industries/hospitality.webp',
-    },
-    {
-      id: '06',
-      name: 'E-COMMERCE & D2C',
-      href: '/industries/ecommerce',
-      image: '/images/industries/ecommerce.webp',
     },
   ];
 
@@ -103,11 +99,11 @@ export default function Industries() {
           {/* Eyebrow */}
           <div className="flex items-center gap-3 mb-4 sm:mb-5">
             <span className="text-xs font-sans font-medium tracking-[0.24em] text-[#D4AF37]">
-              03
+              06
             </span>
             <span className="w-8 h-[1px] bg-[#D4AF37]/40" />
             <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.22em] text-[#D4AF37] uppercase">
-              BUILT FOR AMBITIOUS INDUSTRIES
+              INDUSTRIES
             </span>
           </div>
 
@@ -115,14 +111,14 @@ export default function Industries() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
             <div className="lg:col-span-7 xl:col-span-7">
               <h2 className="font-roboto text-3xl sm:text-4xl lg:text-[46px] xl:text-[50px] text-[#F3EFE4] font-normal leading-[1.08] tracking-tight">
-                Industries We{' '}
-                <span className="italic font-roboto text-[#D4AF37]">Empower.</span>
+                Industries where the{' '}
+                <span className="italic font-roboto text-[#D4AF37]">website does real work</span>
               </h2>
             </div>
 
             <div className="lg:col-span-5 xl:col-span-5 flex lg:justify-end">
               <p className="font-lora text-xs sm:text-[13px] text-[#A5B8AA]/80 font-light leading-relaxed max-w-xs lg:text-right">
-                Strategic branding, digital platforms and growth systems for high-potential industries.
+                These are the sectors where buyers research online first, and where a slow or unclear site costs the most.
               </p>
             </div>
           </div>
@@ -149,26 +145,33 @@ export default function Industries() {
                       : 'hover:bg-white/[0.02]'
                   }`}
                 >
-                  {/* Left: Number & Industry Name */}
-                  <div className="flex items-center gap-4 sm:gap-6 min-w-0">
+                  {/* Left: Number, Industry Name & Description */}
+                  <div className="flex items-start gap-4 sm:gap-6 min-w-0 pr-3">
                     <span
-                      className={`text-xs font-sans font-medium transition-colors duration-200 ${
+                      className={`text-xs font-sans font-medium pt-0.5 transition-colors duration-200 ${
                         isActive ? 'text-[#D4AF37]' : 'text-white/40 group-hover:text-white/70'
                       }`}
                     >
                       {item.id}
                     </span>
 
-                    <Link
-                      href={item.href}
-                      className={`text-xs sm:text-[13px] font-sans font-semibold tracking-[0.16em] uppercase transition-colors duration-200 truncate ${
-                        isActive
-                          ? 'text-[#D4AF37]'
-                          : 'text-[#F3EFE4] group-hover:text-[#D4AF37]'
-                      }`}
-                    >
-                      {item.name}
-                    </Link>
+                    <div className="min-w-0">
+                      <Link
+                        href={item.href}
+                        className={`text-xs sm:text-[13px] font-sans font-semibold tracking-[0.16em] uppercase transition-colors duration-200 block ${
+                          isActive
+                            ? 'text-[#D4AF37]'
+                            : 'text-[#F3EFE4] group-hover:text-[#D4AF37]'
+                        }`}
+                      >
+                        {item.name}
+                      </Link>
+                      {item.description && (
+                        <p className="font-lora text-[11px] sm:text-xs text-[#A5B8AA]/75 font-light leading-relaxed mt-1">
+                          {item.description}
+                        </p>
+                      )}
+                    </div>
                   </div>
 
                   {/* Right: Diagonal Arrow Icon */}
