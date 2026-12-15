@@ -700,7 +700,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
 
           {/* Headline */}
           <h2 className="font-roboto text-4xl sm:text-5xl lg:text-[60px] text-[#F3EFE4] font-normal leading-[1.1] tracking-tight mb-5 sm:mb-6 max-w-3xl mx-auto">
-            Ready to Elevate Your{' '}
+            Ready to Upgrade Your{' '}
             <span className="font-lora italic text-[#E5C378]">
               {service.name.split('&')[0].trim()}?
             </span>

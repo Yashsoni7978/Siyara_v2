@@ -6,147 +6,147 @@
 
 export const SERVICES_DATA = {
   "web-design-development": {
-    "name": "Bespoke Website Design & Corporate Web Studio",
-    "serviceType": "Corporate Website Design & Digital Brand Experience",
-    "h1Title": "Bespoke Website Design & Corporate Web Studio in Jaipur",
-    "metaTitle": "Website Design Company Jaipur",
-    "metaDescription": "Bespoke website design and corporate web studio in Jaipur. Luxury brand aesthetics, mobile-first responsive UX, and headless CMS portals for businesses.",
-    "questionH2": "How Does Bespoke Website Design Drive Enterprise Brand Authority?",
-    "citabilityAnswer": "Many established businesses, luxury retailers, and healthcare providers in Jaipur struggle to command premium market positioning because their websites rely on off-the-shelf templates and generic visual page builders that degrade client trust and dilute brand prestige. Siyara Innovations creates bespoke corporate website designs engineered for visual authority, editorial elegance, and responsive cross-device performance. We deconstruct brand aesthetics into mathematical design systems, pairing bespoke serif typography and high-contrast color tokens with fluid mobile-first responsive layouts that render impeccably from 360px smartphones to 4K displays. Rather than using rigid monolithic CMS themes, our designs integrate with headless content management platforms (Sanity, Strapi), empowering marketing teams to publish campaigns effortlessly without breaking design integrity. By synchronizing editorial visual craft with strict Next.js performance standards—achieving Largest Contentful Paint under 1.8 seconds, minimal Cumulative Layout Shift, and sub-80ms Interaction to Next Paint—we transform corporate websites into modern digital flagships that inspire immediate confidence from high-ticket commercial clients across Jaipur, Rajasthan, and pan-India markets.",
+    "name": "Custom Website Design & Next.js Development",
+    "serviceType": "Custom Website Design & Next.js Development",
+    "h1Title": "Custom Website Design & Next.js Development",
+    "metaTitle": "Custom Web Design & Next.js Dev",
+    "metaDescription": "Custom Next.js websites with fast mobile pages, built-in SEO structure and clear enquiry flows, for businesses across India and worldwide.",
+    "questionH2": "Why do custom Next.js websites outperform template page builders?",
+    "citabilityAnswer": "A custom Next.js website ships only the code each page needs, while template page builders load plugins, styles and scripts on every page. That difference decides mobile speed. Our target is main content visible in under 1.5 seconds on a 4G connection, tested on mid-range phones. Custom builds also let us write titles, headings, internal links and Schema.org markup directly into the code, instead of relying on plugin settings. If your team edits content often, we connect a headless CMS such as Sanity or Strapi, so non-developers can update text, blogs and images without touching the code.",
     "deepDive": [
       {
-        "title": "Template Monotony & Generic Regional Aesthetics",
-        "challenge": "Off-the-shelf WordPress themes look identical to hundreds of regional competitors, projecting an amateur perception that destroys pricing power during high-value client acquisition.",
-        "solution": "We craft bespoke Figma design systems with custom typography hierarchies, mathematical grids, and tailored brand tokens that establish distinct brand authority."
+        "title": "Slow themes and plugin bloat hurting mobile speed and ad ROI",
+        "challenge": "Themes load sliders, fonts and plugin scripts on every page. On a mid-range phone over 4G the page takes seconds to appear, and paid clicks leave before reading anything.",
+        "solution": "We replace the theme with lean Next.js pages, compress images to WebP or AVIF, load third-party scripts late and test on real phones until speed targets are met."
       },
       {
-        "title": "Mobile Viewport Breakage & Touch Target Friction",
-        "challenge": "Desktop-first agency layouts frequently break on modern smartphone screens, obscuring navigation bars and causing mobile visitors to abandon the site in frustration.",
-        "solution": "We engineer fluid responsive components with 44px+ touch-accessible hit targets, prioritized mobile visual hierarchies, and zero horizontal overflow across any viewport."
+        "title": "Websites that look fine on desktop but leak enquiries on phones",
+        "challenge": "Forms are too long, buttons sit below the fold and text is hard to tap. Most visitors arrive on phones, so enquiries quietly drop while the desktop version looks fine.",
+        "solution": "We design mobile first, with short forms, sticky call and WhatsApp buttons, readable type and clear next steps. Then we test the full enquiry path on real devices."
       },
       {
-        "title": "Bloated Page Builders vs Headless CMS Publishing",
-        "challenge": "Visual drag-and-drop builders generate bloated DOM trees and slow down page updates, leaving corporate marketing teams paralyzed when publishing new landing pages.",
-        "solution": "We implement headless Sanity and Strapi CMS platforms, providing intuitive editorial workspaces that allow non-technical teams to deploy pages in minutes safely."
+        "title": "Fragile templates teams are afraid to update",
+        "challenge": "Years of plugins and quick edits leave a site where one update can break a page. Teams stop touching it, and the content slowly goes out of date.",
+        "solution": "We build with clean, reusable components and, where needed, a headless CMS. Your team edits content safely, and developers can change layouts without side effects across the site."
       }
     ],
     "techStack": [
-      "Figma Enterprise Design Systems",
-      "Tailwind CSS v4 Utility Framework",
+      "Next.js",
+      "React",
+      "Tailwind CSS",
       "Headless CMS (Sanity / Strapi)",
-      "Responsive CSS Grid & Flexbox",
-      "SVG Vector Graphic Optimization",
-      "WebP / AVIF Next-Gen Image Pipelines",
-      "WCAG 2.1 AA Accessibility Standards",
-      "Variable Typography & Font Optimization"
+      "WebP/AVIF Image Pipeline",
+      "Technical SEO & Schema.org",
+      "Vercel Edge Hosting",
+      "Analytics & Conversion Tracking"
     ],
     "deliverables": [
-      "Bespoke Figma Interactive Prototypes & Design Tokens",
-      "Mobile-First Responsive Layouts (Tested 360px to 4K)",
-      "Headless CMS Integration with Intuitive Editor Access",
-      "Core Web Vitals & Image Optimization",
-      "Complete Brand Typography & Palette Design System",
-      "Cross-Browser & WCAG 2.1 AA Accessibility Certification"
+      "Custom page designs for mobile and desktop, approved before build",
+      "Production Next.js and Tailwind CSS code, deployed on Vercel",
+      "Technical SEO setup: metadata, sitemap, redirects and Schema.org markup",
+      "Enquiry forms, WhatsApp and call buttons with tracking",
+      "Speed test results for key mobile and desktop pages",
+      "Analytics and conversion tracking configured before launch"
     ],
     "process": [
       {
         "step": "01",
-        "title": "Brand Visual Discovery",
+        "title": "Audit & Scope",
         "timeline": "Week 1",
-        "desc": "Audit existing visual assets, evaluate competitor design benchmarks, and establish editorial moodboards."
+        "desc": "We review your current site, search data and goals, then agree pages, features and cost. You receive a written scope before any design starts."
       },
       {
         "step": "02",
-        "title": "Wireframing & Systems",
+        "title": "Structure & Design",
         "timeline": "Weeks 2–3",
-        "desc": "Craft mobile-first wireframes, responsive UI components, typography hierarchies, and interactive Figma prototypes."
+        "desc": "We plan page structure, content and the enquiry path, then design mobile and desktop layouts. You review and approve them before anything is built."
       },
       {
         "step": "03",
-        "title": "Front-End Assembly",
-        "timeline": "Weeks 4–5",
-        "desc": "Build responsive components in Next.js and Tailwind CSS, connecting headless CMS content schemas."
+        "title": "Next.js Build & Speed QA",
+        "timeline": "Weeks 3–5",
+        "desc": "We build the site, connect forms and tracking, then test speed and layout on real phones. Problems are fixed before launch, not after your first ad click."
       },
       {
         "step": "04",
-        "title": "UX Polish & Launch",
-        "timeline": "Week 6",
-        "desc": "Conduct multi-device usability tests, optimize image assets for fast visual loading and low layout shift, and execute production launch."
+        "title": "Launch, Redirects & Search Setup",
+        "timeline": "Week 5–6",
+        "desc": "We launch with redirects, sitemap, Search Console and analytics in place, then check indexing and errors during the first weeks after go-live."
       }
     ],
     "subServices": [
-      "Bespoke Corporate Website Design",
-      "Luxury Brand Digital Experiences",
-      "Mobile-First Responsive UI/UX Systems (360px–4K)",
+      "Custom Corporate Website Design",
+      "Fast Mobile-First Layouts (360px–4K)",
       "Headless CMS Content Portals (Sanity & Strapi)",
-      "Conversion-Driven Visual Design"
+      "Technical SEO & Schema.org Markup",
+      "Conversion-Focused Enquiry Flows"
     ],
     "relatedServices": [
       {
-        "slug": "web-development",
-        "title": "Custom Web Application & Next.js Development",
-        "desc": "Full-stack software development, serverless APIs, and dynamic database integrations."
+        "slug": "seo-services",
+        "title": "SEO & AI Search Visibility",
+        "desc": "Technical SEO, local search and structured data so your new site is found on Google and AI tools."
       },
       {
-        "slug": "brand-strategy",
-        "title": "Brand Strategy & Market Positioning",
-        "desc": "Define your market category, core commercial pillars, and distinct pricing power."
+        "slug": "branding",
+        "title": "Brand Identity & Positioning",
+        "desc": "Clear positioning, logo and visual guidelines so your website, profiles and print material look consistent."
       },
       {
-        "slug": "seo-geo",
-        "title": "Generative Engine Optimization & Technical SEO",
-        "desc": "Secure authoritative visibility across Google Search, SearchGPT, and Perplexity."
+        "slug": "social-media-marketing",
+        "title": "Social Media & Paid Growth",
+        "desc": "Content and tracked ad campaigns that send people to pages built to convert them."
       }
     ],
     "faqs": [
       {
-        "q": "Why is bespoke website design better than pre-made WordPress templates?",
-        "a": "Bespoke website design is tailored specifically to your brand narrative, buyer psychology, and conversion funnels without the 40+ third-party plugins that bloat templates, ensuring strong brand trust and fast, responsive loading."
+        "q": "Why build in Next.js instead of a WordPress template?",
+        "a": "Template sites load plugins and scripts on every page, which slows mobile pages and complicates SEO. Next.js lets us ship only what each page needs and write search structure into the code. WordPress can still suit heavy editing teams, so we pair Next.js with a headless CMS when needed."
       },
       {
-        "q": "How do you ensure our corporate website looks perfect across all mobile smartphones?",
-        "a": "We design and stress-test every component against mobile viewports (360px to 430px) before desktop, ensuring thumb-friendly 44px+ touch targets, minimal layout shifts, and responsive rendering on Indian cellular networks."
+        "q": "How do you make sure the site loads fast on mobile phones?",
+        "a": "We set a target of main content in under 1.5 seconds on 4G, then compress images, limit fonts, delay non-essential scripts and test on mid-range phones. After launch we check real-user data, because lab scores alone can hide problems."
       },
       {
-        "q": "Can our internal marketing team update website text and photos without technical knowledge?",
-        "a": "Yes. We integrate intuitive headless CMS platforms like Sanity or Strapi, giving your team structured visual editors to update copy, blog articles, and photography without altering code."
+        "q": "Can our team edit text, blogs, and images without a developer?",
+        "a": "Yes, if you want that. We can connect a headless CMS such as Sanity or Strapi, so your team edits text, blog posts and images in a simple dashboard. Layout and code stay protected, which prevents accidental breakage."
       },
       {
-        "q": "How many design revisions and feedback rounds are included in your website design process?",
-        "a": "Our structured design sprints include dedicated feedback cycles during wireframing, high-fidelity Figma prototyping, and pre-launch staging to ensure 100% alignment before going live."
+        "q": "Will switching to a new website hurt our current Google rankings?",
+        "a": "It can if URLs, titles and content change carelessly. We list every live URL, map each one to its new page with permanent redirects, keep what already ranks and monitor Search Console after launch. Small movement is normal, and we fix problems quickly."
       },
       {
-        "q": "How long does a complete bespoke website design and launch typically take?",
-        "a": "A typical bespoke corporate website design takes 3 to 5 weeks from initial moodboard exploration and Figma prototyping to final QA and live production deployment."
+        "q": "How long does a custom website project usually take?",
+        "a": "Most custom website projects take about five to six weeks from audit to launch: one week for scope, two for structure and design, and two to three for build and testing. Larger sites with many pages or integrations take longer."
       }
     ],
-    "disciplineTag": "03 — WEB & DIGITAL EXPERIENCES",
+    "disciplineTag": "01 — WEB DESIGN & DEVELOPMENT",
     "benchmarks": [
-      "Responsive Fluid Layouts (360px–4K)",
-      "Strict Core Web Vitals Standards",
-      "Headless CMS Publishing Access",
-      "WCAG 2.1 AA Accessibility Standards"
+      "Under 1.5s mobile LCP target",
+      "Clean, plugin-free code",
+      "Schema.org built in",
+      "Optional headless CMS"
     ],
-    "heroHeadlineMain": "High-Performance Web Platforms",
-    "heroHeadlineAccent": "Engineered to Perform.",
-    "heroSubtitle": "We design and build bespoke, high-performance web platforms on Next.js that blend editorial luxury design with lightning-fast sub-second loading speeds.",
+    "heroHeadlineMain": "Fast custom websites",
+    "heroHeadlineAccent": "built to get enquiries",
+    "heroSubtitle": "We design and build custom websites in Next.js and Tailwind CSS, with no page-builder bloat. Every page is fast on mobile, structured for search and ready to capture enquiries.",
     "heroImage": "/images/services/service-web-development.webp",
     "industryApplications": [
       {
-        "name": "Real Estate Developers",
-        "desc": "Interactive floor plans, virtual property tours, and instant WhatsApp inquiry routing for flagship projects."
+        "name": "Real Estate & Developers",
+        "desc": "Buyers want floor plans, prices and RERA details fast. We build quick project pages with filters, lead capture and a clear path to WhatsApp."
       },
       {
-        "name": "Luxury Healthcare & Hospitals",
-        "desc": "Doctor directory, zero-friction appointment booking, and patient intake workflows."
+        "name": "Clinics & Healthcare",
+        "desc": "Patients look for doctors, treatments and credentials. We build clear treatment pages, profile details and one-tap booking by call or WhatsApp."
       },
       {
-        "name": "B2B Exporters & Manufacturers",
-        "desc": "Multi-lingual product catalogues, RFQ generation engines, and international CDN performance."
+        "name": "Interior Design & Architecture",
+        "desc": "Clients judge taste in seconds. We build sharp project galleries that load quickly, explain your process and make consultation requests simple."
       },
       {
-        "name": "Professional & Legal Services",
-        "desc": "Authority-led partner profiles, case study archives, and high-trust confidential consultation funnels."
+        "name": "Events & Hospitality",
+        "desc": "Planners and venues sell on visuals and trust. We build fast galleries, clear packages and enquiry forms that check availability quickly."
       }
     ]
   },
@@ -1749,10 +1749,10 @@ export const SERVICES_DATA = {
 
 export const SERVICE_RELATED_ARTICLES = {
   "web-design-development": [
-    "how-to-get-more-enquiries-from-your-website",
-    "website-cost-jaipur",
-    "best-web-design-company-jaipur",
-    "how-to-choose-a-web-design-agency-in-jaipur"
+    "custom-nextjs-website-price-india",
+    "website-development-cost-in-india-business-guide",
+    "ecommerce-website-development-cost-india",
+    "when-to-redesign-business-website-seo-checklist"
   ],
   "web-development": [
     "website-cost-jaipur",

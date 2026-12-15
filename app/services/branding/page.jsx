@@ -16,8 +16,8 @@ import {
 import JsonLd, { buildBreadcrumbs, buildServiceSchema, buildFaqSchema } from '../../../src/components/common/JsonLd';
 
 export const metadata = {
-  title: 'Brand Strategy & Logo Design',
-  description: 'Bespoke brand strategy and visual identity design in Jaipur. We craft distinct logos, design systems, and messaging guidelines that build lasting trust.',
+  title: 'Brand Identity & Positioning',
+  description: 'Clear brand positioning, logo design, typography and guidelines for businesses across India and worldwide, applied consistently across web and print.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/services/branding',
   },
@@ -25,42 +25,42 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/services/branding',
     siteName: 'Siyara Innovations',
-    title: 'Brand Strategy & Logo Design | Siyara Innovations',
-    description: 'Bespoke brand strategy and visual identity design in Jaipur. We craft distinct logos, design systems, and messaging guidelines that build lasting trust.',
+    title: 'Brand Identity & Positioning | Siyara Innovations',
+    description: 'Clear brand positioning, logo design, typography and guidelines for businesses across India and worldwide, applied consistently across web and print.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Brand Strategy & Visual Identity Jaipur · Siyara Innovations',
+        alt: 'Brand Identity & Positioning · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Brand Strategy & Logo Design Jaipur | Siyara Innovations',
-    description: 'Bespoke brand strategy and visual identity design in Jaipur. We craft distinct logos, design systems, and messaging guidelines that build lasting trust.',
+    title: 'Brand Identity & Positioning | Siyara Innovations',
+    description: 'Clear brand positioning, logo design, typography and guidelines for businesses across India and worldwide, applied consistently across web and print.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
 const faqs = [
   {
-    q: 'How long does a full brand identity engagement take with Siyara Innovations?',
-    a: 'A complete branding engagement typically requires 3 to 6 weeks. This structured process encompasses market research, brand positioning workshops, visual identity concept explorations, refinement cycles, and comprehensive brand guideline documentation.',
+    q: 'How long does a full brand identity project take?',
+    a: 'A full identity project typically takes four to six weeks: about one week for positioning, two for logo and visual direction, and one to two for guidelines and files. Smaller scopes can move faster. Delays usually come from slow feedback rounds, so we agree review dates upfront.',
   },
   {
-    q: 'What assets are included in your branding and logo design deliverables?',
-    a: 'Our deliverables include primary and secondary logo marks, responsive icon variants, complete color token systems, custom typography scales, digital and print stationery mockups, social media avatar kits, and an exhaustive Brand Guidelines manual.',
+    q: 'What exact files and deliverables do we receive at handover?',
+    a: 'You receive logo files in vector and image formats such as SVG, PDF and PNG, colour and font specifications, a brand guidelines document, and templates for core materials such as social posts and a business card. We confirm the exact list in writing before starting.',
   },
   {
-    q: 'Does Siyara Innovations help with brand positioning and copy messaging?',
-    a: 'Yes. Visual design without strategic positioning often fails to differentiate. We define your category space, value propositions, elevator pitches, and voice and tone guidelines so your entire team communicates with unified clarity.',
+    q: 'Do you write brand messaging and positioning, or only design the logo?',
+    a: 'Yes, we write the positioning statement, core message and short descriptors before designing, because visuals without a clear message look good but say little. If you already have positioning, we review it and design around it instead of starting again.',
   },
   {
-    q: 'Do you transfer full intellectual property and source vector files?',
-    a: 'Upon project completion and final milestone clearance, full copyright ownership and vector production source files (AI, SVG, EPS, PDF, and high-resolution PNG/JPG) are unconditionally transferred to your business.',
+    q: 'Do we get full ownership and editable source files once completed?',
+    a: 'Yes. Once the project is paid in full, you own the final logo, colours and guidelines, and we hand over the editable source files. We confirm ownership terms in writing in the project agreement, including any licensed fonts that need separate purchase.',
   },
 ];
 
@@ -71,12 +71,18 @@ export default function BrandingServicePage() {
     { name: 'Branding & Identity', url: 'https://www.siyaradigitals.com/services/branding' },
   ]);
 
-  const serviceSchema = buildServiceSchema({
-    name: 'Brand Strategy & Visual Identity Design in Jaipur',
-    serviceType: 'Brand Identity Design',
-    description: 'Strategic brand positioning, custom logo design, comprehensive visual design systems, and brand guidelines for growing enterprises in Jaipur and India.',
-    url: 'https://www.siyaradigitals.com/services/branding',
-  });
+  const serviceSchema = {
+    ...buildServiceSchema({
+      name: 'Brand Identity & Positioning',
+      serviceType: 'Brand Identity Design',
+      description: 'Clear brand positioning, logo design, typography and guidelines for businesses across India and worldwide, applied consistently across web and print.',
+      url: 'https://www.siyaradigitals.com/services/branding',
+    }),
+    areaServed: [
+      { '@type': 'Country', name: 'India' },
+      'Worldwide',
+    ],
+  };
 
   const faqSchema = buildFaqSchema(faqs);
 
@@ -99,16 +105,16 @@ export default function BrandingServicePage() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#D9B45F]/30 bg-[#071E18]/60 backdrop-blur-md mb-5 sm:mb-6">
             <span className="w-2 h-2 rounded-full bg-[#D9B45F] animate-pulse" />
             <span className="text-[10px] sm:text-xs font-semibold tracking-[0.18em] sm:tracking-[0.2em] text-[#D9B45F] uppercase">
-              CORE SERVICE · JAIPUR &amp; PAN-INDIA
+              CORE SERVICE · INDIA &amp; GLOBAL
             </span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-[#F3EFE3] leading-[1.15] mb-5 sm:mb-6 break-words">
-            Brand Strategy &amp; Visual Identity Design in Jaipur
+            Brand identity that makes buyers choose you
           </h1>
 
           <p className="font-sans text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            We help ambitious enterprises articulate who they are, why they matter, and how they show up across every touchpoint. From foundational category positioning to timeless logo marks and design systems, our branding establishes enduring commercial trust.
+            We define your market position and core message, design a logo and visual identity, set typography and colour, and document guidelines so your website, social profiles and print material all look consistent.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
@@ -119,13 +125,13 @@ export default function BrandingServicePage() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
             >
               <MessageCircle className="w-4 h-4" />
-              <span>DISCUSS BRANDING ON WHATSAPP</span>
+              <span>Chat on WhatsApp</span>
             </a>
             <Link
               href="/work"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
             >
-              <span>VIEW BRAND SHOWCASES</span>
+              <span>View Our Work</span>
               <ArrowUpRight className="w-4 h-4" />
             </Link>
           </div>
@@ -140,10 +146,10 @@ export default function BrandingServicePage() {
               DIRECT OVERVIEW
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
-              How Does Strategic Brand Identity Help Jaipur Businesses Command Higher Trust?
+              Why do generic visuals cost businesses margin?
             </h2>
             <p>
-              Strategic brand identity transforms a business from a price-compared vendor into a recognizable category authority. When prospective buyers in Jaipur and across India evaluate clinics, real estate developers, interior studios, or B2B firms, they form credibility judgments within seconds based on visual coherence, typography, and messaging clarity. Siyara Innovations builds complete brand systems—combining competitive market positioning, verbal tone, primary and responsive logo marks, color tokens, and practical brand guidelines—before any interface or campaign is designed. By uniting strategic differentiation with disciplined visual craft, your website, social channels, client proposals, and physical collateral reinforce one consistent standard. This cohesion shortens sales cycles, reduces buyer skepticism, protects pricing power against generic competitors, and gives your team a repeatable, high-trust visual foundation that scales cleanly across digital touchpoints and physical environments as your business expands into new regional and national markets.
+              When your logo, colours and wording look like everyone else in your category, buyers have no quick way to judge you. They compare on price, ask for discounts and hesitate to pay more for quality they cannot see. A clear brand fixes that by stating who you serve, what you do differently and why it matters, then showing it consistently on your website, social profiles, proposals and print. It will not replace a good product or fair pricing. It makes your quality easier to recognise, so sales conversations start from value instead of rates. Consistent branding also helps ads and posts work harder, because every touchpoint feels like the same business.
             </p>
           </div>
         </div>
@@ -151,13 +157,13 @@ export default function BrandingServicePage() {
         <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0B110F] border border-[#D9B45F]/30 relative overflow-hidden shadow-2xl">
           <div className="relative z-10 space-y-6 text-[#ECE7D8]/90 font-sans text-sm sm:text-base leading-relaxed font-light">
             <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal mb-4">
-              Why Brand Strategy Precedes Every Design Decision
+              Why does positioning come before the logo?
             </h2>
             <p>
-              A logo without strategy is merely decoration. In a marketplace where consumers and enterprise buyers are inundated with identical claims, visual distinction alone is insufficient. Sustainable brand equity requires deep alignment between your core competencies, your competitive category, and the urgent problems you solve for your buyers.
+              A logo is a visual answer to a question most businesses have not asked yet: who are we for, and why should they pick us over the next option? Without that answer, designers guess, and the result looks fine but says nothing specific.
             </p>
             <p>
-              At Siyara Innovations, we begin every branding engagement by mapping your market context. We identify what makes your firm irreplaceable, articulate your unique value propositions, and translate that positioning into a cohesive visual language. The result is a memorable brand presence that commands pricing power and inspires institutional confidence across digital and physical mediums.
+              So we start with your customers, competitors and strengths. We write a positioning statement and core message, test them with you, and only then design. Colour, type and logo choices follow from decisions you already understand and can defend.
             </p>
             <div className="pt-2">
               <Link
@@ -176,10 +182,10 @@ export default function BrandingServicePage() {
       <section className="px-4 sm:px-8 lg:px-16 max-w-6xl mx-auto mb-16 sm:mb-24">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase mb-2 block">
-            OUR BRANDING SUITE
+            WHAT YOU GET
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            Comprehensive Brand Architecture Deliverables
+            What you receive at the end of a branding project
           </h2>
         </div>
 
@@ -190,16 +196,16 @@ export default function BrandingServicePage() {
                 <Compass className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                1. Brand Positioning &amp; Narrative
+                1. Positioning &amp; Core Messaging
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                We clarify your market category, define your target buyer profiles, and construct a compelling corporate narrative. This messaging governance ensures that everyone in your organization speaks with one coherent, confident voice.
+                We define who you serve, what makes you different and how you say it, in plain language your team can reuse.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Market category definition &amp; competitor audits</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Value proposition &amp; elevator pitch formulations</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Tone of voice, verbal guidelines &amp; key messaging</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Customer and competitor review</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Positioning statement and core message</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Short descriptors for website and profiles</li>
             </ul>
           </div>
 
@@ -209,16 +215,16 @@ export default function BrandingServicePage() {
                 <Palette className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                2. Bespoke Logo &amp; Mark Design
+                2. Logo System &amp; Visual Mark
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                We craft custom logo marks that distill your strategic essence into an enduring visual icon. Designed with mathematical precision, our logos scale effortlessly from a 16px mobile favicon to architectural signage.
+                We design a logo that works at small sizes, on dark and light backgrounds, and across social, web and print.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Primary logotype &amp; secondary lockup systems</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Responsive icon &amp; favicon variations</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Full vector source assets (AI, SVG, PDF, EPS)</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Primary logo and simplified versions</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Icon or monogram for small spaces</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Clear-space and minimum size rules</li>
             </ul>
           </div>
 
@@ -228,16 +234,16 @@ export default function BrandingServicePage() {
                 <Layers className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                3. Design Systems &amp; Visual Tokens
+                3. Colour, Typography &amp; UI Tokens
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                We engineer complete design token systems—including color palettes with accessibility contrast ratios, font pairings with strict typographic hierarchy, and iconography guidelines—ensuring consistency across all digital platforms.
+                We choose colours and fonts with exact values, so designers and developers reproduce your identity the same way every time.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Primary, secondary &amp; accent color palettes</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Curated typography scales for web &amp; print</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> UI component token rules for developers</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Colour palette with hex and print values</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Heading and body font pairings</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Button, spacing and link style tokens</li>
             </ul>
           </div>
 
@@ -247,16 +253,16 @@ export default function BrandingServicePage() {
                 <BookOpen className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                4. Brand Guidelines &amp; Collateral
+                4. Brand Guidelines &amp; Everyday Collateral
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                We consolidate all rules into a definitive Brand Guidelines book. We also design corporate stationery, presentation decks, digital social media kits, and marketing collateral ready for immediate real-world deployment.
+                We document how to use the identity and apply it to the materials you use every week.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Comprehensive digital Brand Guidelines manual</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Letterheads, business cards &amp; corporate folders</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Master presentation deck templates</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Brand guidelines document for your team</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Business card and letterhead designs</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Social post and profile templates</li>
             </ul>
           </div>
         </div>
@@ -291,20 +297,29 @@ export default function BrandingServicePage() {
       <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
         <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#063C2D] via-[#071E18] to-[#070A09] border border-[#D9B45F]/40 text-center relative overflow-hidden shadow-2xl">
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal mb-4">
-            Build a Distinct, Enduring Brand
+            Start with a clear brand message
           </h2>
           <p className="font-sans text-xs sm:text-base text-[#ECE7D8]/80 max-w-xl mx-auto mb-8 font-light leading-relaxed">
-            Message our brand architects on WhatsApp to schedule an exploratory discovery call, review our identity portfolios, and discuss your brand vision.
+            Tell us about your business and customers, and we will outline the positioning work and timeline needed for your brand.
           </p>
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-          >
-            <MessageCircle className="w-4 h-4" />
-            <span>START A CONVERSATION ON WHATSAPP</span>
-          </a>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+            >
+              <MessageCircle className="w-4 h-4" />
+              <span>Chat on WhatsApp</span>
+            </a>
+            <Link
+              href="/work"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+            >
+              <span>View Our Work</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </section>
     </div>

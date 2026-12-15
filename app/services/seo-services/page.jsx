@@ -17,8 +17,8 @@ import {
 import JsonLd, { buildBreadcrumbs, buildServiceSchema, buildFaqSchema } from '../../../src/components/common/JsonLd';
 
 export const metadata = {
-  title: 'SEO Services in Jaipur',
-  description: 'Professional SEO services in Jaipur. We optimize search rankings, Google 3-Pack visibility, and structured data to drive high-intent business inquiries.',
+  title: 'Technical SEO & AI Search Services',
+  description: 'Technical SEO, Google Search and Maps visibility, structured data and AI search optimisation for businesses across India and worldwide.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/services/seo-services',
   },
@@ -26,42 +26,42 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/services/seo-services',
     siteName: 'Siyara Innovations',
-    title: 'SEO Services in Jaipur | Siyara Innovations',
-    description: 'Professional SEO services in Jaipur. We optimize search rankings, Google 3-Pack visibility, and structured data to drive high-intent business inquiries.',
+    title: 'Technical SEO & AI Search Services | Siyara Innovations',
+    description: 'Technical SEO, Google Search and Maps visibility, structured data and AI search optimisation for businesses across India and worldwide.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'SEO Services in Jaipur · Siyara Innovations',
+        alt: 'Technical SEO & AI Search Services · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SEO Services in Jaipur | Siyara Innovations',
-    description: 'Professional SEO services in Jaipur. We optimize search rankings, Google 3-Pack visibility, and structured data to drive high-intent business inquiries.',
+    title: 'Technical SEO & AI Search Services | Siyara Innovations',
+    description: 'Technical SEO, Google Search and Maps visibility, structured data and AI search optimisation for businesses across India and worldwide.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
 const faqs = [
   {
-    q: 'How long does it take to see organic ranking improvements in Jaipur?',
-    a: 'Most businesses begin seeing measurable movement within 60 to 90 days of implementing technical optimizations, local citation accuracy, and targeted content. Highly competitive commercial queries typically mature over 4 to 6 months of continuous optimization.',
+    q: 'How long does it take to see real ranking improvements?',
+    a: 'Technical fixes can show in Search Console within weeks, but ranking gains for competitive terms usually take three to six months. Timing depends on competition, site age and how many issues exist. We report indexing, impressions, rankings and enquiries monthly so progress is visible.',
   },
   {
-    q: 'What is included in Siyara Innovations monthly SEO management?',
-    a: 'Our monthly SEO services include complete technical health monitoring, Core Web Vitals maintenance, on-page optimization, content creation, Google Business Profile management, local citation building, and transparent monthly performance reporting.',
+    q: 'What is included in monthly SEO work?',
+    a: 'Monthly work usually covers Search Console monitoring, fixing new technical issues, page and content improvements, internal linking, Google Business Profile updates and a report on indexing, impressions, rankings and enquiries. The exact mix depends on what your audit shows is holding you back.',
   },
   {
-    q: 'How do you optimize for Google Maps 3-Pack rankings in Jaipur?',
-    a: 'We align your exact business category taxonomy, maintain strict NAP consistency across verified directories, optimize geocoded images, configure local Schema.org markup, and implement systematic customer review workflows.',
+    q: 'How do you handle indexing issues like "Crawled – currently not indexed" or 404s?',
+    a: 'We group the affected URLs in Search Console and find the cause: thin or duplicate content, weak internal links, wrong canonicals, redirect chains or broken pages. Then we fix the cause, resubmit the pages and monitor. For 404s, we redirect or restore the page.',
   },
   {
-    q: 'Do you optimize websites for AI search engines like Perplexity and ChatGPT?',
-    a: 'Yes. In addition to traditional Google search algorithms, we format content in concise, high-information-gain passages and deploy linked Schema.org knowledge graphs so AI search tools can parse and reference your business.',
+    q: 'How do you optimize a site to appear in ChatGPT, Perplexity, and Google AI Overviews?',
+    a: 'No one can guarantee placement. We make your business easy to identify and quote: consistent details across your site and profiles, direct answers under question headings, accurate Schema.org markup and credible third-party mentions. Google says no special markup is required for AI Overviews, so content quality comes first.',
   },
 ];
 
@@ -72,12 +72,18 @@ export default function SeoServicesPage() {
     { name: 'SEO Services', url: 'https://www.siyaradigitals.com/services/seo-services' },
   ]);
 
-  const serviceSchema = buildServiceSchema({
-    name: 'Search Engine Optimization (SEO) Services in Jaipur',
-    serviceType: 'Search Engine Optimization',
-    description: 'Comprehensive SEO services in Jaipur including technical site health, local Google 3-Pack ranking, content strategy, and AI search visibility.',
-    url: 'https://www.siyaradigitals.com/services/seo-services',
-  });
+  const serviceSchema = {
+    ...buildServiceSchema({
+      name: 'Technical SEO & AI Search Services',
+      serviceType: 'Search Engine Optimization',
+      description: 'Technical SEO, Google Search and Maps visibility, structured data and AI search optimisation for businesses across India and worldwide.',
+      url: 'https://www.siyaradigitals.com/services/seo-services',
+    }),
+    areaServed: [
+      { '@type': 'Country', name: 'India' },
+      'Worldwide',
+    ],
+  };
 
   const faqSchema = buildFaqSchema(faqs);
 
@@ -100,16 +106,16 @@ export default function SeoServicesPage() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#D9B45F]/30 bg-[#071E18]/60 backdrop-blur-md mb-5 sm:mb-6">
             <span className="w-2 h-2 rounded-full bg-[#D9B45F] animate-pulse" />
             <span className="text-[10px] sm:text-xs font-semibold tracking-[0.18em] sm:tracking-[0.2em] text-[#D9B45F] uppercase">
-              CORE SERVICE · JAIPUR &amp; PAN-INDIA
+              CORE SERVICE · INDIA &amp; GLOBAL
             </span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-[#F3EFE3] leading-[1.15] mb-5 sm:mb-6 break-words">
-            Search Engine Optimization (SEO) Services in Jaipur
+            Search visibility that brings in real enquiries
           </h1>
 
           <p className="font-sans text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            We engineer sustainable organic search authority for businesses in Jaipur and across India. From technical Core Web Vitals resolution to hyper-local Google Maps 3-Pack placement and structured data, our search strategies turn queries into qualified customer inquiries.
+            We fix technical SEO, improve Google Search and Maps visibility, add structured data and write clear answers that AI tools can quote, so the right buyers find your business and contact you.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
@@ -120,13 +126,13 @@ export default function SeoServicesPage() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
             >
               <MessageCircle className="w-4 h-4" />
-              <span>DISCUSS YOUR SEO ON WHATSAPP</span>
+              <span>Chat on WhatsApp</span>
             </a>
             <Link
               href="/contact"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
             >
-              <span>REQUEST SITE AUDIT</span>
+              <span>Contact Our Team</span>
               <ArrowUpRight className="w-4 h-4" />
             </Link>
           </div>
@@ -141,10 +147,10 @@ export default function SeoServicesPage() {
               DIRECT OVERVIEW
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
-              What Makes Technical &amp; Local SEO Effective for Jaipur &amp; Indian Businesses?
+              What actually moves search rankings today?
             </h2>
             <p>
-              Effective SEO for Jaipur and pan-India businesses combines fast technical architecture, verified local entity signals, and structured content written for both search engines and AI answer platforms. Rather than relying on generic blog volume or risky backlink schemes, Siyara Innovations audits crawl health, Core Web Vitals, internal linking, and canonical hygiene first so every priority service and industry page indexes cleanly. We then align Google Business Profile categories, consistent NAP citations, and Schema.org JSON-LD graphs—linking Organization, LocalBusiness, Service, and FAQPage entities—to strengthen Google 3-Pack and organic visibility. Paired with conversion-focused commercial landing pages, clean URL hierarchies, and direct-answer editorial guides, this technical foundation captures high-intent searches from buyers actively comparing service providers in your city, driving qualified WhatsApp consultations and structured form enquiries that compound month over month without escalating paid ad spend.
+              Rankings depend on a few things done properly. Search engines must be able to crawl and index your pages, and pages must load quickly on mobile. Each commercial page should match one buyer intent, with a clear title, heading and answer. Internal links should show which pages matter most. Schema.org markup helps systems understand your business, services and location, though it does not create rankings by itself. For AI search, pages need direct, accurate answers and consistent business details across your site, Google Business Profile and directories. No one can guarantee a position, but fixing these basics removes the blockers that hold most sites back.
             </p>
           </div>
         </div>
@@ -152,13 +158,13 @@ export default function SeoServicesPage() {
         <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0B110F] border border-[#D9B45F]/30 relative overflow-hidden shadow-2xl">
           <div className="relative z-10 space-y-6 text-[#ECE7D8]/90 font-sans text-sm sm:text-base leading-relaxed font-light">
             <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal mb-4">
-              How Modern SEO Drives Predictable Revenue
+              How do we find ranking blockers before touching keywords?
             </h2>
             <p>
-              Traditional SEO relied on superficial keyword stuffing and aggressive backlink volume. Today, search algorithms prioritize technical excellence, topical depth, verified local entity signals, and user experience. When prospective customers search for specialized medical clinics, luxury interior designers, architectural services, or industrial products, they evaluate the most visible and credible brands on page one.
+              We start with data, not keyword lists. Search Console shows which pages are indexed, which are ignored and which queries already bring impressions. A crawl then shows broken links, redirect chains, duplicate titles and pages that search engines cannot reach or understand.
             </p>
             <p>
-              At Siyara Innovations, we approach search engine optimization as an interconnected digital discipline. We analyze your commercial buyer journey from top-of-funnel informational queries to high-intent transactional searches. By aligning on-page content architecture, site speed, server response times, and semantic JSON-LD markup, we establish verifiable authority that algorithms and prospective clients both trust.
+              Next we check each important page: mobile speed, whether the content answers the query, internal links, structured data and business details. Only after blockers are listed and ranked by impact do we choose target keywords and plan the content that will bring in enquiries.
             </p>
           </div>
         </div>
@@ -168,10 +174,10 @@ export default function SeoServicesPage() {
       <section className="px-4 sm:px-8 lg:px-16 max-w-6xl mx-auto mb-16 sm:mb-24">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase mb-2 block">
-            OUR STRATEGIC PILLARS
+            WHAT WE WORK ON
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            Four Connected Components of Our SEO Practice
+            Four areas that decide whether you get found
           </h2>
         </div>
 
@@ -182,16 +188,16 @@ export default function SeoServicesPage() {
                 <Search className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                1. Technical SEO & Core Web Vitals
+                1. Technical SEO &amp; Indexing Health
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                We diagnose and eliminate crawl errors, optimize canonical structures, resolve server response latency, and target Google Core Web Vitals thresholds. Fast, cleanly structured websites ensure search engines can index every key commercial page without friction.
+                We fix the crawl, index and speed problems that stop good pages from appearing in Google at all.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Clean crawl budgets &amp; XML sitemaps</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Mobile Largest Contentful Paint (LCP) optimization</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Server-side rendering &amp; edge delivery</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Search Console indexing and coverage review</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Redirect, canonical and sitemap clean-up</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Core Web Vitals fixes on mobile pages</li>
             </ul>
           </div>
 
@@ -201,16 +207,16 @@ export default function SeoServicesPage() {
                 <MapPin className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                2. Local SEO & Google Maps 3-Pack
+                2. Commercial &amp; Local Search Visibility (Google Search + Maps)
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                For Jaipur businesses serving local corridors such as C-Scheme, Vaishali Nagar, Tonk Road, or Sitapura, local 3-Pack presence drives substantial footfall and direct inquiries. We establish robust local citation networks, optimize Google Business Profiles, and configure LocalBusiness schema.
+                We match service pages and your Google Business Profile to the searches buyers make when they are ready to contact someone.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Exact NAP consistency across business registries</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Google Business Profile category optimization</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Localized schema with geographical coordinates</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Service and location page structure</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Google Business Profile setup and consistency</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Directory listings with matching business details</li>
             </ul>
           </div>
 
@@ -220,16 +226,16 @@ export default function SeoServicesPage() {
                 <FileText className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                3. High-Intent Content & Topical Silos
+                3. High-Intent Content &amp; Internal Linking
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                We develop comprehensive editorial playbooks that answer exact buyer questions. By organizing content into topical hubs and supporting articles, we build domain authority that ranks for valuable long-tail commercial queries.
+                We write pages that answer specific buyer questions, then link them so authority flows to the pages that earn enquiries.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Commercial intent keyword research</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Comprehensive service &amp; industry guides</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Strategic internal link equity distribution</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Content plan built from real search queries</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Direct answers placed under question headings</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Internal links pointing to commercial pages</li>
             </ul>
           </div>
 
@@ -239,16 +245,16 @@ export default function SeoServicesPage() {
                 <Globe className="w-5 h-5" />
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#F3EFE3] font-normal mb-3">
-                4. Schema.org & Generative Engine Optimization (GEO)
+                4. Schema.org &amp; AI Search (GEO) Optimization
               </h3>
               <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-4">
-                As generative engines like Google AI Overviews, Perplexity, and ChatGPT Search synthesize search results, Generative Engine Optimization (GEO) and structured data become critical. We deploy connected JSON-LD schemas that clearly define your organization, services, reviews, and FAQs.
+                We add accurate structured data and clear answer blocks so search engines and AI tools can identify and quote your business.
               </p>
             </div>
             <ul className="space-y-2 border-t border-[#0C6B52]/30 pt-4 text-xs text-[#ECE7D8]/80">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Organization, Service &amp; FAQPage schemas</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Generative Engine Optimization (GEO) passage formatting</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Entity disambiguation and knowledge graph nodes</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Organization, Service and FAQ markup matching page content</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Consistent business details across web profiles</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-[#D9B45F]" /> Monthly checks of ChatGPT, Perplexity and Google answers</li>
             </ul>
           </div>
         </div>
@@ -292,50 +298,50 @@ export default function SeoServicesPage() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <Link
-            href="/insights/seo-services-cost-jaipur"
+            href="/insights/how-to-rank-in-chatgpt-google-ai-overviews-india"
             className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
           >
             <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              SEO Services Cost in Jaipur (2026 Guide)
+              How to Rank in ChatGPT &amp; Google AI Overviews
             </h3>
             <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              Explore Jaipur SEO agency retainer models, technical deliverables, and local search scope factors.
+              Practical steps to structure answers, Schema.org markup and brand details so AI search tools quote your business.
             </p>
           </Link>
 
           <Link
-            href="/insights/top-technical-seo-agency-jaipur"
+            href="/insights/fix-crawled-currently-not-indexed-google-search-console"
             className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
           >
             <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              How to Choose a Technical SEO Agency in Jaipur
+              Fix &quot;Crawled – Currently Not Indexed&quot; in GSC
             </h3>
             <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              Seven non-negotiable technical criteria: crawl budget control, schema engineering, and Core Web Vitals.
+              How to diagnose weak internal links, thin pages and canonical mismatches holding back Google indexing.
             </p>
           </Link>
 
           <Link
-            href="/insights/local-seo-jaipur-checklist"
+            href="/insights/nextjs-vs-wordpress-seo-core-web-vitals"
             className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
           >
             <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              Local SEO Jaipur: 10-Point Checklist
+              Next.js vs WordPress for SEO (2026)
             </h3>
             <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              Google Business Profile optimization, local citation accuracy, and map ranking strategies.
+              A side-by-side comparison of Core Web Vitals, crawl efficiency and technical SEO control.
             </p>
           </Link>
 
           <Link
-            href="/insights/local-seo-guide-jaipur-businesses"
+            href="/insights/seo-geo-search-visibility-prepare-for-ai-search"
             className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
           >
             <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              Hyper-Local SEO Guide for Jaipur Businesses
+              Traditional SEO vs AI Search (2026 Guide)
             </h3>
             <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              Geo-targeted keywords, commercial citation directories, and localized schema structures.
+              How search visibility is shifting and what businesses should build to stay visible in both.
             </p>
           </Link>
         </div>
@@ -345,20 +351,29 @@ export default function SeoServicesPage() {
       <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
         <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#063C2D] via-[#071E18] to-[#070A09] border border-[#D9B45F]/40 text-center relative overflow-hidden shadow-2xl">
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal mb-4">
-            Ready to Build Your Search Authority?
+            Find out what is holding your site back
           </h2>
           <p className="font-sans text-xs sm:text-base text-[#ECE7D8]/80 max-w-xl mx-auto mb-8 font-light leading-relaxed">
-            Message our team on WhatsApp to review your current website rankings, discuss target keywords in your sector, and explore our monthly SEO management plans.
+            Send us your website link and we will review it, then explain the main search blockers and what fixing them would involve.
           </p>
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-          >
-            <MessageCircle className="w-4 h-4" />
-            <span>START A CONVERSATION ON WHATSAPP</span>
-          </a>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+            >
+              <MessageCircle className="w-4 h-4" />
+              <span>Chat on WhatsApp</span>
+            </a>
+            <Link
+              href="/contact"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+            >
+              <span>Contact Our Team</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </section>
     </div>
