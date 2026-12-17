@@ -16,8 +16,8 @@ import {
 import JsonLd, { buildBreadcrumbs, buildFaqSchema } from '../../src/components/common/JsonLd';
 
 export const metadata = {
-  title: 'Industries We Serve in Jaipur',
-  description: 'Specialized web design, SEO, and digital growth systems tailored for healthcare, interior design, event management, and real estate in Jaipur and India.',
+  title: 'Industries We Build For',
+  description: 'Specialized Next.js web design and technical SEO for doctors & clinics, interior designers, event planners, and real estate developers.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries',
   },
@@ -25,22 +25,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/industries',
     siteName: 'Siyara Innovations',
-    title: 'Industries We Serve in Jaipur | Siyara Innovations',
-    description: 'Specialized web design, SEO, and digital growth systems tailored for healthcare, interior design, event management, and real estate in Jaipur and India.',
+    title: 'Industries We Build For | Siyara Innovations',
+    description: 'Specialized Next.js web design and technical SEO for doctors & clinics, interior designers, event planners, and real estate developers.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Industries We Serve · Siyara Innovations Jaipur',
+        alt: 'Industries We Build For · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Industries We Serve | Siyara Innovations Jaipur',
-    description: 'Specialized web design, SEO, and digital growth systems tailored for healthcare, interior design, event management, and real estate in Jaipur and India.',
+    title: 'Industries We Build For | Siyara Innovations',
+    description: 'Specialized Next.js web design and technical SEO for doctors & clinics, interior designers, event planners, and real estate developers.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };

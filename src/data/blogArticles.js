@@ -52,6 +52,7 @@ export const BLOG_CATEGORIES = [
 export const FEATURED_ARTICLE = {
   "id": "cro-enquiries-india",
   "slug": "how-to-get-more-enquiries-from-your-website",
+  "approved": true,
   "metaTitle": "Get More Website Enquiries in India",
   "metaDescription": "Practical ways for Indian business owners to increase website enquiries, reduce visitor drop-off, and build reliable conversion pathways.",
   "title": "How to Get More Enquiries from Your Website: A Practical Guide for Indian Businesses",
@@ -230,6 +231,7 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-a1",
     "slug": "website-cost-jaipur",
+    "approved": true,
     "metaTitle": "Website Cost in Jaipur 2026 Guide",
     "metaDescription": "Understanding website development costs in Jaipur: evaluate tech stacks, custom architectures, SEO setups, and key factors before hiring an agency.",
     "title": "Website Development Cost in Jaipur (2026): An Honest Breakdown for Business Owners",
@@ -2368,6 +2370,7 @@ export const BLOG_ARTICLES = [
   {
     "id": "art-d5",
     "slug": "how-to-choose-a-web-design-agency-in-jaipur",
+    "approved": true,
     "metaTitle": "Hiring a Web Agency in Jaipur Guide",
     "metaDescription": "Website RFP and SLA checklist: 8 questions before hiring a Jaipur web agency covering code ownership, hosting lock-in, and speed guarantees.",
     "title": "Website RFP & Contract Red Flags: 8 Questions Before Hiring a Jaipur Web Agency",

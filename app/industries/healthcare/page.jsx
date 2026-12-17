@@ -4,8 +4,8 @@ import { ArrowUpRight, MessageCircle, HeartPulse, CheckCircle2, ShieldCheck, Ste
 import { siteConfig } from '@/data/siteConfig';
 
 export const metadata = {
-  title: 'Clinic & Doctor Web Design Jaipur',
-  description: 'Custom healthcare clinic websites, appointment booking funnels, and local medical SEO for doctors, clinics, and healthcare centers in Jaipur, Rajasthan.',
+  title: 'Website Design & SEO for Clinics',
+  description: 'High-trust Next.js websites and local SEO for doctors, clinics, and hospitals—built for faster patient bookings across Jaipur and India.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/healthcare',
   },
@@ -13,22 +13,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/industries/healthcare',
     siteName: 'Siyara Innovations',
-    title: 'Clinic & Doctor Web Design Jaipur | Siyara Innovations',
-    description: 'Custom healthcare clinic websites, appointment booking funnels, and local medical SEO for doctors and healthcare centers in Jaipur, Rajasthan.',
+    title: 'Website Design & SEO for Clinics | Siyara Innovations',
+    description: 'High-trust Next.js websites and local SEO for doctors, clinics, and hospitals—built for faster patient bookings across Jaipur and India.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Healthcare & Clinic Website Design Jaipur · Siyara Innovations',
+        alt: 'Website Design & SEO for Clinics · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Clinic & Doctor Web Design Jaipur | Siyara Innovations',
-    description: 'Custom healthcare clinic websites, appointment booking funnels, and local medical SEO for doctors and healthcare centers in Jaipur, Rajasthan.',
+    title: 'Website Design & SEO for Clinics | Siyara Innovations',
+    description: 'High-trust Next.js websites and local SEO for doctors, clinics, and hospitals—built for faster patient bookings across Jaipur and India.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
@@ -125,7 +125,7 @@ export default function HealthcareIndustryPage() {
           <h1 className="font-roboto text-4xl sm:text-5xl lg:text-7xl text-[#F3EFE3] font-normal leading-[1.12] sm:leading-[1.05] break-words mb-6 sm:mb-8">
             Website Design & SEO for <br className="hidden sm:inline" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E8C979] via-[#D9B45F] to-[#B38F26]">
-              Doctors & Clinics in Jaipur.
+              Doctors & Clinics.
             </span>
           </h1>
 

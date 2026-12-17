@@ -41,7 +41,7 @@ export default function Capabilities() {
       ],
     },
     {
-      category: 'Digital Architecture',
+      category: 'Web & Product Engineering',
       description: 'Custom React & Next.js web systems engineered for speed, responsiveness, and scale.',
       services: [
         {

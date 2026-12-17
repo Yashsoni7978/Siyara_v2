@@ -1,8 +1,8 @@
 import Services from '../../src/views/Services';
 
 export const metadata = {
-  title: 'Web Design & SEO Services Jaipur',
-  description: 'Explore Siyara Innovations services: custom web development, local SEO, social media marketing, and strategic branding for businesses in Jaipur, India.',
+  title: 'Web Design, SEO & Branding Services',
+  description: 'Custom Next.js websites, technical & AI SEO, branding, and paid growth—four focused services built to drive measurable business enquiries.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/services',
   },
@@ -10,22 +10,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/services',
     siteName: 'Siyara Innovations',
-    title: 'Web Design & SEO Services Jaipur | Siyara Innovations',
-    description: 'Explore Siyara Innovations services: custom web development, local SEO, social media marketing, and strategic branding for businesses in Jaipur, India.',
+    title: 'Web Design, SEO & Branding Services | Siyara Innovations',
+    description: 'Custom Next.js websites, technical & AI SEO, branding, and paid growth—four focused services built to drive measurable business enquiries.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Siyara Innovations Services · Web Development, SEO & Digital Marketing Jaipur',
+        alt: 'Siyara Innovations Services · Web Design, SEO & Branding',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web Design & SEO Services Jaipur | Siyara Innovations',
-    description: 'Explore Siyara Innovations services: custom web development, local SEO, social media marketing, and strategic branding for businesses in Jaipur, India.',
+    title: 'Web Design, SEO & Branding Services | Siyara Innovations',
+    description: 'Custom Next.js websites, technical & AI SEO, branding, and paid growth—four focused services built to drive measurable business enquiries.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };

@@ -16,6 +16,7 @@ export default function Navbar() {
   let currentPage = 'home';
   if (pathname === '/about' || pathname.startsWith('/about')) currentPage = 'about';
   else if (pathname === '/services' || pathname.startsWith('/services')) currentPage = 'services';
+  else if (pathname === '/industries' || pathname.startsWith('/industries')) currentPage = 'industries';
   else if (pathname === '/work' || pathname.startsWith('/work')) currentPage = 'work';
   else if (pathname === '/contact' || pathname.startsWith('/contact')) currentPage = 'contact';
   else if (pathname.startsWith('/insights') || pathname.startsWith('/blog')) currentPage = 'insights';
@@ -37,6 +38,7 @@ export default function Navbar() {
   const navLinks = [
     { name: 'HOME', href: '/', id: 'home' },
     { name: 'SERVICES', href: '/services', id: 'services' },
+    { name: 'INDUSTRIES', href: '/industries', id: 'industries' },
     { name: 'ABOUT', href: '/about', id: 'about' },
     { name: 'OUR WORK', href: '/work', id: 'work' },
     { name: 'INSIGHTS', href: '/insights', id: 'insights' },

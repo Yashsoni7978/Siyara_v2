@@ -4,8 +4,8 @@ import { ArrowLeft, HelpCircle, ArrowRight, MessageCircle } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../../src/config/business';
 
 export const metadata = {
-  title: 'Web Development & SEO FAQ Jaipur',
-  description: 'Answers to common client questions regarding custom web development, local SEO timelines, project deliverables, and onboarding with Siyara in Jaipur.',
+  title: 'Web Design & SEO FAQ',
+  description: 'Answers on custom Next.js website timelines, pricing, technical SEO, onboarding, and working with Siyara Innovations from India or abroad.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/faq',
   },
@@ -13,30 +13,30 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/faq',
     siteName: 'Siyara Innovations',
-    title: 'Web Development & SEO FAQ Jaipur | Siyara Innovations',
-    description: 'Answers to common questions regarding custom web development, local SEO timelines, pricing, and project onboarding with Siyara in Jaipur.',
+    title: 'Web Design & SEO FAQ | Siyara Innovations',
+    description: 'Answers on custom Next.js website timelines, pricing, technical SEO, onboarding, and working with Siyara Innovations from India or abroad.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Frequently Asked Questions · Siyara Innovations Jaipur',
+        alt: 'Web Design & SEO FAQ · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web Development & SEO FAQ Jaipur | Siyara Innovations',
-    description: 'Answers to common questions regarding custom web development, local SEO timelines, pricing, and project onboarding with Siyara in Jaipur.',
+    title: 'Web Design & SEO FAQ | Siyara Innovations',
+    description: 'Answers on custom Next.js website timelines, pricing, technical SEO, onboarding, and working with Siyara Innovations from India or abroad.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
 const FAQS = [
   {
-    q: 'What digital services does Siyara Innovations provide in Jaipur?',
-    a: 'Siyara Innovations provides four core digital disciplines: custom web development (modern React frameworks, Tailwind CSS), search engine optimization (local SEO, technical audits, content architecture), social media marketing (growth strategy, aesthetic content production), and strategic branding (visual identity, logos, brand guidelines).',
+    q: 'What digital services does Siyara Innovations provide?',
+    a: 'Headquartered in Jaipur and serving clients across India and worldwide, Siyara Innovations provides four core digital disciplines: custom web development (Next.js, React, Tailwind CSS), search engine optimization (technical SEO, local SEO, AI search visibility), social media marketing (content and paid growth), and brand identity & positioning.',
   },
   {
     q: 'Which industries and niches do you specialize in?',

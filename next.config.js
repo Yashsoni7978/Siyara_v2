@@ -43,7 +43,7 @@ const nextConfig = {
       // 1. Featured article old slug redirect (Task 3)
       {
         source: '/insights/new-digital-ecosystem-strategy-technology-growth',
-        destination: '/insights/new-digital-growth-strategy-technology',
+        destination: '/insights',
         permanent: true,
       },
       // 2. Hospitality industry redirect (Task 3 & Ground Truth 4)
@@ -131,12 +131,12 @@ const nextConfig = {
       },
       {
         source: '/services/app-development',
-        destination: '/services/mobile-app-development',
+        destination: '/services/web-design-development',
         permanent: true,
       },
       {
         source: '/services/ai-agents',
-        destination: '/services/ai-automation',
+        destination: '/services',
         permanent: true,
       },
       {

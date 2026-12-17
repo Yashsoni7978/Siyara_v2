@@ -2,8 +2,8 @@ import BlogClient from '../blog/BlogClient';
 import JsonLd, { buildBreadcrumbs } from '../../src/components/common/JsonLd';
 
 export const metadata = {
-  title: 'Digital Insights & Guides Jaipur',
-  description: 'Strategic perspectives on custom web development, SEO algorithms, generative search, and brand positioning from the Siyara studio in Jaipur.',
+  title: 'Web Performance & SEO Insights',
+  description: 'Practical engineering, technical SEO, AI search, and conversion guides from Siyara Innovations for founders and growing businesses.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/insights',
   },
@@ -11,22 +11,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/insights',
     siteName: 'Siyara Innovations',
-    title: 'Digital Insights & Guides Jaipur | Siyara Innovations',
-    description: 'Strategic perspectives on custom web development, SEO algorithms, generative search, and brand positioning from the Siyara studio in Jaipur.',
+    title: 'Web Performance & SEO Insights | Siyara Innovations',
+    description: 'Practical engineering, technical SEO, AI search, and conversion guides from Siyara Innovations for founders and growing businesses.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Siyara Innovations Studio Insights · Web Development & SEO',
+        alt: 'Siyara Innovations Insights · Web Performance & SEO',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Digital Insights & SEO Guides Jaipur | Siyara Innovations',
-    description: 'Strategic perspectives on custom web development, SEO algorithms, generative search, and brand positioning from the Siyara studio in Jaipur.',
+    title: 'Web Performance & SEO Insights | Siyara Innovations',
+    description: 'Practical engineering, technical SEO, AI search, and conversion guides from Siyara Innovations for founders and growing businesses.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };

@@ -4,8 +4,8 @@ import { ArrowUpRight, MessageCircle, Building2, CheckCircle2, Home, KeyRound, M
 import { siteConfig } from '@/data/siteConfig';
 
 export const metadata = {
-  title: 'Real Estate Web Development Jaipur',
-  description: 'Custom real estate property portals, luxury project showcase platforms, and high-intent lead generation systems for builders and brokers in Jaipur.',
+  title: 'Real Estate Web Design & Lead Systems',
+  description: 'High-speed Next.js project microsites and SEO lead funnels for real estate developers and builders across Jaipur and India.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/real-estate',
   },
@@ -13,22 +13,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/industries/real-estate',
     siteName: 'Siyara Innovations',
-    title: 'Real Estate Web Development Jaipur | Siyara Innovations',
-    description: 'Custom real estate portals, luxury project showcase platforms, and lead generation systems for builders and brokers in Jaipur.',
+    title: 'Real Estate Web Design & Lead Systems | Siyara Innovations',
+    description: 'High-speed Next.js project microsites and SEO lead funnels for real estate developers and builders across Jaipur and India.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Real Estate Website Development Jaipur · Siyara Innovations',
+        alt: 'Real Estate Web Design & Lead Systems · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Real Estate Web Development Jaipur | Siyara Innovations',
-    description: 'Custom real estate portals, luxury project showcase platforms, and lead generation systems for builders and brokers in Jaipur.',
+    title: 'Real Estate Web Design & Lead Systems | Siyara Innovations',
+    description: 'High-speed Next.js project microsites and SEO lead funnels for real estate developers and builders across Jaipur and India.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };

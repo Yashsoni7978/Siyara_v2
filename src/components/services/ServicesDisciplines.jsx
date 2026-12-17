@@ -266,7 +266,7 @@ export default function ServicesDisciplines() {
   return (
     <section
       id="disciplines"
-      aria-label="Eight Disciplines"
+      aria-label="Four Focused Services"
       className="relative pt-20 sm:pt-24 lg:pt-28 pb-16 sm:pb-20 bg-[#F4EFE6] text-[#080B0A] overflow-hidden"
     >
       <div className="max-w-[1360px] mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
@@ -286,8 +286,8 @@ export default function ServicesDisciplines() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-16 mb-12 sm:mb-16">
           <div>
             <h2 className="font-roboto text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#080B0A] leading-[1.12] tracking-tight">
-              Eight Disciplines.<br />
-              <span className="font-lora italic text-[#C99742]">One Unified Goal.</span>
+              Four Focused Services.<br />
+              <span className="font-lora italic text-[#C99742]">One Measurable Goal.</span>
             </h2>
           </div>
 
