@@ -40,9 +40,8 @@ export default function OurStory() {
           >
             {/* Primary Headline */}
             <h2 className="font-lora text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#080B0A] leading-[1.15] tracking-tight mb-4">
-              More than services.<br />
-              A <span className="italic text-[#7A5813]">connected way</span><br />
-              of thinking.
+              Design, code speed, and SEO{' '}
+              <span className="italic text-[#7A5813]">built together.</span>
             </h2>
 
             {/* Gold Underline Accent */}
@@ -51,11 +50,11 @@ export default function OurStory() {
             {/* Editorial Story Text */}
             <div className="space-y-4 font-lora text-sm sm:text-base text-[#2D3230] leading-relaxed max-w-xl">
               <p>
-                Siyara Innovations was founded to solve a common challenge — great ideas often lose impact when strategy, design, technology and growth work in isolation.
+                A pretty website that loads slowly does not rank on Google. A fast website with weak messaging does not convert visitors into enquiries.
               </p>
               <p>
-                We bring these pieces together, so your brand moves forward with{' '}
-                <strong className="font-semibold text-[#080B0A]">clarity, consistency and real business impact</strong>.
+                We build layout, Next.js code speed, and technical SEO in the same sprint, so your site gets found and turns visits into{' '}
+                <strong className="font-semibold text-[#080B0A]">qualified calls and WhatsApp messages</strong>.
               </p>
             </div>
           </motion.div>

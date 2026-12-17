@@ -24,226 +24,114 @@ import {
 export const DISCIPLINES_DATA = [
   {
     id: '01',
-    name: 'Brand Strategy',
-    tag: 'BRAND STRATEGY',
-    headlineMain: 'Build a brand',
-    headlineAccent: 'that lasts.',
+    name: 'Website Design & Development',
+    tag: 'WEBSITE DESIGN & DEVELOPMENT',
+    headlineMain: 'Fast custom websites',
+    headlineAccent: 'built to get enquiries.',
     description:
-      'We help businesses define who they are, what they stand for and how they show up — creating a strong, consistent brand foundation for growth across every digital touchpoint.',
+      'We design and build custom websites in Next.js and Tailwind CSS, with no page-builder bloat. Every page loads fast on mobile, is structured for search, and makes contacting you effortless.',
     deliverables: [
       {
-        title: 'Brand positioning & narrative',
-        description: 'Stand out with a clear and compelling commercial identity.',
+        title: 'Custom Next.js web builds',
+        description: 'Clean, plugin-free code tested on mid-range phones over 4G.',
       },
       {
-        title: 'Visual identity & design direction',
-        description: 'Create a cohesive, memorable and prestigious brand presence.',
+        title: 'Mobile-first enquiry flows',
+        description: 'Short forms, clear calls to action, and one-tap WhatsApp or call buttons.',
       },
       {
-        title: 'Brand guidelines & implementation',
-        description: 'Ensure aesthetic consistency across all digital and print channels.',
-      },
-    ],
-    slug: '/services/branding',
-    ctaText: 'Explore Brand Strategy',
-    image: '/images/services/service-brand-strategy.webp',
-    gridDescription: 'Positioning, identity and long-term brand growth.',
-    icon: Target,
-  },
-  {
-    id: '02',
-    name: 'Creative & Content',
-    tag: 'CREATIVE & CONTENT',
-    headlineMain: 'Stories and visuals',
-    headlineAccent: 'that captivate.',
-    description:
-      'We craft compelling editorial stories, distinctive art direction, and conversion-focused copy that transforms casual browsers into loyal brand advocates.',
-    deliverables: [
-      {
-        title: 'Commercial copywriting & messaging',
-        description: 'Persuasive words engineered to inform, resonate and convert.',
-      },
-      {
-        title: 'Art direction & creative direction',
-        description: 'Distinctive aesthetic assets designed for maximum brand equity.',
-      },
-      {
-        title: 'Content architecture & editorial planning',
-        description: 'Structured storytelling aligned across touchpoints and campaigns.',
-      },
-    ],
-    slug: '/services/content-creative',
-    ctaText: 'Explore Creative & Content',
-    image: '/images/services/service_brand_identity.webp',
-    gridDescription: 'Ideas and content that connect and convert.',
-    icon: Sparkles,
-  },
-  {
-    id: '03',
-    name: 'Web & Digital Experiences',
-    tag: 'WEB & DIGITAL EXPERIENCES',
-    headlineMain: 'Engineered for speed',
-    headlineAccent: 'and conversion.',
-    description:
-      'We design and engineer bespoke, high-performance web platforms on Next.js that blend editorial luxury design with lightning-fast sub-second loading speeds.',
-    deliverables: [
-      {
-        title: 'Bespoke Next.js web development',
-        description: 'Clean, modern architecture without bloated third-party templates.',
-      },
-      {
-        title: 'Conversion-focused UI/UX design',
-        description: 'Intuitive navigation ergonomics and zero-friction user journeys.',
-      },
-      {
-        title: 'Full-stack performance & responsiveness',
-        description: 'Sub-second page speeds, Core Web Vitals optimization and fluid typography.',
+        title: 'Technical SEO & CMS ready',
+        description: 'Metadata, sitemaps, Schema.org markup, and optional headless CMS editing.',
       },
     ],
     slug: '/services/web-design-development',
-    ctaText: 'Explore Web & Digital Experiences',
+    ctaText: 'Explore Web Design & Dev',
     image: '/images/services/service-web-development.webp',
-    gridDescription: 'Fast, modern and conversion-focused web solutions.',
+    gridDescription: 'Fast Next.js websites built to convert visits into enquiries.',
     icon: Code2,
   },
   {
-    id: '04',
-    name: 'Marketing & Discoverability',
-    tag: 'MARKETING & DISCOVERABILITY',
-    headlineMain: 'Get found by',
-    headlineAccent: 'the right audience.',
+    id: '02',
+    name: 'SEO & AI Search Visibility',
+    tag: 'SEO & AI SEARCH',
+    headlineMain: 'Get found on Google',
+    headlineAccent: 'and AI search.',
     description:
-      'We position your brand where high-intent buyers search — dominating Google search, Google Maps, and emerging AI generative answer engines like ChatGPT and Perplexity.',
+      'We fix technical SEO blockers, improve Google Search and Maps visibility, add accurate Schema.org markup, and write clear answer blocks that AI tools can quote.',
     deliverables: [
       {
-        title: 'Generative Engine Optimization (GEO)',
-        description: 'Structured citation authority for AI search queries and conversational engines.',
+        title: 'Technical SEO & indexing fixes',
+        description: 'Clean crawl paths, redirects, canonicals, and mobile Core Web Vitals.',
       },
       {
-        title: 'Technical & local search dominance',
-        description: 'High-ranking local map packs, Schema.org metadata and organic search results.',
+        title: 'Google Search & Maps visibility',
+        description: 'Service pages and Google Business Profile tuned for buyer intent.',
       },
       {
-        title: 'Content authority & search architecture',
-        description: 'Targeted search intent clusters driving high-intent inbound client enquiries.',
+        title: 'Schema.org & AI search readiness',
+        description: 'Structured data and direct answers built for Google AI Overviews and ChatGPT.',
       },
     ],
     slug: '/services/seo-services',
-    ctaText: 'Explore Marketing & Discoverability',
+    ctaText: 'Explore SEO Services',
     image: '/images/services/service-seo-geo.webp',
-    gridDescription: 'Get found. Stay relevant.',
+    gridDescription: 'Technical SEO, Maps visibility, and AI search readiness.',
     icon: Megaphone,
   },
   {
-    id: '05',
-    name: 'Automation & Business Systems',
-    tag: 'AUTOMATION & BUSINESS SYSTEMS',
-    headlineMain: 'Streamline operations',
-    headlineAccent: 'and scale.',
+    id: '03',
+    name: 'Brand Identity & Positioning',
+    tag: 'BRAND IDENTITY',
+    headlineMain: 'Look clear, credible,',
+    headlineAccent: 'and distinct.',
     description:
-      'We integrate custom automation workflows, CRM pipelines, and intelligent AI agents that eliminate repetitive manual tasks and accelerate enquiry response times.',
+      'We define your market position and core message, design a logo and visual identity, set colour and typography rules, and document guidelines your team can reuse.',
     deliverables: [
       {
-        title: 'Automated lead triage & CRM routing',
-        description: 'Instant enquiry qualification and routing to WhatsApp and sales teams.',
+        title: 'Positioning & core messaging',
+        description: 'Plain-language messaging that explains who you help and why you differ.',
       },
       {
-        title: 'Custom operational workflow engines',
-        description: 'Eliminating friction between marketing, client intake and administration.',
+        title: 'Logo system & visual marks',
+        description: 'Responsive logos and icons tested across web, mobile, and print.',
       },
       {
-        title: 'AI agent integration & client assistants',
-        description: '24/7 intelligent enquiry response and appointment scheduling.',
+        title: 'Colours, type & brand guidelines',
+        description: 'Exact hex, font, and layout rules so every touchpoint looks consistent.',
       },
     ],
-    slug: '/services/ai-automation',
-    ctaText: 'Explore Automation & Systems',
-    image: '/images/services/service-ai-automation.webp',
-    gridDescription: 'Work smarter, not harder.',
-    icon: Layers,
+    slug: '/services/branding',
+    ctaText: 'Explore Branding',
+    image: '/images/services/service-brand-strategy.webp',
+    gridDescription: 'Clear positioning, logo systems, and practical guidelines.',
+    icon: Target,
   },
   {
-    id: '06',
-    name: 'Analytics & Growth',
-    tag: 'ANALYTICS & GROWTH',
-    headlineMain: 'Turn data into',
-    headlineAccent: 'actionable decisions.',
+    id: '04',
+    name: 'Social Media & Paid Growth',
+    tag: 'SOCIAL MEDIA & ADS',
+    headlineMain: 'Content and ads that',
+    headlineAccent: 'bring real leads.',
     description:
-      'We implement full-funnel measurement, behavioral event tracking, and CRO experimentation to systematically compound your return on digital investment over time.',
+      'We plan consistent creative and short-form video, then run tracked Meta and LinkedIn campaigns that send buyers to fast landing pages and WhatsApp enquiry flows.',
     deliverables: [
       {
-        title: 'Full-funnel behavioral analytics',
-        description: 'Clear visibility into visitor behavior, funnel leaks and drop-off points.',
+        title: 'Branded content & reels direction',
+        description: 'Monthly calendars, original creative, and short-form video guidance.',
       },
       {
-        title: 'Conversion Rate Optimization (CRO)',
-        description: 'Continuous A/B testing and friction-reduction experiments that drive sales.',
+        title: 'Meta & LinkedIn lead campaigns',
+        description: 'Targeted ad campaigns tied to fast pages or direct WhatsApp chats.',
       },
       {
-        title: 'Compounding commercial growth reports',
-        description: 'Actionable executive performance metrics, revenue attribution and insights.',
+        title: 'Lead & cost-per-enquiry tracking',
+        description: 'Pixel and analytics setup so monthly reports show real enquiries, not likes.',
       },
     ],
-    slug: '/services/growth-optimization',
-    ctaText: 'Explore Analytics & Growth',
-    image: '/images/services/service-growth-systems.webp',
-    gridDescription: 'Turn data into decisions.',
-    icon: BarChart3,
-  },
-  {
-    id: '07',
-    name: 'E-commerce',
-    tag: 'E-COMMERCE',
-    headlineMain: 'Build and scale',
-    headlineAccent: 'profitable stores.',
-    description:
-      'We build bespoke e-commerce platforms engineered for premium catalogue presentation, lightning-quick checkout flows, and maximum average order value.',
-    deliverables: [
-      {
-        title: 'Custom headless & Shopify Plus flagships',
-        description: 'High-conversion, custom-branded digital stores built to scale.',
-      },
-      {
-        title: 'Seamless payment & inventory integration',
-        description: 'Frictionless checkout experiences with UPI, cards, EMI and COD options.',
-      },
-      {
-        title: 'Retention & customer lifetime value',
-        description: 'Automated post-purchase re-engagement, cart recovery and loyalty workflows.',
-      },
-    ],
-    slug: '/services/ecommerce-development',
-    ctaText: 'Explore E-commerce',
-    image: '/images/services/service-digital-marketing.webp',
-    gridDescription: 'Build and scale online stores.',
-    icon: ShoppingCart,
-  },
-  {
-    id: '08',
-    name: 'Performance Marketing',
-    tag: 'PERFORMANCE MARKETING',
-    headlineMain: 'Targeted campaigns',
-    headlineAccent: 'delivering real ROI.',
-    description:
-      'We manage precision paid acquisition campaigns across Meta, Google Ads, and LinkedIn with high-converting landing experiences and disciplined budget allocation.',
-    deliverables: [
-      {
-        title: 'Multi-channel paid media execution',
-        description: 'Hyper-targeted campaigns reaching verified commercial decision-makers.',
-      },
-      {
-        title: 'Creative ad asset production',
-        description: 'High-converting static, motion and editorial carousel ad creatives.',
-      },
-      {
-        title: 'Strict CAC & ROAS attribution tracking',
-        description: 'Disciplined spend optimization focused on net revenue and qualified deals.',
-      },
-    ],
-    slug: '/services/performance-marketing',
-    ctaText: 'Explore Performance Marketing',
+    slug: '/services/social-media-marketing',
+    ctaText: 'Explore Social Media',
     image: '/images/services/service_digital_marketing.webp',
-    gridDescription: 'Better targeting. Higher returns.',
+    gridDescription: 'Consistent creative and tracked ad campaigns tied to leads.',
     icon: Zap,
   },
 ];
@@ -293,7 +181,7 @@ export default function ServicesDisciplines() {
 
           <div className="lg:border-l lg:border-[#080B0A]/15 lg:pl-8 max-w-md">
             <p className="font-lora text-xs sm:text-sm text-[#4A504D] leading-relaxed">
-              From brand strategy to performance marketing, our services are designed to work together, helping you build a stronger, smarter and more measurable digital presence.
+              We build the website, make it findable on Google and AI search, shape the brand around it, and run the campaigns that send buyers to it.
             </p>
           </div>
         </div>

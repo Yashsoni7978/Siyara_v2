@@ -55,28 +55,28 @@ export default function ContactHero() {
             </span>
           </motion.div>
 
-          {/* Master Headline */}
-          <motion.h1
-            initial={false}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.1 }}
-            className="font-roboto text-4xl sm:text-6xl lg:text-[72px] font-normal text-[#F3EFE4] leading-[1.08] tracking-tight mb-6 sm:mb-8"
-          >
-            Have a Project{' '}
-            <span className="font-lora italic text-[#E5C378]">
-              in Mind?
-            </span>
-          </motion.h1>
+            {/* Master Headline */}
+            <motion.h1
+              initial={false}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.1 }}
+              className="font-roboto text-4xl sm:text-6xl lg:text-[72px] font-normal text-[#F3EFE4] leading-[1.08] tracking-tight mb-6 sm:mb-8"
+            >
+              Tell us what you want{' '}
+              <span className="font-lora italic text-[#E5C378]">
+                your website to do.
+              </span>
+            </motion.h1>
 
-          {/* Supporting Copy */}
-          <motion.p
-            initial={false}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-            className="font-lora text-sm sm:text-base lg:text-[18px] text-[#C5D2CE] font-light leading-relaxed max-w-2xl mb-10 sm:mb-12"
-          >
-            Tell us what you&apos;re building, where you want to go, and how we can help you get there. Every project starts with a clear, strategic conversation.
-          </motion.p>
+            {/* Supporting Copy */}
+            <motion.p
+              initial={false}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.2 }}
+              className="font-lora text-sm sm:text-base lg:text-[18px] text-[#C5D2CE] font-light leading-relaxed max-w-2xl mb-10 sm:mb-12"
+            >
+              Share your website link or project goal. We review it, reply within 24 hours with honest next steps, and give you a clear scope—with no hard sales pitch.
+            </motion.p>
 
           {/* Dual Action CTAs */}
           <motion.div

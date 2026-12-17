@@ -231,9 +231,9 @@ export default function Work() {
               transition={{ duration: 0.4 }}
               className="font-roboto text-4xl sm:text-6xl lg:text-[70px] font-normal text-[#F3EFE4] leading-[1.08] tracking-tight mb-6 sm:mb-8"
             >
-              Digital Craft Built for{' '}
+              Websites and SEO builds{' '}
               <span className="font-lora italic text-[#E5C378]">
-                Measurable Impact.
+                shipped for real businesses.
               </span>
             </motion.h1>
 
@@ -244,7 +244,7 @@ export default function Work() {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="font-lora text-sm sm:text-base lg:text-[18px] text-[#C5D2CE] font-light leading-relaxed max-w-2xl mb-10 sm:mb-12"
             >
-              Explore our curated showcase of production platforms, live interactive demonstrations, and strategic concepts engineered across 11 industry verticals.
+              Explore live client builds and interactive demos built with custom Next.js code, fast mobile pages, and clear enquiry paths.
             </motion.p>
 
             {/* Dual Actions */}
@@ -347,13 +347,13 @@ export default function Work() {
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-16 mb-14 sm:mb-18">
             <div>
               <h2 className="font-roboto text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#080B0A] leading-[1.12] tracking-tight">
-                Selected Live Platforms<br />
-                <span className="font-lora italic text-[#C99742]">&amp; Demonstrations.</span>
+                Live client builds<br />
+                <span className="font-lora italic text-[#C99742]">&amp; concept demos.</span>
               </h2>
             </div>
             <div className="lg:border-l lg:border-[#080B0A]/15 lg:pl-8 max-w-md">
               <p className="font-lora text-xs sm:text-sm text-[#4A504D] leading-relaxed">
-                Featured interactive systems deployed with Next.js, headless CMS, and responsive editorial craft. Click to launch the live platform.
+                Featured Next.js builds with fast mobile pages, clean navigation, and working enquiry flows. Click any project to inspect it live.
               </p>
             </div>
           </div>
@@ -624,8 +624,8 @@ export default function Work() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
             <div>
               <h2 className="font-roboto text-3xl sm:text-4xl lg:text-[44px] font-normal text-[#080B0A] leading-[1.15] tracking-tight">
-                Explore All Disciplines<br />
-                <span className="font-lora italic text-[#C99742]">&amp; Industry Categories.</span>
+                Filter by service<br />
+                <span className="font-lora italic text-[#C99742]">or industry.</span>
               </h2>
             </div>
             
@@ -920,13 +920,13 @@ export default function Work() {
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-16 mb-16 sm:mb-20">
             <div>
               <h2 className="font-lora text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#F3EFE4] leading-[1.12] tracking-tight">
-                Our Digital Craft<br />
-                <span className="italic text-[#E5C378]">&amp; Delivery Philosophy.</span>
+                What we check<br />
+                <span className="italic text-[#E5C378]">before anything goes live.</span>
               </h2>
             </div>
             <div className="lg:border-l lg:border-white/15 lg:pl-8 max-w-md">
               <p className="font-lora text-xs sm:text-sm text-[#C5D2CE] font-light leading-relaxed">
-                Every project unites strategic intent, bespoke typography, clean Next.js engineering, and conversion-focused user journeys.
+                Every build combines clear positioning, custom Next.js speed, technical SEO structure, and tested mobile enquiry paths.
               </p>
             </div>
           </div>
@@ -999,14 +999,14 @@ export default function Work() {
           </div>
 
           <h2 className="font-roboto text-4xl sm:text-5xl lg:text-[58px] text-[#F3EFE4] font-normal leading-[1.1] tracking-tight mb-5 sm:mb-6 max-w-3xl mx-auto">
-            Ready to Build a High-Performance{' '}
+            Want a website that loads fast{' '}
             <span className="font-lora italic text-[#E5C378]">
-              Digital Flagship?
+              and actually converts?
             </span>
           </h2>
 
           <p className="font-lora text-sm sm:text-base text-[#C5D2CE] font-light max-w-xl mx-auto mb-10 sm:mb-12 leading-relaxed">
-            Connect directly with our studio directors for project scoping, deliverables planning, and transparent fixed-investment proposals.
+            Share your website link or project idea, and we will reply within 24 hours with a clear scope and timeline.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">

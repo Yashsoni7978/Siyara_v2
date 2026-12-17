@@ -44,8 +44,8 @@ export default function ServicesCTA() {
           transition={{ duration: 0.8, ease: easeCustom }}
           className="font-roboto text-4xl sm:text-6xl lg:text-8xl text-[#F3EFE3] font-normal leading-[0.96] tracking-tight mb-8 max-w-4xl mx-auto"
         >
-          READY TO BUILD <br />
-          SOMETHING <span className="text-[#D9B45F] font-normal">BETTER?</span>
+          READY FOR MORE <br />
+          CONSISTENT <span className="text-[#D9B45F] font-normal">ENQUIRIES?</span>
         </motion.h2>
 
         {/* Subcopy */}
@@ -56,7 +56,7 @@ export default function ServicesCTA() {
           transition={{ duration: 0.8, delay: 0.1, ease: easeCustom }}
           className="font-sans text-sm sm:text-base text-[#9D9B91] font-light max-w-xl mx-auto mb-12 leading-relaxed"
         >
-          Let's turn your next opportunity into a digital system built to grow.
+          Tell us what your website needs to do, and we will reply with honest scope and next steps.
         </motion.p>
 
         {/* CTAs */}

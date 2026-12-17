@@ -19,7 +19,7 @@ export default function ContactDetails() {
     {
       id: '01',
       title: 'NEW PROJECT INQUIRIES',
-      description: 'For brands looking to build high-performance Next.js web applications, e-commerce stores, or strategic brand architecture.',
+      description: 'For businesses looking to build a fast Next.js website, fix technical SEO, or sharpen their brand identity.',
       contactText: siteConfig.email,
       href: `mailto:${siteConfig.email}?subject=${encodeURIComponent('New Project Inquiry — Siyara Innovations')}`,
       icon: Mail,
@@ -75,9 +75,9 @@ export default function ContactDetails() {
             </div>
 
             <h2 className="font-roboto text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#F3EFE4] leading-[1.12] tracking-tight">
-              Direct Pathways to{' '}
+              Reach us{' '}
               <span className="font-lora italic text-[#E5C378]">
-                Our Studio.
+                directly.
               </span>
             </h2>
           </div>
@@ -139,7 +139,7 @@ export default function ContactDetails() {
                 Studio Location
               </span>
               <p className="font-lora font-light text-[#C5D2CE]/80 leading-relaxed">
-                Jaipur, Rajasthan, India.<br />
+                Jaipur, Rajasthan · Serving India &amp; Worldwide.<br />
                 Available for in-person briefings by appointment.
               </p>
             </div>

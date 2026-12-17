@@ -45,14 +45,14 @@ export default function ServicesImpact() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-16 mb-16 sm:mb-20">
           <div>
             <h2 className="font-roboto text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#080B0A] leading-[1.12] tracking-tight">
-              Real Results<br />
-              <span className="font-lora italic text-[#C99742]">Across Industries.</span>
+              Built for service businesses<br />
+              <span className="font-lora italic text-[#C99742]">across India and worldwide.</span>
             </h2>
           </div>
 
           <div className="lg:border-l lg:border-[#080B0A]/15 lg:pl-8 max-w-md">
             <p className="font-lora text-xs sm:text-sm text-[#4A504D] leading-relaxed">
-              From startups to established brands, we&apos;ve helped businesses achieve meaningful growth.
+              From clinics and interior studios to real estate teams and growing B2B companies, we build sites meant to earn enquiries.
             </p>
           </div>
         </div>

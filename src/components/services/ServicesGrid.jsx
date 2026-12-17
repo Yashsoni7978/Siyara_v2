@@ -33,7 +33,7 @@ export default function ServicesGrid() {
           </h2>
 
           <p className="font-lora text-xs sm:text-sm text-[#4A504D] leading-relaxed max-w-md">
-            End-to-end digital capabilities to help your brand grow, engage and perform better.
+            Four focused services built to work together and bring in measurable enquiries.
           </p>
         </div>
 

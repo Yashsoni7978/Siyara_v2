@@ -124,9 +124,9 @@ export default function Values() {
           >
             <div>
               <h2 className="font-lora text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#080B0A] leading-[1.15] tracking-tight">
-                The principles<br />
-                behind everything<br />
-                <span className="italic text-[#7A5813]">we build.</span>
+                What we promise<br />
+                on every{' '}
+                <span className="italic text-[#7A5813]">build.</span>
               </h2>
             </div>
 
@@ -154,25 +154,25 @@ export default function Values() {
                 </div>
                 <div>
                   <h3 className="font-roboto font-bold text-base text-[#080B0A] mb-1.5 leading-snug">
-                    Strategic Thinking
+                    Fast Mobile Load Times
                   </h3>
                   <p className="font-lora text-xs sm:text-[13px] text-[#4A504D] leading-relaxed">
-                    Solving for the bigger picture, not just the task.
+                    Every page is tested on mid-range phones over 4G before launch.
                   </p>
                 </div>
               </div>
 
-              {/* Accountability */}
+              {/* Honest Pricing */}
               <div className="flex items-start gap-4">
                 <div className="shrink-0 mt-0.5">
                   <ShieldCrossIcon />
                 </div>
                 <div>
                   <h3 className="font-roboto font-bold text-base text-[#080B0A] mb-1.5 leading-snug">
-                    Accountability
+                    Honest Pricing &amp; Scope
                   </h3>
                   <p className="font-lora text-xs sm:text-[13px] text-[#4A504D] leading-relaxed">
-                    Owning outcomes and staying committed.
+                    Written deliverables and milestone pricing agreed before work starts.
                   </p>
                 </div>
               </div>
@@ -180,17 +180,17 @@ export default function Values() {
 
             {/* Sub-column 2 */}
             <div className="space-y-8 sm:space-y-10">
-              {/* Thoughtful Execution */}
+              {/* Source Code Ownership */}
               <div className="flex items-start gap-4">
                 <div className="shrink-0 mt-0.5">
                   <ZapIcon />
                 </div>
                 <div>
                   <h3 className="font-roboto font-bold text-base text-[#080B0A] mb-1.5 leading-snug">
-                    Thoughtful Execution
+                    Code You Actually Own
                   </h3>
                   <p className="font-lora text-xs sm:text-[13px] text-[#4A504D] leading-relaxed">
-                    Turning plans into work that creates real value.
+                    Clean Next.js source code, domain, and hosting accounts stay in your name.
                   </p>
                 </div>
               </div>

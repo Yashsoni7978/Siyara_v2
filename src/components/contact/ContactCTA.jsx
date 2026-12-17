@@ -36,14 +36,14 @@ export default function ContactCTA() {
         </div>
 
         <h2 className="font-roboto text-4xl sm:text-5xl lg:text-[58px] text-[#F3EFE4] font-normal leading-[1.1] tracking-tight mb-5 sm:mb-6 max-w-3xl mx-auto">
-          Let&apos;s Build a System Built for{' '}
+          Want honest feedback on{' '}
           <span className="font-lora italic text-[#E5C378]">
-            Measurable Growth.
+            your current site?
           </span>
         </h2>
 
         <p className="font-lora text-sm sm:text-base text-[#C5D2CE] font-light max-w-xl mx-auto mb-10 sm:mb-12 leading-relaxed">
-          Connect directly with our studio directors for project scoping, deliverables planning, and transparent fixed-investment proposals.
+          Send us your URL on WhatsApp or via the form above. We will reply within 24 hours with what is slowing you down and what it takes to fix it.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">

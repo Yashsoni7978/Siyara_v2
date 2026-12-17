@@ -59,8 +59,8 @@ export default function Journey() {
             className="lg:max-w-xl"
           >
             <h2 className="font-lora text-3xl sm:text-4xl lg:text-[44px] font-normal text-[#080B0A] leading-[1.15] tracking-tight">
-              A journey of ideas,<br />
-              building and learning.
+              Headquartered in Jaipur,<br />
+              built for founders everywhere.
             </h2>
           </motion.div>
 
@@ -76,7 +76,7 @@ export default function Journey() {
               className="w-[1.5px] h-14 sm:h-16 bg-[#C99742] shrink-0 mt-1" 
             />
             <p className="font-lora text-xs sm:text-sm text-[#3A403D] leading-relaxed">
-              A continuous evolution — from understanding the bigger picture to creating connected digital experiences that deliver real business value.
+              We work directly with doctors, interior designers, real estate developers, and founders across India and abroad—with direct founder involvement and no account-manager telephone game.
             </p>
           </motion.div>
         </div>

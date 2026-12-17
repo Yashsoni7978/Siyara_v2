@@ -67,9 +67,9 @@ export default function ServicesHero() {
               variants={fadeUp(300)}
               className="font-roboto text-4xl sm:text-5xl lg:text-[54px] xl:text-[60px] font-normal text-[#F3EFE4] leading-[1.1] tracking-tight mb-5 sm:mb-6"
             >
-              Digital Solutions<br />
-              Built for<br />
-              <span className="font-lora italic text-[#E5C378]">Real Business Growth.</span>
+              Four services built to<br />
+              bring in{' '}
+              <span className="font-lora italic text-[#E5C378]">consistent enquiries.</span>
             </motion.h1>
 
             {/* Supporting Copy */}
@@ -79,7 +79,7 @@ export default function ServicesHero() {
               variants={fadeUp(450)}
               className="font-lora text-sm sm:text-base lg:text-[17px] text-[#C5D2CE] font-light leading-relaxed max-w-xl mb-8 sm:mb-10"
             >
-              We help brands grow through strategy, creativity and technology. Explore our services designed to solve real challenges and create measurable impact.
+              We build fast custom Next.js websites, fix technical and local SEO, shape clear brand identities, and run tracked social campaigns for businesses across India and worldwide.
             </motion.p>
 
             {/* Dual CTAs */}
