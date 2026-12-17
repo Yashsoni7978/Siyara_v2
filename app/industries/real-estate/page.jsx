@@ -118,19 +118,19 @@ export default function RealEstateIndustryPage() {
           <div className="flex items-center gap-3 mb-5 sm:mb-6">
             <span className="h-[1px] w-8 bg-[#D9B45F]" />
             <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.16em] sm:tracking-[0.24em] text-[#D9B45F] uppercase">
-              REAL ESTATE WEB PLATFORMS · JAIPUR
+              REAL ESTATE &amp; DEVELOPERS · INDIA &amp; GLOBAL
             </span>
           </div>
 
           <h1 className="font-roboto text-3xl sm:text-5xl lg:text-7xl text-[#F3EFE3] font-normal leading-[1.12] sm:leading-[1.05] break-words mb-6 sm:mb-8">
-            Real Estate Website <br className="hidden sm:inline" />
+            Real Estate Websites{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E8C979] via-[#D9B45F] to-[#B38F26]">
-              Development & Lead Systems.
+              &amp; Lead Systems.
             </span>
           </h1>
 
           <p className="font-lora text-sm sm:text-lg text-[#9D9B91] font-light leading-relaxed max-w-2xl mb-8 sm:mb-10">
-            Multi-crore real estate investments demand digital experiences that reflect true architectural prestige. We engineer custom web platforms, interactive project showcases, and search systems for luxury property developers and specialized brokerages.
+            Builders spend lakhs on Meta and Google ads only to send paid clicks to slow pages and 15 MB PDF brochures. We build fast Next.js project microsites with RERA details above the fold and instant WhatsApp site-visit capture across Jaipur and India.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
@@ -163,13 +163,13 @@ export default function RealEstateIndustryPage() {
               THE CONVERSION PROBLEM
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-              Why Generic Real Estate Templates Lose High-Net-Worth Buyers.
+              Why slow property pages waste your ad budget.
             </h2>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed mb-4 sm:mb-6 font-light">
-              Real estate developers spend lakhs on digital ads only to direct traffic to laggy landing pages with pixelated floor plans and generic contact forms. Serious property investors and luxury homebuyers make judgment calls within seconds.
+              A buyer taps your ad on a mid-range phone over 4G and hits a 6 MB slider or a 15 MB brochure download. Most close the tab before page one loads—raising your cost per enquiry without showing up as an error in Ads Manager.
             </p>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-              Our digital systems combine editorial typography, crisp floor-plan visualization, location connectivity mapping, and instant WhatsApp inquiry routing to qualify serious buyers immediately.
+              We build sub-1.5s Next.js project pages with RERA numbers and QR codes above the fold, BHK and budget filters on mobile, and one-tap WhatsApp site-visit booking.
             </p>
           </div>
 
@@ -221,10 +221,10 @@ export default function RealEstateIndustryPage() {
       <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-12 py-16 sm:py-20 border-b border-[#D9B45F]/15">
         <div className="max-w-3xl mb-10 sm:mb-12">
           <span className="text-xs font-sans font-bold tracking-widest text-[#D9B45F] block mb-2 sm:mb-3 uppercase">
-            ARCHITECTURE & DELIVERABLES
+            WHAT IS INCLUDED
           </span>
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words">
-            Comprehensive Real Estate Web Engineering.
+            What every real estate website we build includes.
           </h2>
         </div>
 
@@ -256,7 +256,7 @@ export default function RealEstateIndustryPage() {
               PROVEN DEMONSTRATIONS
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] break-words">
-              Real Estate Web Architecture & Delivered Project Showcases.
+              Live real estate builds &amp; project demos.
             </h2>
           </div>
           <Link
@@ -278,7 +278,7 @@ export default function RealEstateIndustryPage() {
                 Luxury Developer Platform Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
-                Interactive live platform engineered for flagship real estate developer architecture: multi-project residential showcases across cities, floor plan visualization, and direct consultation funnels.
+                Interactive live site built for multi-project residential developers: project showcases across cities, floor plan viewing, and direct enquiry routing.
               </p>
             </div>
             <a
@@ -301,7 +301,7 @@ export default function RealEstateIndustryPage() {
                 Property Brokerage & Listing Engine Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
-                Interactive live platform engineered for property brokerage architecture: 12 dynamic listings, instant client-side filters, structured property schema, and WhatsApp visit scheduling.
+                Interactive live site built for property brokerages: 12 dynamic listings, instant client-side filters, structured property Schema.org markup, and WhatsApp visit booking.
               </p>
             </div>
             <a
@@ -335,7 +335,7 @@ export default function RealEstateIndustryPage() {
             </div>
             <div className="shrink-0">
               <Link
-                href="/insights/real-estate-website-development-jaipur-rera"
+                href="/insights/real-estate-website-design-jaipur-lead-generation"
                 className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:scale-105 min-h-[44px] w-full md:w-auto bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
               >
                 <span>Read Full Playbook</span>
@@ -351,10 +351,10 @@ export default function RealEstateIndustryPage() {
         <div className="max-w-2xl mx-auto">
           <Building2 className="w-9 h-9 sm:w-10 sm:h-10 text-[#D9B45F] mx-auto mb-5 sm:mb-6" />
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-            Ready to Elevate Your Real Estate Brand Presence?
+            Stop losing paid property clicks to a slow website.
           </h2>
           <p className="font-lora text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed mb-8 sm:mb-10">
-            Connect directly with our studio to discuss your upcoming project launch, buyer lead acquisition funnels, and real estate SEO in Jaipur.
+            Message us on WhatsApp with your project link or ad landing page, and we will show you what is slowing it down and how to fix it.
           </p>
           <a
             href={whatsappInquiryUrl}
@@ -363,7 +363,7 @@ export default function RealEstateIndustryPage() {
             className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-9 py-3.5 sm:py-4 text-xs font-sans font-bold tracking-[0.16em] uppercase transition-all duration-300 min-h-[48px] w-full sm:w-auto bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
           >
             <MessageCircle className="w-4 h-4 shrink-0" />
-            <span>DISCUSS REAL ESTATE ARCHITECTURE ON WHATSAPP</span>
+            <span>DISCUSS YOUR PROJECT ON WHATSAPP</span>
           </a>
         </div>
       </section>
