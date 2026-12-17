@@ -4,8 +4,8 @@ import { ArrowUpRight, MessageCircle, Sparkles, CheckCircle2, Calendar, Film, Tr
 import { siteConfig } from '@/data/siteConfig';
 
 export const metadata = {
-  title: 'Event Management Web Design Jaipur',
-  description: 'High-converting portfolio websites, luxury wedding showcase systems, and local SEO for event planners and event management companies in Jaipur.',
+  title: 'Websites for Event & Wedding Planners',
+  description: 'Luxury Next.js websites and organic SEO for wedding planners and event management brands—built to convert high-ticket enquiries.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/event-management',
   },
@@ -13,22 +13,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/industries/event-management',
     siteName: 'Siyara Innovations',
-    title: 'Event Management Web Design Jaipur | Siyara Innovations',
-    description: 'High-converting portfolio websites, luxury wedding showcase systems, and local SEO for event planners and management companies in Jaipur.',
+    title: 'Websites for Event & Wedding Planners | Siyara Innovations',
+    description: 'Luxury Next.js websites and organic SEO for wedding planners and event management brands—built to convert high-ticket enquiries.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Event Management Website Design Jaipur · Siyara Innovations',
+        alt: 'Websites for Event & Wedding Planners · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Event Management Web Design Jaipur | Siyara Innovations',
-    description: 'High-converting portfolio websites, luxury wedding showcase systems, and local SEO for event planners and management companies in Jaipur.',
+    title: 'Websites for Event & Wedding Planners | Siyara Innovations',
+    description: 'Luxury Next.js websites and organic SEO for wedding planners and event management brands—built to convert high-ticket enquiries.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };

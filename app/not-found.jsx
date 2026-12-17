@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { ArrowUpRight, Compass, ArrowLeft } from 'lucide-react';
 
 export const metadata = {
-  title: 'Page Not Found · Siyara Innovations',
-  description: 'The requested page could not be found. Return to Siyara Innovations home or explore our digital architecture capabilities.',
+  title: 'Page Not Found',
+  description: 'The page you are looking for could not be found. Explore custom web design, SEO, branding, and portfolio case studies at Siyara Innovations.',
   robots: {
     index: false,
     follow: true,

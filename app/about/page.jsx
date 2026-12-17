@@ -1,8 +1,8 @@
 import About from '../../src/views/About';
 
 export const metadata = {
-  title: 'About Our Digital Studio Jaipur',
-  description: 'Learn how Siyara Innovations engineers custom high-performance websites, local SEO, and brand identity systems for businesses in Jaipur, Rajasthan.',
+  title: 'About Our Web & SEO Studio',
+  description: 'Meet Siyara Innovations—an engineering-led web design, Next.js, technical SEO & branding studio in Jaipur serving businesses across India & worldwide.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/about',
   },
@@ -10,22 +10,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/about',
     siteName: 'Siyara Innovations',
-    title: 'About Our Digital Studio Jaipur | Siyara Innovations',
-    description: 'Learn how Siyara Innovations engineers custom high-performance websites, local SEO, and brand identity systems for businesses in Jaipur, Rajasthan.',
+    title: 'About Our Web & SEO Studio | Siyara Innovations',
+    description: 'Meet Siyara Innovations—an engineering-led web design, Next.js, technical SEO & branding studio in Jaipur serving businesses across India & worldwide.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'About Siyara Innovations · Digital Studio in Jaipur',
+        alt: 'About Siyara Innovations · Web & SEO Studio',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Our Digital Studio Jaipur | Siyara Innovations',
-    description: 'Learn how Siyara Innovations engineers custom high-performance websites, local SEO, and brand identity systems for businesses in Jaipur, Rajasthan.',
+    title: 'About Our Web & SEO Studio | Siyara Innovations',
+    description: 'Meet Siyara Innovations—an engineering-led web design, Next.js, technical SEO & branding studio in Jaipur serving businesses across India & worldwide.',
     images: ['https://www.siyaradigitals.com/images/siyaradigitals_og_image.png'],
   },
 };

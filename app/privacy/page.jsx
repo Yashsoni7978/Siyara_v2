@@ -4,8 +4,8 @@ import { ArrowLeft, Shield, Mail, MessageCircle } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../../src/config/business';
 
 export const metadata = {
-  title: 'Privacy Policy · Jaipur Studio',
-  description: 'Privacy Policy for Siyara Innovations. Learn how our Jaipur digital studio protects your client data, inquiries, communications, and project details.',
+  title: 'Privacy Policy',
+  description: 'How Siyara Innovations collects, uses, and protects your inquiry and analytics data across siyaradigitals.com.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/privacy',
   },
@@ -13,22 +13,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/privacy',
     siteName: 'Siyara Innovations',
-    title: 'Privacy Policy · Jaipur Studio | Siyara Innovations',
-    description: 'Privacy Policy for Siyara Innovations. Learn how our Jaipur digital studio protects your data, communications, and project information.',
+    title: 'Privacy Policy | Siyara Innovations',
+    description: 'How Siyara Innovations collects, uses, and protects your inquiry and analytics data across siyaradigitals.com.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Privacy Policy · Siyara Innovations Jaipur',
+        alt: 'Privacy Policy · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Privacy Policy · Jaipur Studio | Siyara Innovations',
-    description: 'Privacy Policy for Siyara Innovations. Learn how our Jaipur digital studio protects your data, communications, and project information.',
+    title: 'Privacy Policy | Siyara Innovations',
+    description: 'How Siyara Innovations collects, uses, and protects your inquiry and analytics data across siyaradigitals.com.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };

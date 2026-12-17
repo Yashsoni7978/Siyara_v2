@@ -2,8 +2,8 @@ import Work from '../../src/views/Work';
 import { projectsData } from '../../src/data/projectsData';
 
 export const metadata = {
-  title: 'Web Design Portfolio Jaipur',
-  description: 'Explore delivered client websites, custom web applications, and branding systems engineered for healthcare, real estate, and retail clients in Jaipur.',
+  title: 'Web Design & SEO Portfolio',
+  description: 'Explore live Next.js websites, technical SEO builds, and brand systems engineered by Siyara Innovations for fast-growing businesses.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/work',
   },
@@ -11,22 +11,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/work',
     siteName: 'Siyara Innovations',
-    title: 'Web Design Portfolio Jaipur | Siyara Innovations',
-    description: 'Explore delivered client websites, custom web applications, and branding systems engineered for healthcare, real estate, and retail clients in Jaipur.',
+    title: 'Web Design & SEO Portfolio | Siyara Innovations',
+    description: 'Explore live Next.js websites, technical SEO builds, and brand systems engineered by Siyara Innovations for fast-growing businesses.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Our Work & Client Showcases · Siyara Innovations Jaipur',
+        alt: 'Web Design & SEO Portfolio · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web Design & Digital Portfolio Jaipur | Siyara Innovations',
-    description: 'Explore delivered client websites, custom web applications, and branding systems engineered for healthcare, real estate, and retail clients in Jaipur.',
+    title: 'Web Design & SEO Portfolio | Siyara Innovations',
+    description: 'Explore live Next.js websites, technical SEO builds, and brand systems engineered by Siyara Innovations for fast-growing businesses.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };

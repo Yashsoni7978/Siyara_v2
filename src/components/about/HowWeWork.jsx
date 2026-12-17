@@ -217,7 +217,7 @@ export default function HowWeWork() {
               THE VIRTUOUS COMPOUNDING LOOP
             </span>
             <p className="font-lora text-sm sm:text-base text-[#101613]/80 font-light leading-relaxed">
-              Analytics insights from live user interactions feed directly back into brand and search strategy, ensuring your digital architecture continuously compounds value quarter over quarter.
+              Analytics insights from live user interactions feed directly back into brand and search strategy, ensuring your website and SEO system continuously compounds enquiries quarter over quarter.
             </p>
           </div>
 

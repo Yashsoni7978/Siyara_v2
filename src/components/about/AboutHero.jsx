@@ -46,9 +46,9 @@ export default function AboutHero() {
 
             {/* Main Headline */}
             <h1 className="font-lora text-3xl sm:text-5xl lg:text-[52px] xl:text-[58px] font-normal leading-[1.12] sm:leading-[1.1] tracking-tight text-[#F3EFE4] mb-6 sm:mb-8">
-              We turn ambitious ideas into{' '}
+              Custom websites and SEO{' '}
               <span className="italic text-[#E5C378]">
-                meaningful digital experiences.
+                built to bring real enquiries.
               </span>
             </h1>
 

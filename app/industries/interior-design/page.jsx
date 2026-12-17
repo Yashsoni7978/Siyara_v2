@@ -4,8 +4,8 @@ import { ArrowUpRight, MessageCircle, Palette, CheckCircle2, Eye, Sparkles, Laye
 import { siteConfig } from '@/data/siteConfig';
 
 export const metadata = {
-  title: 'Interior Design Web Studio Jaipur',
-  description: 'Bespoke design portfolio websites, editorial visual galleries, and local luxury SEO for architects and interior design studios in Jaipur, India.',
+  title: 'Web Design for Interior Designers',
+  description: 'Fast, gallery-grade Next.js portfolio websites and SEO for interior designers and architects across Jaipur, India, and worldwide.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/interior-design',
   },
@@ -13,22 +13,22 @@ export const metadata = {
     type: 'website',
     url: 'https://www.siyaradigitals.com/industries/interior-design',
     siteName: 'Siyara Innovations',
-    title: 'Interior Design Web Studio Jaipur | Siyara Innovations',
-    description: 'Bespoke design portfolio websites, visual project galleries, and local luxury SEO for architects and interior design studios in Jaipur.',
+    title: 'Web Design for Interior Designers | Siyara Innovations',
+    description: 'Fast, gallery-grade Next.js portfolio websites and SEO for interior designers and architects across Jaipur, India, and worldwide.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Interior Design Website Design Jaipur · Siyara Innovations',
+        alt: 'Web Design for Interior Designers · Siyara Innovations',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Interior Design Web Studio Jaipur | Siyara Innovations',
-    description: 'Bespoke design portfolio websites, visual project galleries, and local luxury SEO for architects and interior design studios in Jaipur.',
+    title: 'Web Design for Interior Designers | Siyara Innovations',
+    description: 'Fast, gallery-grade Next.js portfolio websites and SEO for interior designers and architects across Jaipur, India, and worldwide.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
