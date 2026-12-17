@@ -58,10 +58,25 @@ export default async function sitemap() {
     priority: 0.5,
   }));
 
-  // 5. Approved Production Case Studies ONLY
+  // 5. Core-Industry Showcases & Approved Case Studies
+  const coreIndustryWorkSlugs = [
+    'dr-rajeshwari-sharma',
+    'smilecraft-dental-clinic',
+    'varena-hospital',
+    'studio-mitti',
+    'anchor-ritvika-solanki',
+    'bloom-event-design-studio',
+    'ember-ivory-events',
+    'meridian-properties',
+    'shri-property',
+  ];
   const approvedStudies = getApprovedCaseStudies();
-  const caseStudyRoutes = approvedStudies.map((study) => ({
-    url: `${baseUrl}/work/${study.slug}`,
+  const workSlugSet = new Set([
+    ...coreIndustryWorkSlugs,
+    ...approvedStudies.map((study) => study.slug),
+  ]);
+  const caseStudyRoutes = [...workSlugSet].map((slug) => ({
+    url: `${baseUrl}/work/${slug}`,
     lastModified: currentDate,
     changeFrequency: 'monthly',
     priority: 0.8,
