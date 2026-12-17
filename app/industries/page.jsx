@@ -47,71 +47,71 @@ export const metadata = {
 
 const industries = [
   {
-    name: 'Healthcare & Specialized Clinics',
+    name: 'Healthcare & Clinics',
     slug: '/industries/healthcare',
     icon: HeartPulse,
-    tagline: 'High-Trust Patient Portals & Local Medical SEO',
-    description: 'Custom clinical platforms combining transparent doctor credential showcases, NABH compliance considerations, frictionless 1-click WhatsApp appointment funnels, and local Google Maps medical SEO for specialized hospitals, diagnostic centers, and clinics.',
+    tagline: 'Doctor Profiles, Appointment Funnels & Local SEO',
+    description: 'Fast clinic and hospital websites with clear treatment pages, doctor credentials, one-tap WhatsApp or call booking, and Google Maps visibility for local patients.',
     deliverables: [
-      'Doctor profiles & credential showcases',
-      'One-tap WhatsApp OPD scheduling',
-      'MedicalCondition & LocalBusiness schemas',
-      'NABH transparency & teleconsultation'
+      'Doctor profiles & qualifications',
+      'One-tap WhatsApp & call booking',
+      'Clinic & treatment Schema.org markup',
+      'Google Business Profile & Maps SEO'
     ]
   },
   {
-    name: 'Luxury Interior Design & Architecture',
+    name: 'Interior Design & Architecture',
     slug: '/industries/interior-design',
     icon: Paintbrush,
-    tagline: 'Editorial Spatial Portfolios & HNWI Inquiries',
-    description: 'Immersive digital showcases for spatial designers and architecture ateliers. High-resolution project photography delivered with zero layout shift, editorial design narratives, and consultation intake funnels tailored for high-budget residential and commercial commissions.',
+    tagline: 'Fast Project Galleries & Consultation Briefs',
+    description: 'Gallery-grade Next.js portfolios for interior designers and architects. Heavy project photos load quickly on mobile, and enquiry forms qualify residential and commercial briefs.',
     deliverables: [
-      'Full-bleed visual case study layouts',
-      'Sub-1.8s mobile image streaming',
-      'Private HNWI intake funnels',
-      'Architectural press & publication features'
+      'Clean project case study layouts',
+      'Compressed WebP/AVIF mobile galleries',
+      'Budget & timeline enquiry filtering',
+      'Local & national Google search setup'
     ]
   },
   {
-    name: 'Events & Cultural Productions',
+    name: 'Event Management & Weddings',
     slug: '/industries/event-management',
     icon: Calendar,
-    tagline: 'High-Capacity Showcase & Lead Conversion',
-    description: 'High-performance platforms for luxury wedding curators, corporate event producers, and cultural festivals. Seamless attendee registration, interactive visual galleries, and sponsor presentation decks engineered to handle high traffic surges.',
+    tagline: 'High-Impact Showcases & Date Availability Inquiries',
+    description: 'Fast event and wedding planner websites that look sharp on mobile, showcase real celebrations without slow sliders, and capture event dates, venues, and budgets upfront.',
     deliverables: [
-      'Curated event experience lookbooks',
-      'High-traffic edge infrastructure',
-      'Direct WhatsApp booking funnels',
-      'Sponsor & venue showcase portals'
+      'Fast photo & video lookbooks',
+      'Event date & budget enquiry forms',
+      'Direct WhatsApp consultation links',
+      'Google Search visibility beyond Instagram'
     ]
   },
   {
-    name: 'Real Estate & Luxury Spaces',
+    name: 'Real Estate & Developers',
     slug: '/industries/real-estate',
     icon: Building2,
-    tagline: 'High-Intent Buyer Acquisition & Project Sites',
-    description: 'Premium web platforms and lead qualification engines for luxury residential townships, commercial developments, and boutique property brokerages across Rajasthan and national corridors.',
+    tagline: 'Fast Project Microsites & Paid-Ad Lead Funnels',
+    description: 'Quick-loading project pages for builders and developers with above-the-fold RERA details, BHK and budget filters, and instant WhatsApp site-visit booking.',
     deliverables: [
-      'Interactive floor plan visualizers',
-      'Direct buyer inquiry qualification funnels',
-      'Hyper-local real estate SEO architecture',
-      'RERA compliance transparency displays'
+      'Floor plans & unit filters on mobile',
+      'Above-the-fold RERA & QR display',
+      'WhatsApp & call site-visit routing',
+      'Ad-ready landing page speed (< 1.5s)'
     ]
   }
 ];
 
 const faqs = [
   {
-    q: 'Why do you specialize in specific industry sectors?',
-    a: 'Every sector has unique buyer behaviors, compliance requirements, and conversion dynamics. For example, a healthcare website requires doctor credibility and appointment scheduling, whereas a luxury interior design site demands editorial visual hierarchy and HNWI filtering. Industry specialization allows us to engineer solutions that convert immediately.',
+    q: 'Why do you focus on these four industries?',
+    a: 'Each of these sectors has distinct buyer trust requirements. A patient looking for a doctor checks credentials and distance, while a homebuyer checks RERA details and floor plans. Focusing on four industries lets us build pages that match how your buyers actually decide.',
   },
   {
-    q: 'Do you work with businesses outside these four primary sectors?',
-    a: 'Yes. While Healthcare, Interior Design, Event Management, and Real Estate represent our deepest industry silos with dedicated frameworks, our core web design, SEO, branding, and social media marketing practices serve businesses across diverse commercial sectors.',
+    q: 'Do you work with businesses outside these four industries?',
+    a: 'Yes. While healthcare, interior design, events, and real estate are our main industry focus, our core web design, technical SEO, branding, and social media services work for B2B firms, D2C brands, and service businesses across India and worldwide.',
   },
   {
-    q: 'How does industry-specific SEO differ from generic SEO?',
-    a: 'Industry SEO targets specialized, high-intent transactional search terms (such as specific medical treatments or architectural styles) and deploys industry-specific Schema.org entity graphs (such as MedicalCondition or RealEstateAgent schemas) that generic SEO completely ignores.',
+    q: 'How does industry-focused SEO differ from generic SEO?',
+    a: 'Instead of chasing broad, low-intent keywords, we structure pages around the exact searches your buyers make—like specific treatments, project locations, or design services—and add matching Schema.org markup so Google and AI tools understand what you offer.',
   },
 ];
 
@@ -142,16 +142,16 @@ export default function IndustriesHubPage() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#D9B45F]/30 bg-[#071E18]/60 backdrop-blur-md mb-5 sm:mb-6">
             <span className="w-2 h-2 rounded-full bg-[#D9B45F] animate-pulse" />
             <span className="text-[10px] sm:text-xs font-semibold tracking-[0.18em] sm:tracking-[0.2em] text-[#D9B45F] uppercase">
-              INDUSTRY SILOS · JAIPUR &amp; PAN-INDIA
+              INDUSTRIES WE BUILD FOR · INDIA &amp; GLOBAL
             </span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-[#F3EFE3] leading-[1.15] mb-5 sm:mb-6 break-words">
-            Specialized Digital Solutions Across Key Industries
+            Websites and SEO built for four high-trust industries.
           </h1>
 
           <p className="font-sans text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            We reject one-size-fits-all website templates. Each of our industry practices combines sector-specific buyer journey design, tailored Schema.org markup, and conversion funnels built for commercial outcomes.
+            We build custom Next.js websites and local SEO around how your buyers actually compare options and get in touch—no generic templates.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
@@ -182,7 +182,7 @@ export default function IndustriesHubPage() {
             FOCUSED EXPERTISE
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            Four Dedicated Industry Practices
+            Four industries we build for
           </h2>
         </div>
 
@@ -283,10 +283,10 @@ export default function IndustriesHubPage() {
       <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
         <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#063C2D] via-[#071E18] to-[#070A09] border border-[#D9B45F]/40 text-center relative overflow-hidden shadow-2xl">
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal mb-4">
-            Have a Specific Industry Requirement?
+            Don&apos;t see your industry listed?
           </h2>
           <p className="font-sans text-xs sm:text-base text-[#ECE7D8]/80 max-w-xl mx-auto mb-8 font-light leading-relaxed">
-            Message our industry solutions team on WhatsApp to discuss your sector-specific challenges, review relevant client case studies, and receive an actionable scope of work.
+            Message us on WhatsApp with your website link or business type, and we will tell you honestly how we can help.
           </p>
           <a
             href={whatsappUrl}

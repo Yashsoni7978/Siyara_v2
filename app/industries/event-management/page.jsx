@@ -118,19 +118,19 @@ export default function EventManagementIndustryPage() {
           <div className="flex items-center gap-3 mb-5 sm:mb-6">
             <span className="h-[1px] w-8 bg-[#D9B45F]" />
             <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.16em] sm:tracking-[0.24em] text-[#D9B45F] uppercase">
-              EVENT & WEDDING WEB PLATFORMS · JAIPUR
+              EVENT &amp; WEDDING PLANNERS · INDIA &amp; GLOBAL
             </span>
           </div>
 
           <h1 className="font-roboto text-3xl sm:text-5xl lg:text-7xl text-[#F3EFE3] font-normal leading-[1.12] sm:leading-[1.05] break-words mb-6 sm:mb-8">
-            Website Development for <br className="hidden sm:inline" />
+            Websites for{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E8C979] via-[#D9B45F] to-[#B38F26]">
-              Event Management & Wedding Planners.
+              Event Management &amp; Wedding Planners.
             </span>
           </h1>
 
           <p className="font-lora text-sm sm:text-lg text-[#9D9B91] font-light leading-relaxed max-w-2xl mb-8 sm:mb-10">
-            Rajasthan is the global capital of destination weddings and grand celebrations. Your website must communicate the sheer scale, visual glamour, and flawless execution of your events. We engineer cinematic digital platforms that book multi-lakh celebrations.
+            Families and corporate planners search Google to compare planners before signing high-budget contracts. We build fast event websites with crisp galleries and clear date/budget inquiry forms.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
@@ -163,13 +163,13 @@ export default function EventManagementIndustryPage() {
               THE CELEBRATION CONVERSION GAP
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-              Why Instagram Alone Isn't Enough to Win Luxury Weddings.
+              Why relying only on Instagram costs you serious bookings.
             </h2>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed mb-4 sm:mb-6 font-light">
-              While social media builds initial interest, high-budget corporate clients and NRI destination wedding families demand institutional credibility before signing high-value luxury event contracts. A broken or non-existent website signals lack of professional infrastructure.
+              Instagram algorithms fluctuate, and families or corporate teams planning a destination wedding or large conference always check Google before shortlisting a planner. If your site is slow on hotel Wi-Fi or mobile 4G, they move on to the next company.
             </p>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-              Siyara Innovations bridges this gap: cinematic event reels, structured venue guides, transparent vendor coordination outlines, and instant WhatsApp inquiry flows that convert attention into signed bookings.
+              We build fast Next.js portfolios with compressed photo and video galleries, clear service packages, and date-and-budget enquiry forms that route straight to WhatsApp.
             </p>
           </div>
 
@@ -221,10 +221,10 @@ export default function EventManagementIndustryPage() {
       <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-12 py-16 sm:py-20 border-b border-[#D9B45F]/15">
         <div className="max-w-3xl mb-10 sm:mb-12">
           <span className="text-xs font-sans font-bold tracking-widest text-[#D9B45F] block mb-2 sm:mb-3 uppercase">
-            EVENT PLATFORM ARCHITECTURE
+            WHAT IS INCLUDED
           </span>
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words">
-            What Every Siyara Event Website Includes.
+            What every event website we build includes.
           </h2>
         </div>
 
@@ -256,7 +256,7 @@ export default function EventManagementIndustryPage() {
               PROVEN DEMONSTRATIONS
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] break-words">
-              Event & Wedding Web Architecture & Delivered Project Showcases.
+              Live event &amp; wedding builds.
             </h2>
           </div>
           <Link
@@ -278,7 +278,7 @@ export default function EventManagementIndustryPage() {
                 Bespoke Event & Wedding Management Studio Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
-                Interactive live platform engineered for bespoke event and wedding architecture: palace celebration showcases in Rajasthan, spatial scenography, and luxury enquiry intake funnels.
+                Interactive live site built for event and wedding studios: destination celebration showcases, fast photo galleries, and date-and-budget enquiry funnels.
               </p>
             </div>
             <a
@@ -301,7 +301,7 @@ export default function EventManagementIndustryPage() {
                 Heritage Destination & Celebration Venue Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
-                Interactive live platform engineered for destination retreat and celebration venue architecture: immersive visual storytelling, heritage booking protocols, and experiential luxury presentation.
+                Interactive live site built for destination retreats and celebration venues: fast visual storytelling, room showcases, and direct booking enquiries.
               </p>
             </div>
             <a
@@ -351,10 +351,10 @@ export default function EventManagementIndustryPage() {
         <div className="max-w-2xl mx-auto">
           <Sparkles className="w-9 h-9 sm:w-10 sm:h-10 text-[#D9B45F] mx-auto mb-5 sm:mb-6" />
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-            Ready to Build an Event Platform That Books Grand Celebrations?
+            Ready to turn Google searches into real event bookings?
           </h2>
           <p className="font-lora text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed mb-8 sm:mb-10">
-            Reach out via WhatsApp to discuss your event company's digital portfolio, visual reel showcase, and destination wedding lead funnels.
+            Message us on WhatsApp with your current website or Instagram link, and we will share how to build a faster site that wins more enquiries.
           </p>
           <a
             href={whatsappInquiryUrl}

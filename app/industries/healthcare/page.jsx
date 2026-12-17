@@ -118,7 +118,7 @@ export default function HealthcareIndustryPage() {
           <div className="flex items-center gap-3 mb-5 sm:mb-6">
             <span className="h-[1px] w-8 bg-[#D9B45F]" />
             <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.16em] sm:tracking-[0.24em] text-[#D9B45F] uppercase">
-              HEALTHCARE & CLINICAL DIGITAL SYSTEMS · JAIPUR
+              HEALTHCARE &amp; CLINICS · INDIA &amp; GLOBAL
             </span>
           </div>
 
@@ -130,7 +130,7 @@ export default function HealthcareIndustryPage() {
           </h1>
 
           <p className="font-lora text-sm sm:text-lg text-[#9D9B91] font-light leading-relaxed max-w-2xl mb-8 sm:mb-10">
-            Patients search with high urgency and need immediate reassurance. We build high-speed clinical portals, doctor credibility profiles, and local Google Maps search visibility that turn online searches into booked appointments.
+            Patients compare doctors on Google Maps and their phones before booking. We build fast clinic websites with clear treatment pages, doctor credentials, and one-tap WhatsApp booking—for practices in Jaipur and across India.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
@@ -163,13 +163,13 @@ export default function HealthcareIndustryPage() {
               THE PATIENT EXPERIENCE GAP
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-              Why Generic Website Templates Fail Medical Practices.
+              Why slow clinic websites lose urgent patient bookings.
             </h2>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed mb-4 sm:mb-6 font-light">
-              Most clinic websites in Jaipur are built on slow WordPress templates crowded with medical clip-art, complex contact forms, and broken mobile menus. When a patient in pain is looking for an emergency dentist or specialized physician, a 4-second loading delay causes them to hit the back button and call the next listing.
+              Whether a patient is searching in Mansarovar, Vaishali Nagar, or C-Scheme in Jaipur or in another Indian metro, they check Google Maps and tap on a phone. When a clinic site takes 4 seconds to load on 4G or hides the doctor&apos;s registration and phone number, they hit back and book the next clinic.
             </p>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-              Siyara Innovations replaces slow bloat with custom web engineering: fast, responsive page loads, clear doctor credentials, transparent treatment overviews, and one-tap WhatsApp appointment booking.
+              We replace slow templates with fast Next.js pages: clear treatment overviews, verified doctor credentials, and one-tap WhatsApp and call booking.
             </p>
           </div>
 
@@ -200,7 +200,7 @@ export default function HealthcareIndustryPage() {
                 Local Search Geo-Relevance
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] leading-relaxed">
-                Engineered for Google Maps 3-Pack rankings across your clinic's primary catchment neighborhoods in Jaipur.
+                Structured for Google Maps 3-Pack and local searches across Jaipur neighbourhoods and pan-India metros.
               </p>
             </div>
 
@@ -221,10 +221,10 @@ export default function HealthcareIndustryPage() {
       <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-12 py-16 sm:py-20 border-b border-[#D9B45F]/15">
         <div className="max-w-3xl mb-10 sm:mb-12">
           <span className="text-xs font-sans font-bold tracking-widest text-[#D9B45F] block mb-2 sm:mb-3 uppercase">
-            SPECIFICATION & ARCHITECTURE
+            WHAT IS INCLUDED
           </span>
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words">
-            What Every Siyara Clinical Website Includes.
+            What every clinic website we build includes.
           </h2>
         </div>
 
@@ -256,7 +256,7 @@ export default function HealthcareIndustryPage() {
               PROVEN CRAFT & DELIVERED SHOWCASES
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] break-words">
-              Clinical Web Architecture & Delivered Project Showcases.
+              Live clinic builds &amp; healthcare demos.
             </h2>
           </div>
           <Link
@@ -278,7 +278,7 @@ export default function HealthcareIndustryPage() {
                 Specialist Dental Portal Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
-                Interactive live platform engineered for multi-speciality dental clinic architecture: procedural guides, patient consultation booking flow, and local medical schema.
+                Interactive live site built for multi-speciality dental clinics: clear procedure guides, patient consultation booking, and local medical Schema.org markup.
               </p>
             </div>
             <a
@@ -301,7 +301,7 @@ export default function HealthcareIndustryPage() {
                 Consultant Practice Portal Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
-                Interactive live platform engineered for solo physician practice architecture: verified credential trust presentation, OPD schedule displays, and patient orientation.
+                Interactive live site built for solo physicians: verified credential presentation, OPD timings, and simple patient orientation.
               </p>
             </div>
             <a
@@ -324,7 +324,7 @@ export default function HealthcareIndustryPage() {
                 Multispecialty Hospital Portal Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
-                Interactive live platform engineered for large hospital portal architecture: 16-department navigation, specialist consultant directory, and emergency orientation.
+                Interactive live site built for multi-speciality hospitals: 16-department navigation, specialist doctor directory, and emergency contact access.
               </p>
             </div>
             <a
@@ -358,7 +358,7 @@ export default function HealthcareIndustryPage() {
             </div>
             <div className="shrink-0">
               <Link
-                href="/insights/clinic-hospital-website-design-jaipur"
+                href="/insights/clinic-hospital-website-design-local-seo-jaipur"
                 className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:scale-105 min-h-[44px] w-full md:w-auto bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
               >
                 <span>Read Full Playbook</span>
@@ -374,10 +374,10 @@ export default function HealthcareIndustryPage() {
         <div className="max-w-2xl mx-auto">
           <HeartPulse className="w-9 h-9 sm:w-10 sm:h-10 text-[#D9B45F] mx-auto mb-5 sm:mb-6" />
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-            Ready to Build a High-Trust Web Presence for Your Practice?
+            Want more patients booking directly from Google?
           </h2>
           <p className="font-lora text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed mb-8 sm:mb-10">
-            Reach out directly to discuss your clinic's specialty, target patient demographics, and local SEO goals in Jaipur.
+            Message us on WhatsApp with your clinic name or current website, and we will share clear next steps for your practice.
           </p>
           <a
             href={whatsappInquiryUrl}

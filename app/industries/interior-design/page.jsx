@@ -97,8 +97,8 @@ export default function InteriorDesignIndustryPage() {
       desc: 'Dedicated architectural press mentions, design awards, and client editorial features organized to command premium design fees.',
     },
     {
-      title: 'High-Performance Web Architecture',
-      desc: 'Heavy photography loads responsively. Smooth mobile viewing for clients reviewing your work on smartphones.',
+      title: 'Fast Mobile Image Delivery',
+      desc: 'Heavy project photography compressed to WebP/AVIF with fixed aspect ratios, so mobile galleries scroll smoothly.',
     },
   ];
 
@@ -118,7 +118,7 @@ export default function InteriorDesignIndustryPage() {
           <div className="flex items-center gap-3 mb-5 sm:mb-6">
             <span className="h-[1px] w-8 bg-[#D9B45F]" />
             <span className="text-[11px] sm:text-xs font-sans font-semibold tracking-[0.16em] sm:tracking-[0.24em] text-[#D9B45F] uppercase">
-              INTERIOR DESIGN & ARCHITECTURE DIGITAL PORTFOLIOS
+              INTERIOR DESIGN &amp; ARCHITECTS · INDIA &amp; GLOBAL
             </span>
           </div>
 
@@ -130,7 +130,7 @@ export default function InteriorDesignIndustryPage() {
           </h1>
 
           <p className="font-lora text-sm sm:text-lg text-[#9D9B91] font-light leading-relaxed max-w-2xl mb-8 sm:mb-10">
-            Interior design is an art of proportion, texture, and light. Your digital portfolio should reflect the same exacting craft. We build editorial, lightning-fast digital portfolios that command premium project fees.
+            Relying only on Instagram DMs brings price-shoppers instead of serious full-home or commercial briefs. We build fast Next.js portfolio websites that showcase your work clearly and rank on Google when clients search for a studio.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
@@ -163,13 +163,13 @@ export default function InteriorDesignIndustryPage() {
               THE VISUAL COMPROMISE
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-              Why Slow Portfolio Websites Damage Designer Credibility.
+              Why heavy galleries and Instagram DMs hold studios back.
             </h2>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed mb-4 sm:mb-6 font-light">
-              Most design firms upload uncompressed 15MB architectural photographs to template websites. The result is a slow, laggy experience where images take 6+ seconds to load. Affluent homeowners evaluating a significant luxury interior renovation will not wait for a laggy page to render.
+              Uploading uncompressed 15 MB project photos to a template site makes mobile galleries crawl for 6+ seconds. Serious homeowners and commercial clients leave before seeing your best rooms—and without Google visibility, your studio stays stuck answering low-budget Instagram DMs.
             </p>
             <p className="font-lora text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-              Siyara Innovations applies custom image optimization pipelines: full-resolution visual clarity, responsive aspect ratios, editorial whitespace, and zero layout shift.
+              We compress and serve crisp WebP/AVIF galleries with zero layout shift, pair them with clear service pages, and add consultation forms that qualify project scope and budget upfront.
             </p>
           </div>
 
@@ -224,7 +224,7 @@ export default function InteriorDesignIndustryPage() {
             DESIGNER SPECIFICATIONS
           </span>
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words">
-            What Every Siyara Interior Portfolio Delivers.
+            What every interior studio website we build includes.
           </h2>
         </div>
 
@@ -252,13 +252,13 @@ export default function InteriorDesignIndustryPage() {
       <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-12 py-16 sm:py-20 border-b border-[#D9B45F]/15">
         <div className="p-6 sm:p-12 bg-[#071E18]/40 border border-[#D9B45F]/25 rounded-xl max-w-4xl mx-auto">
           <span className="text-[10px] font-sans font-bold tracking-widest text-[#D9B45F] uppercase block mb-3">
-            INTERIOR ARCHITECTURE DEMONSTRATION PROTOTYPE
+            LIVE STUDIO DEMO
           </span>
           <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] mb-4 break-words">
-            Artisanal Spatial Studio Concept
+            How we build fast, gallery-grade studio portfolios
           </h2>
           <p className="font-lora text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed mb-6">
-            Interactive live platform engineered for web design solutions for architectural and interior design studios: earthy editorial typography, high-resolution material curation with modern React image optimization, and private consultation intake funnels.
+            Explore our live Studio Mitti concept: clean project case studies, crisp material photography with Next.js image optimisation, and a consultation brief that filters for serious residential and commercial enquiries.
           </p>
           <div className="flex items-center gap-4">
             <a
@@ -308,10 +308,10 @@ export default function InteriorDesignIndustryPage() {
         <div className="max-w-2xl mx-auto">
           <Palette className="w-9 h-9 sm:w-10 sm:h-10 text-[#D9B45F] mx-auto mb-5 sm:mb-6" />
           <h2 className="font-roboto text-2xl sm:text-4xl lg:text-5xl text-[#F3EFE3] font-normal leading-tight break-words mb-4 sm:mb-6">
-            Ready to Build a Portfolio Worthy of Your Architecture?
+            Want a portfolio site that brings better project briefs?
           </h2>
           <p className="font-lora text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed mb-8 sm:mb-10">
-            Reach out via WhatsApp to discuss your studio's portfolio layout, high-resolution photography curation, and local search visibility in Jaipur.
+            Message us on WhatsApp with your current website or Instagram link, and we will share how to turn your projects into qualified enquiries across Jaipur, India, and beyond.
           </p>
           <a
             href={whatsappInquiryUrl}
