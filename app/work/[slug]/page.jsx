@@ -22,13 +22,9 @@ import { siteConfig } from '../../../src/data/siteConfig';
 
 function getServiceRoute(serviceName) {
   const s = (serviceName || '').toLowerCase();
-  if (s.includes('brand') || s.includes('identity')) return '/services/branding';
-  if (s.includes('content') || s.includes('creative') || s.includes('editorial')) return '/services/content-creative';
-  if (s.includes('e-commerce') || s.includes('store') || s.includes('shop') || s.includes('boutique') || s.includes('checkout')) return '/services/ecommerce-development';
-  if (s.includes('seo') || s.includes('geo') || s.includes('search')) return '/services/seo-services';
-  if (s.includes('ai') || s.includes('automation') || s.includes('workflow')) return '/services/ai-automation';
-  if (s.includes('performance') || s.includes('media') || s.includes('ads')) return '/services/performance-marketing';
-  if (s.includes('growth') || s.includes('analytics') || s.includes('conversion') || s.includes('lead')) return '/services/growth-optimization';
+  if (s.includes('brand') || s.includes('identity') || s.includes('content') || s.includes('creative') || s.includes('editorial')) return '/services/branding';
+  if (s.includes('social') || s.includes('performance') || s.includes('media') || s.includes('ads')) return '/services/social-media-marketing';
+  if (s.includes('seo') || s.includes('geo') || s.includes('search') || s.includes('analytics') || s.includes('cro') || s.includes('growth')) return '/services/seo-services';
   return '/services/web-design-development';
 }
 
@@ -243,7 +239,7 @@ export default async function ProjectDetailPage({ params }) {
             </h1>
 
             <p className="font-lora text-base sm:text-xl text-[#A5B8AA] font-light leading-relaxed mb-8 max-w-3xl">
-              {project.projectType || project.tagline}
+              {project.tagline || project.projectType}
             </p>
 
             {/* Live Link Action (if present) */}

@@ -13,7 +13,7 @@ export const projectsData = [
     "industry": "Real Estate",
     "projectType": "Delivered Project",
     "tagline": "Luxury Real Estate Developer Showcase",
-    "description": "Luxury real estate developer platform spanning 5 flagship projects across 4 cities.",
+    "description": "Luxury real estate developer showcase with 5 residential projects across 4 cities, floor plans, RERA details, and direct WhatsApp enquiries.",
     "services": [
       "REAL ESTATE",
       "WEB SYSTEM",
@@ -88,7 +88,7 @@ export const projectsData = [
     "industry": "Healthcare",
     "projectType": "Delivered Project",
     "tagline": "16-Department Multispecialty Hospital",
-    "description": "16-department multispecialty hospital site for Bengaluru, with full department and doctor listings.",
+    "description": "16-department multispecialty hospital showcase for Bengaluru with doctor directories, treatment overviews, and quick appointment booking.",
     "services": [
       "HEALTHCARE PORTAL",
       "DOCTOR DIRECTORY",
@@ -113,7 +113,7 @@ export const projectsData = [
     "industry": "Healthcare",
     "projectType": "Delivered Project",
     "tagline": "Advanced Dental Clinic & Specialist Care",
-    "description": "Dental clinic site with specialist profiles, patient journey walkthrough, and appointment booking.",
+    "description": "Dental clinic showcase featuring specialist doctor profiles, treatment guides, patient journey walkthroughs, and one-tap appointment booking.",
     "services": [
       "CLINIC WEB SYSTEM",
       "PATIENT JOURNEY",
@@ -138,7 +138,7 @@ export const projectsData = [
     "industry": "Hospitality",
     "projectType": "Delivered Project",
     "tagline": "Luxury Resort & Mewar Architecture Sanctuary",
-    "description": "Luxury resort and retreat in Udaipur built around Mewar architecture, with rooms, dining, wellness, and weddings.",
+    "description": "Luxury resort and retreat in Udaipur built around Mewar architecture, with suites, dining, wellness, destination weddings, and direct booking.",
     "services": [
       "HOSPITALITY BRANDING",
       "RESERVATION SYSTEM",
@@ -187,8 +187,8 @@ export const projectsData = [
     "title": "EMBER & IVORY EVENTS",
     "industry": "Events",
     "projectType": "Delivered Project",
-    "tagline": "Bespoke Event Curation & Celebrations",
-    "description": "Experiential event and wedding platform with immersive galleries, date scheduling, and guest intake.",
+    "tagline": "Custom Event Curation & Celebrations",
+    "description": "Custom event and wedding planner showcase with fast photo galleries, celebration lookbooks, date scheduling, and direct guest enquiry flows.",
     "services": [
       "EVENT BRANDING",
       "CELEBRATIONS",
@@ -199,7 +199,7 @@ export const projectsData = [
     "link": "https://ember-ivory-events.vercel.app/",
     "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80",
     "brandLogo": "EMBER & IVORY",
-    "heroHeadline": "BESPOKE EVENT BRANDING",
+    "heroHeadline": "CUSTOM EVENT BRANDING",
     "heroSubline": "Curated celebrations and luxury experience architecture.",
     "ctaText": "VISIT LIVE DEMO",
     "featured": false,
@@ -213,7 +213,7 @@ export const projectsData = [
     "industry": "Anchor / Emcee",
     "projectType": "Delivered Project",
     "tagline": "Bilingual Event Anchor & Emcee Portfolio",
-    "description": "Bilingual (Hindi/English) event anchor and emcee portfolio - weddings, sangeets, corporate galas, and college fests.",
+    "description": "Bilingual (Hindi/English) event anchor and emcee portfolio showcasing weddings, sangeets, corporate galas, college fests, and booking enquiries.",
     "services": [
       "PORTFOLIO SITE",
       "EVENT HOSTING",
@@ -238,7 +238,7 @@ export const projectsData = [
     "industry": "Fashion",
     "projectType": "Delivered Project",
     "tagline": "Bridal & Ethnic Couture Storefront",
-    "description": "Bridal and ethnic couture storefront with full product pages, wishlist, and conversion-focused shopping flow.",
+    "description": "Bridal and ethnic couture storefront with detailed product pages, wishlist saving, mobile-first navigation, and a streamlined checkout flow.",
     "services": [
       "FASHION E-COMMERCE",
       "COUTURE STOREFRONT",
@@ -263,7 +263,7 @@ export const projectsData = [
     "industry": "Fashion",
     "projectType": "Delivered Project",
     "tagline": "Indian Luxury House Couture & Beauty",
-    "description": "Indian luxury house spanning couture, fragrance, beauty, skincare, and gifting under one storefront.",
+    "description": "Indian luxury house showcase bringing couture, fragrance, beauty, skincare, and gifting together in one fast, mobile-ready storefront.",
     "services": [
       "LUXURY HOUSE",
       "COUTURE & BEAUTY",
@@ -288,7 +288,7 @@ export const projectsData = [
     "industry": "E-Commerce",
     "projectType": "Delivered Project",
     "tagline": "Plant-Based Skincare & Home Goods D2C",
-    "description": "Small-batch, plant-based skincare and home goods D2C storefront with a conversion-optimized checkout pattern.",
+    "description": "Small-batch plant-based skincare and home goods D2C storefront featuring clean product pages, fast mobile browsing, and streamlined checkout.",
     "services": [
       "D2C E-COMMERCE",
       "SKINCARE STORE",
@@ -313,7 +313,7 @@ export const projectsData = [
     "industry": "Architecture & Interiors",
     "projectType": "Delivered Project",
     "tagline": "Jaipur Architecture & Interior Design Studio",
-    "description": "Jaipur architecture and interior design studio portfolio with individual project case-study pages.",
+    "description": "Jaipur architecture and interior design studio portfolio with fast project galleries, individual case studies, and consultation booking forms.",
     "services": [
       "ARCHITECTURE PORTFOLIO",
       "INTERIOR DESIGN",
@@ -338,7 +338,7 @@ export const projectsData = [
     "industry": "Food & Beverage",
     "projectType": "Delivered Project",
     "tagline": "Contemporary Indian Dining Experience",
-    "description": "Contemporary Indian dining experience, a Jaipur-based restaurant brand site.",
+    "description": "Contemporary Indian dining experience and Jaipur restaurant showcase featuring seasonal menus, ambiance galleries, and table booking.",
     "services": [
       "RESTAURANT BRANDING",
       "FOOD & BEVERAGE",
