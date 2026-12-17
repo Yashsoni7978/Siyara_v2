@@ -11,7 +11,7 @@ export default function ServicesProcess() {
     {
       id: '01',
       title: 'DISCOVER',
-      description: 'We learn your business, your Jaipur market, and your actual growth targets.',
+      description: 'We learn your business, your buyers, and your actual enquiry targets.',
     },
     {
       id: '02',
@@ -74,8 +74,8 @@ export default function ServicesProcess() {
           className="mb-20 max-w-3xl"
         >
           <h2 className="font-roboto text-4xl sm:text-5xl lg:text-7xl text-[#101613] font-normal leading-[0.98]">
-            FROM STRATEGY <br />
-            <span className="text-[#0B5E49] font-normal">TO EXECUTION.</span>
+            How we take a project <br />
+            <span className="text-[#0B5E49] font-normal">from brief to launch.</span>
           </h2>
         </motion.div>
 

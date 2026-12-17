@@ -10,27 +10,27 @@ export default function WhySiyara() {
   const differentiators = [
     {
       num: '01',
-      title: 'Unified Studio Accountability',
+      title: 'One Team, Direct Accountability',
       description:
-        'One aligned studio handles strategy, design, engineering, and growth under one roof. We eliminate the handoff silos, finger-pointing, and conflicting priorities typical of multi-vendor agency rosters.',
+        'Design, Next.js code, and technical SEO are handled by one team under one roof—no finger-pointing between separate freelancers and agencies.',
     },
     {
       num: '02',
-      title: 'Bespoke Code Integrity',
+      title: 'Clean Code Instead of Fragile Themes',
       description:
-        'We reject fragile pre-made templates, bloated WordPress themes, and security-vulnerable plugins. Every platform is custom engineered on clean Next.js foundations for sub-second speeds and maintainability.',
+        'We write custom Next.js and Tailwind code instead of stacking bloated drag-and-drop themes and plugins that slow down or break after six months.',
     },
     {
       num: '03',
-      title: 'Commercial Design Intent',
+      title: 'Built Around Real Enquiries',
       description:
-        'We treat digital systems as revenue-driving business infrastructure, not decorative showcases. Every layout rhythm, typographic scale, and user flow is engineered to convert qualified attention into commercial progress.',
+        'Every heading, page layout, form, and WhatsApp button is placed to help a real buyer understand your service and get in touch quickly.',
     },
     {
       num: '04',
-      title: 'Compounding Growth Longevity',
+      title: 'Search & AI Visibility Included',
       description:
-        'We engineer digital platforms designed to appreciate in value over time. Through structured AI discoverability (SEO & GEO), performance tuning, and architectural durability, your digital presence compounds as an enterprise asset.',
+        'Metadata, sitemaps, Schema.org markup, and clean page structure are written into the build from day one—not bolted on as an afterthought.',
     },
   ];
 
@@ -63,8 +63,8 @@ export default function WhySiyara() {
             className="lg:max-w-xl"
           >
             <h2 className="font-lora text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#080B0A] leading-[1.15] tracking-tight">
-              Architected for clarity.<br />
-              <span className="italic text-[#7A5813]">Engineered to endure.</span>
+              Clean Next.js code.<br />
+              <span className="italic text-[#7A5813]">Built to last.</span>
             </h2>
           </motion.div>
 
@@ -75,7 +75,7 @@ export default function WhySiyara() {
             transition={{ duration: 0.5, delay: 0.1, ease: easeCustom }}
             className="font-lora text-sm sm:text-base text-[#4A504D] leading-relaxed max-w-md font-light"
           >
-            Four operational standards that separate our studio from fragmented vendor rosters and disposable web design shortcuts.
+            Why we write clean custom code instead of bloated drag-and-drop themes that break after six months.
           </motion.p>
         </div>
 

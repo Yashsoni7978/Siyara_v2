@@ -31,7 +31,7 @@ const BUDGET_OPTIONS = [
   'Growth Tier (< 50k)',
   'Scale Tier (50k - 1.5L)',
   'Enterprise Flagship (1.5L - 3L)',
-  'Bespoke Architecture (3L+)',
+  'Custom Build & Scope (3L+)',
   'Not Decided Yet',
 ];
 
@@ -296,14 +296,14 @@ export default function ContactIntake() {
           </div>
 
           <h2 className="font-roboto text-3xl sm:text-4xl lg:text-[46px] font-normal text-[#080B0A] leading-[1.12] tracking-tight mb-4">
-            Start a Direct Project{' '}
+            Send us your website link{' '}
             <span className="font-lora italic text-[#7A5813]">
-              Inquiry.
+              or project goal.
             </span>
           </h2>
 
           <p className="font-lora text-sm sm:text-base text-[#4A504D] leading-relaxed max-w-xl">
-            Complete the brief below to give us context on your business, timeline, and goals. We review every submission thoughtfully and reply with clear next steps.
+            Fill in the short brief below. We review every message ourselves and reply within 24 hours with honest next steps—no hard pitch.
           </p>
         </div>
 
