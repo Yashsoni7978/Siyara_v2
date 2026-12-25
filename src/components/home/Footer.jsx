@@ -12,6 +12,9 @@ export default function Footer() {
     { name: 'AI Automation & Custom CRM', href: '/services/ai-automation-crm' },
     { name: 'Google Business Profile Jaipur', href: '/services/google-business-profile-jaipur' },
     { name: 'Website Redesign & Migration', href: '/services/website-redesign-jaipur' },
+    { name: 'E-Commerce Development', href: '/services/ecommerce-development-jaipur' },
+    { name: 'Web & Mobile App Development', href: '/services/app-development-jaipur' },
+    { name: 'Performance Marketing (Ads)', href: '/services/performance-marketing-jaipur' },
   ];
 
   const industryLinks = [

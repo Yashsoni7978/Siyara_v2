@@ -37,6 +37,9 @@ export default async function sitemap() {
     { path: '/services/ai-automation-crm', lastModified: '2026-12-25' },
     { path: '/services/google-business-profile-jaipur', lastModified: '2026-12-25' },
     { path: '/services/website-redesign-jaipur', lastModified: '2026-12-26' },
+    { path: '/services/ecommerce-development-jaipur', lastModified: '2026-12-26' },
+    { path: '/services/app-development-jaipur', lastModified: '2026-12-26' },
+    { path: '/services/performance-marketing-jaipur', lastModified: '2026-12-26' },
   ].map((route) => ({
     url: `${baseUrl}${route.path}`,
     lastModified: route.lastModified,

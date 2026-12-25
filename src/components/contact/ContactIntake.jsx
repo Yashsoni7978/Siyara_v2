@@ -23,6 +23,9 @@ const SERVICES_LIST = [
   'AI Automation & Custom CRM',
   'Brand Identity & Design',
   'Social Media & Content',
+  'E-Commerce Website Development',
+  'Web & Mobile App Development',
+  'Performance Marketing (Google & Meta Ads)',
   'Free 5-Minute Audit',
 ];
 

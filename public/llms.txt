@@ -24,6 +24,9 @@
 - **AI Automation & Custom CRM**: https://www.siyaradigitals.com/services/ai-automation-crm — Lightweight Next.js + PostgreSQL CRMs, WhatsApp lead webhooks, and AI follow-up workflows with zero per-seat SaaS fees.
 - **Google Business Profile Optimization (Jaipur)**: https://www.siyaradigitals.com/services/google-business-profile-jaipur — Jaipur Map Pack SEO, primary/secondary categories, locality targeting, review workflows, and UTM tracking.
 - **Website Redesign & Next.js Migration (Jaipur)**: https://www.siyaradigitals.com/services/website-redesign-jaipur — Zero-drop WordPress/Wix to Next.js migration with 1-to-1 permanent 301 redirects, WebP optimization, and clean SSR SEO.
+- **E-Commerce Website Development (Jaipur)**: https://www.siyaradigitals.com/services/ecommerce-development-jaipur — Custom Next.js and Shopify stores with UPI/Razorpay, Shiprocket, and GST billing.
+- **Web & Mobile App Development (Jaipur)**: https://www.siyaradigitals.com/services/app-development-jaipur — Custom Next.js + PostgreSQL web apps, SaaS MVPs, and React Native mobile apps with full code ownership.
+- **Performance Marketing (Google & Meta Ads Jaipur)**: https://www.siyaradigitals.com/services/performance-marketing-jaipur — Google Search Ads, Meta Lead Ads, dedicated landing pages, and direct ad-account ownership.
 
 ## Focus Industries
 - **Healthcare & Clinics**: https://www.siyaradigitals.com/industries/healthcare — Websites and local search visibility for doctors, clinics, and medical practices.

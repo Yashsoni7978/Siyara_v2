@@ -94,6 +94,41 @@ export default function ServicesGrid() {
           })}
         </div>
 
+        {/* Specialized Growth & Engineering Services */}
+        <div className="mt-10 pt-10 border-t border-[#080B0A]/10">
+          <h3 className="font-roboto text-xs font-semibold tracking-[0.2em] text-[#C99742] uppercase mb-5">
+            Specialized &amp; High-Intent Services
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              { name: 'E-Commerce Website Development', href: '/services/ecommerce-development-jaipur', desc: 'Next.js & Shopify stores with UPI, Razorpay, Shiprocket, and GST billing.' },
+              { name: 'Web & Mobile App Development', href: '/services/app-development-jaipur', desc: 'Custom Next.js + PostgreSQL web apps, SaaS MVPs, and React Native apps.' },
+              { name: 'Performance Marketing (Google & Meta Ads)', href: '/services/performance-marketing-jaipur', desc: 'High-intent search and Meta lead campaigns with direct ad-account ownership.' },
+              { name: 'AI Automation & Custom CRM', href: '/services/ai-automation-crm', desc: 'Role-based Next.js CRMs, WhatsApp webhooks, and AI follow-ups.' },
+              { name: 'Google Business Profile Jaipur', href: '/services/google-business-profile-jaipur', desc: 'Jaipur Map Pack optimization, category alignment, and UTM call tracking.' },
+              { name: 'Website Redesign & Migration', href: '/services/website-redesign-jaipur', desc: 'Zero-drop WordPress or Wix to Next.js migrations with 1-to-1 301 redirects.' },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="group p-5 rounded-2xl bg-[#EFE9DC]/70 hover:bg-[#EFE9DC] border border-[#080B0A]/10 hover:border-[#C99742]/50 transition-all duration-200 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-1.5">
+                    <span className="font-roboto font-bold text-sm text-[#080B0A] group-hover:text-[#C99742] transition-colors">
+                      {item.name}
+                    </span>
+                    <ArrowUpRight className="w-4 h-4 text-[#080B0A]/60 group-hover:text-[#C99742] shrink-0" />
+                  </div>
+                  <p className="font-lora text-xs text-[#4A504D] leading-relaxed">
+                    {item.desc}
+                  </p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+
       </div>
     </section>
   );

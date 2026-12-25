@@ -136,7 +136,17 @@ const nextConfig = {
       },
       {
         source: '/services/app-development',
-        destination: '/services/web-design-development',
+        destination: '/services/app-development-jaipur',
+        permanent: true,
+      },
+      {
+        source: '/services/ecommerce',
+        destination: '/services/ecommerce-development-jaipur',
+        permanent: true,
+      },
+      {
+        source: '/services/performance-marketing',
+        destination: '/services/performance-marketing-jaipur',
         permanent: true,
       },
       {
