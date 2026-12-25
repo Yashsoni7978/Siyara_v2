@@ -18,6 +18,9 @@ export default async function sitemap() {
     { path: '/insights', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/industries', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/pricing', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-25' },
+    { path: '/free-audit', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-26' },
+    { path: '/case-studies', priority: 0.88, changeFrequency: 'monthly', lastModified: '2026-12-26' },
+    { path: '/digital-marketing-agency-rajasthan', priority: 0.88, changeFrequency: 'monthly', lastModified: '2026-12-26' },
   ].map((route) => ({
     url: `${baseUrl}${route.path}`,
     lastModified: route.lastModified || currentDate,
@@ -33,6 +36,7 @@ export default async function sitemap() {
     { path: '/services/branding', lastModified: currentDate },
     { path: '/services/ai-automation-crm', lastModified: '2026-12-25' },
     { path: '/services/google-business-profile-jaipur', lastModified: '2026-12-25' },
+    { path: '/services/website-redesign-jaipur', lastModified: '2026-12-26' },
   ].map((route) => ({
     url: `${baseUrl}${route.path}`,
     lastModified: route.lastModified,

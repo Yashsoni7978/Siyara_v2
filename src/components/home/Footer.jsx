@@ -11,6 +11,7 @@ export default function Footer() {
     { name: 'Brand Strategy & Identity', href: '/services/branding' },
     { name: 'AI Automation & Custom CRM', href: '/services/ai-automation-crm' },
     { name: 'Google Business Profile Jaipur', href: '/services/google-business-profile-jaipur' },
+    { name: 'Website Redesign & Migration', href: '/services/website-redesign-jaipur' },
   ];
 
   const industryLinks = [
@@ -26,7 +27,10 @@ export default function Footer() {
   const companyLinks = [
     { name: 'About Siyara', href: '/about' },
     { name: 'Our Work', href: '/work' },
+    { name: 'Technical Case Studies', href: '/case-studies' },
     { name: 'Pricing & Packages', href: '/pricing' },
+    { name: 'Free Website Audit', href: '/free-audit' },
+    { name: 'Rajasthan Agency', href: '/digital-marketing-agency-rajasthan' },
     { name: 'Insights & Editorial', href: '/insights' },
     { name: 'Frequently Asked Questions', href: '/faq' },
     { name: 'Contact Studio', href: '/contact' },
