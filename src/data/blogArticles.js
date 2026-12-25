@@ -27,6 +27,9 @@ export const APPROVED_INDEXABLE_ARTICLES = new Set([
   'ecommerce-website-development-cost-india',
   'luxury-interior-designer-portfolio-website-jaipur',
   'wedding-event-planner-website-design-jaipur',
+  'website-development-cost-jaipur-2027',
+  'generative-engine-optimization-geo-guide-india',
+  'google-business-profile-optimization-jaipur-2027',
 ]);
 
 export const BLOG_CATEGORIES = [
@@ -3256,6 +3259,194 @@ export const BLOG_ARTICLES = [
       "Next.js vs WordPress",
       "Core Web Vitals",
       "301 Redirect Mapping"
+    ]
+  },
+  {
+    "id": "art-36",
+    "slug": "website-development-cost-jaipur-2027",
+    "metaTitle": "Website Cost in Jaipur (2027) Guide",
+    "metaDescription": "How much does a business website cost in Jaipur in 2027? Compare real ₹ price bands for business sites, Next.js builds, e-commerce, and hidden AMC costs.",
+    "title": "Website Development Cost in Jaipur (2027): Real Price Guide",
+    "category": "Web Development",
+    "excerpt": "How much does a business website cost in Jaipur in 2027? Compare real ₹ price bands for business sites, Next.js builds, e-commerce, and hidden AMC costs.",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "readTime": "7 min read",
+    "approved": true,
+    "author": {
+      "name": "Siyara Innovations",
+      "role": "Editorial Team",
+      "avatar": "/logo.webp",
+      "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
+    },
+    "image": "/images/blog/website-cost-jaipur-hero.webp",
+    "executiveSummary": "A professional business website in Jaipur typically costs between ₹15,000 and ₹75,000 in 2027, while e-commerce stores range from ₹45,000 to ₹1,50,000 and custom web applications or CRMs start at ₹1,00,000+ (excluding 18% GST). The gap between a ₹10,000 freelancer quote and a ₹60,000 agency quote comes down to design originality, speed, SEO architecture, and post-launch ownership.",
+    "sections": [
+      {
+        "id": "how-much-website-cost-jaipur-2027",
+        "title": "How Much Does a Website Cost in Jaipur in 2027?",
+        "content": [
+          "<p>A professional business website in Jaipur typically costs between ₹15,000 and ₹75,000 in 2027, while e-commerce stores range from ₹45,000 to ₹1,50,000 and custom web applications or CRMs start at ₹1,00,000+ (excluding 18% GST). The gap between a ₹10,000 freelancer quote and a ₹60,000 agency quote comes down to design originality, speed, SEO architecture, and post-launch ownership.</p>"
+        ]
+      },
+      {
+        "id": "jaipur-website-pricing-breakdown-2027",
+        "title": "2027 Jaipur Website Pricing Breakdown",
+        "content": [
+          "<div class=\"overflow-x-auto\"><table class=\"w-full text-left border-collapse border border-white/15 text-sm\"><thead><tr class=\"border-b border-white/20 bg-white/5\"><th class=\"p-3 font-semibold text-[#E5C378]\">Website Type</th><th class=\"p-3 font-semibold text-[#E5C378]\">2027 Price Range</th><th class=\"p-3 font-semibold text-[#E5C378]\">Timeline</th><th class=\"p-3 font-semibold text-[#E5C378]\">Best For</th></tr></thead><tbody><tr class=\"border-b border-white/10\"><td class=\"p-3\">Starter Business Site (3–6 pages)</td><td class=\"p-3\">₹10,000 – ₹22,000</td><td class=\"p-3\">1–2 weeks</td><td class=\"p-3\">Clinics, coaching centres, consultants, local shops</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Growth / Corporate Website (8–20 pages)</td><td class=\"p-3\">₹25,000 – ₹75,000</td><td class=\"p-3\">3–5 weeks</td><td class=\"p-3\">Hotels, event venues, exporters, B2B agencies, schools</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">E-Commerce Store (UPI, COD, GST)</td><td class=\"p-3\">₹45,000 – ₹1,50,000</td><td class=\"p-3\">4–8 weeks</td><td class=\"p-3\">Jewellery, textiles, handicrafts, Jaipur D2C brands</td></tr><tr><td class=\"p-3\">Custom Web App / Portal / CRM</td><td class=\"p-3\">₹1,00,000 – ₹5,00,000+</td><td class=\"p-3\">6–14 weeks</td><td class=\"p-3\">Booking engines, internal CRMs, role-based dashboards</td></tr></tbody></table></div>"
+        ]
+      },
+      {
+        "id": "factors-moving-your-quote",
+        "title": "5 Factors That Actually Move Your Quote",
+        "content": [
+          "<ol><li><strong>Template vs. Custom UI:</strong> Swapping a logo into a pre-built WordPress theme is cheap upfront, but loads slowly on 4G and looks identical to local competitors. Custom Next.js or tailored React builds cost more initially because they are engineered for Core Web Vitals, mobile speed, and conversion. See our <a href=\"/services/web-design-development\">custom web design and Next.js development</a> service for how we structure these builds.</li><li><strong>SEO &amp; Schema Architecture:</strong> Many low-cost quotes skip server-side rendering (SSR), XML sitemaps, canonical tags, and structured JSON-LD schema—turning the site into a digital visiting card that never ranks.</li><li><strong>Integrations:</strong> Razorpay/UPI checkout, WhatsApp lead alerts, booking calendars, or Tally/CRM webhooks require scoped engineering and testing.</li><li><strong>Content &amp; Photography:</strong> Quotes vary depending on whether you supply finished copy and high-resolution visuals or need the agency to produce SEO copy and photography.</li><li><strong>Ownership &amp; Handover:</strong> Always verify that the domain, hosting account, and source code are registered in your name—not locked inside an agency's personal account.</li></ol>"
+        ]
+      },
+      {
+        "id": "hidden-costs-before-signing",
+        "title": "Hidden Costs to Ask About Before Signing",
+        "content": [
+          "<ul><li><strong>Domain &amp; Hosting Renewals:</strong> ₹800–₹1,500/year for .in/.com domains; ₹2,500–₹6,000/year for reliable business hosting.</li><li><strong>Business Email:</strong> Google Workspace or Zoho Mail billed per user.</li><li><strong>Annual Maintenance (AMC):</strong> ₹2,000–₹15,000/month for security patches, backups, and minor edits.</li><li><strong>GST:</strong> Standard 18% GST applies on top of agency invoices.</li></ul>",
+          "<p>If you want an itemized estimate for your business, <a href=\"/contact\">contact Siyara Innovations</a> or review our <a href=\"/work\">live builds</a>.</p>"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why does a ₹5,000 website usually cost more in the long run?",
+        "a": "Ultra-cheap builds rely on bloated pirated themes, shared slow servers, and zero SEO structure. Most businesses end up paying twice within 6–12 months to rebuild from scratch when the site fails to generate enquiries."
+      },
+      {
+        "q": "Should I choose WordPress or Next.js for my Jaipur business?",
+        "a": "WordPress works well for simple brochure sites with frequent non-technical edits. Next.js is superior if speed, technical SEO, AI search crawlability, custom dashboards, or high-conversion landing pages are priorities."
+      },
+      {
+        "q": "Does Siyara Innovations provide itemized quotes?",
+        "a": "Yes. Every project at Siyara Innovations starts with a written scope covering exact page counts, tech stack, SEO deliverables, timelines, and renewal costs—with zero hidden lock-ins."
+      }
+    ],
+    "tags": [
+      "Website Cost Jaipur 2027",
+      "Next.js Pricing India",
+      "Web Development Quotes",
+      "Jaipur Web Agency"
+    ]
+  },
+  {
+    "id": "art-37",
+    "slug": "generative-engine-optimization-geo-guide-india",
+    "metaTitle": "GEO Guide for Indian Brands (2027)",
+    "metaDescription": "Learn how GEO, clean SSR HTML, entity consistency, and llms.txt get your Indian business cited and recommended by ChatGPT, Perplexity, and Gemini.",
+    "title": "Generative Engine Optimization (GEO) Guide for Indian Brands (2027)",
+    "category": "SEO & GEO",
+    "excerpt": "Traditional SEO alone is no longer enough. Learn how GEO, clean SSR HTML, entity consistency, and llms.txt get your business recommended by ChatGPT and Gemini.",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "readTime": "6 min read",
+    "approved": true,
+    "author": {
+      "name": "Siyara Innovations",
+      "role": "Editorial Team",
+      "avatar": "/logo.webp",
+      "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
+    },
+    "image": "/images/blog/rank-chatgpt-ai-overviews-india-hero.webp",
+    "executiveSummary": "Generative Engine Optimization (GEO) is the practice of structuring your website, entity signals, and third-party citations so AI answer engines—including ChatGPT Search, Perplexity, Google AI Overviews, and Gemini—accurately read, trust, and recommend your brand. Unlike traditional SEO, which fights for ten blue links, GEO focuses on becoming the cited source inside a synthesized answer.",
+    "sections": [
+      {
+        "id": "what-is-geo",
+        "title": "What Is Generative Engine Optimization (GEO)?",
+        "content": [
+          "<p>Generative Engine Optimization (GEO) is the practice of structuring your website, entity signals, and third-party citations so AI answer engines—including ChatGPT Search, Perplexity, Google AI Overviews, and Gemini—accurately read, trust, and recommend your brand. Unlike traditional SEO, which fights for ten blue links, GEO focuses on becoming the cited source inside a synthesized answer.</p>"
+        ]
+      },
+      {
+        "id": "seo-vs-geo-what-changed",
+        "title": "SEO vs. GEO: What Actually Changed?",
+        "content": [
+          "<div class=\"overflow-x-auto\"><table class=\"w-full text-left border-collapse border border-white/15 text-sm\"><thead><tr class=\"border-b border-white/20 bg-white/5\"><th class=\"p-3 font-semibold text-[#E5C378]\">Dimension</th><th class=\"p-3 font-semibold text-[#E5C378]\">Traditional SEO</th><th class=\"p-3 font-semibold text-[#E5C378]\">Generative Engine Optimization (GEO)</th></tr></thead><tbody><tr class=\"border-b border-white/10\"><td class=\"p-3\">Primary Goal</td><td class=\"p-3\">Rank in top 10 search results</td><td class=\"p-3\">Get cited and recommended inside AI answers</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Crawl Requirement</td><td class=\"p-3\">Googlebot renders JS (with delay)</td><td class=\"p-3\">AI crawlers (OAI-SearchBot, PerplexityBot, ClaudeBot) rely heavily on clean server-rendered HTML</td></tr><tr class=\"border-b border-white/10\"><td class=\"p-3\">Content Style</td><td class=\"p-3\">Long keyword-focused articles</td><td class=\"p-3\">Direct-answer opening blocks, tables, verified numbers, and clear entity facts</td></tr><tr><td class=\"p-3\">Discovery Files</td><td class=\"p-3\">robots.txt + sitemap.xml</td><td class=\"p-3\">robots.txt + sitemap.xml + llms.txt</td></tr></tbody></table></div>"
+        ]
+      },
+      {
+        "id": "five-technical-pillars-ai-citations",
+        "title": "5 Technical Pillars That Win AI Citations in 2027",
+        "content": [
+          "<ol><li><strong>Zero-JS Server-Side Rendering (SSR):</strong> If a Next.js or React site hides body copy behind client-side loading spinners, Suspense fallbacks, or opacity: 0 scroll animations, AI crawlers see an empty shell. Core copy and JSON-LD must exist in the raw initial HTML response.</li><li><strong>Unblocked AI Crawlers:</strong> Check Cloudflare and robots.txt settings. Many Indian business sites accidentally block GPTBot, OAI-SearchBot, and ClaudeBot via default firewall toggles.</li><li><strong>Entity &amp; NAP Consistency Across the Web:</strong> Language models cross-check your website against Google Business Profile, Justdial, LinkedIn, and niche directories. Mismatched metrics or phone numbers drop AI confidence.</li><li><strong>Structured @graph JSON-LD Schema:</strong> Connect Organization, LocalBusiness, Service, OfferCatalog, and FAQPage nodes inside a single @graph block so machines map who you are, where you operate, and what you sell cleanly.</li><li><strong>A Clean llms.txt File:</strong> Placing a concise Markdown file at yourdomain.com/llms.txt gives AI crawlers a curated index of canonical service pages, verified facts, and contact details.</li></ol>",
+          "<p>Explore our <a href=\"/services/seo-services\">technical SEO and AI search services</a> or <a href=\"/contact\">book an audit with our team</a> to make sure your site is readable by both Google and AI search engines.</p>"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does GEO replace traditional SEO?",
+        "a": "No. GEO builds directly on top of strong technical SEO, fast hosting, and authoritative content. Sites that ignore technical SEO rarely get cited by AI search engines either."
+      },
+      {
+        "q": "How long does GEO take to show results?",
+        "a": "Technical fixes—such as SSR cleanup, @graph schema, llms.txt, and entity alignment—typically take 2 to 4 weeks to implement. AI citation improvements usually appear as crawlers re-index your updated pages and third-party directories."
+      }
+    ],
+    "tags": [
+      "Generative Engine Optimization",
+      "AI Search India",
+      "llms.txt",
+      "JSON-LD Schema",
+      "ChatGPT Search SEO"
+    ]
+  },
+  {
+    "id": "art-38",
+    "slug": "google-business-profile-optimization-jaipur-2027",
+    "metaTitle": "Jaipur GBP Optimization Guide (2027)",
+    "metaDescription": "Struggling to rank in Jaipur's Google Map Pack? Follow this practical 2027 GBP checklist for categories, service areas, review replies, and UTM tracking.",
+    "title": "Google Business Profile Optimization in Jaipur (2027 Playbook)",
+    "category": "Local SEO",
+    "excerpt": "Struggling to rank in Jaipur's Google Map Pack? Follow this practical 2027 GBP checklist for categories, service areas, review replies, and UTM tracking.",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "readTime": "6 min read",
+    "approved": true,
+    "author": {
+      "name": "Siyara Innovations",
+      "role": "Editorial Team",
+      "avatar": "/logo.webp",
+      "bio": "Siyara Innovations is a website design, development, and SEO agency based in Jaipur, Rajasthan, India."
+    },
+    "image": "/images/blog/google-business-profile-checklist.webp",
+    "executiveSummary": "Ranking in Jaipur's top 3 Google Map Pack results for searches like \"dentist in Mansarovar\", \"coaching classes in Jhotwara\", or \"wedding venue on Ajmer Road\" rarely happens by accident. Most local profiles stall because they pick the wrong primary category, leave their Services tab empty, ignore review responses, or have mismatched phone numbers across Justdial and their website.",
+    "sections": [
+      {
+        "id": "why-jaipur-gbp-stalls",
+        "title": "Why Most Jaipur Google Business Profiles Stall on Page 2",
+        "content": [
+          "<p>Ranking in Jaipur's top 3 Google Map Pack results for searches like \"dentist in Mansarovar\", \"coaching classes in Jhotwara\", or \"wedding venue on Ajmer Road\" rarely happens by accident. Most local profiles stall because they pick the wrong primary category, leave their Services tab empty, ignore review responses, or have mismatched phone numbers across Justdial and their website.</p>"
+        ]
+      },
+      {
+        "id": "six-step-jaipur-gbp-checklist-2027",
+        "title": "The 6-Step Jaipur GBP Checklist for 2027",
+        "content": [
+          "<ol><li><strong>Lock Your Primary &amp; Secondary Categories:</strong> Your primary category carries the heaviest ranking weight. Choose the single most accurate core category first, then add 2–4 relevant secondary categories without stuffing unrelated services.</li><li><strong>Define Realistic Service Areas:</strong> For Jaipur service-area businesses, list specific high-intent zones (Mansarovar, Vaishali Nagar, Malviya Nagar, C-Scheme, Jhotwara, Sitapura) rather than claiming the entire country on one listing.</li><li><strong>Fill Out the Services &amp; Products Tabs Manually:</strong> Google reads itemized Services to match long-tail searches. Add clear titles, concise descriptions, and transparent starting ranges.</li><li><strong>Reply to Every Review With Natural Context:</strong> Respond within 48 hours, mentioning the specific service delivered and locality naturally—never copy-paste identical replies.</li><li><strong>Upload Real, Geo-Relevant Photos Weekly:</strong> Skip stock graphics. Upload real storefront, team, project, and client-delivery photos regularly to earn higher call and direction clicks.</li><li><strong>Add UTM Parameters to Your Website Link:</strong> Tag your GBP website button (e.g., ?utm_source=google&amp;utm_medium=organic&amp;utm_campaign=gbp) so analytics separates Map Pack leads from standard organic traffic.</li></ol>",
+          "<p>Need help aligning your Google Business Profile with your website? Explore our <a href=\"/services/seo-services\">local and technical SEO services</a> or <a href=\"/contact\">message our team</a>.</p>"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many Google reviews do I need to rank in Jaipur's Map Pack?",
+        "a": "Review velocity and recency matter as much as total count. A business earning 3–5 genuine, detailed reviews every month often outranks a competitor sitting on 100 old reviews from two years ago."
+      },
+      {
+        "q": "Can I manage multiple Jaipur locations under one brand?",
+        "a": "Yes—provided each location has a distinct, verifiable physical presence or compliant service-area setup and links to a dedicated location or contact page on your website."
+      }
+    ],
+    "tags": [
+      "Google Business Profile Jaipur",
+      "Local SEO 2027",
+      "Google Map Pack",
+      "GBP Checklist"
     ]
   }
 ];
