@@ -18,8 +18,8 @@ export default function Beliefs() {
     },
     {
       id: '02',
-      title: 'Craft in Every Detail',
-      description: 'Nothing is left to default templates. Every typeface pairing, visual interaction, and asset resolution is tuned to convey bespoke brand prestige.',
+      title: 'Build in Every Detail',
+      description: 'Nothing is left to default templates. Every typeface pairing, visual interaction, and asset resolution is tuned to convey custom brand prestige.',
       icon: Sparkles,
       highlight: 'Tailored Precision',
     },

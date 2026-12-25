@@ -196,7 +196,7 @@ export default function AiAutomationCrmPage() {
           </h1>
 
           <p className="font-sans text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            Siyara Innovations builds lightweight, zero-bloat custom CRMs in Next.js and PostgreSQL paired with WhatsApp lead webhooks and practical AI follow-up workflows—tailored for Indian sales teams without per-seat SaaS fees.
+            Siyara Innovations builds lightweight, zero-bloat custom CRMs in Next.js and PostgreSQL paired with WhatsApp lead webhooks and practical AI follow-up workflows, tailored for Indian sales teams without per-seat SaaS fees.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">

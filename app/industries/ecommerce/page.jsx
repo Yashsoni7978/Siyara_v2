@@ -22,7 +22,7 @@ export const metadata = {
     follow: true,
   },
   title: 'E-Commerce Website Development Jaipur',
-  description: 'Headless Next.js e-commerce development, streamlined checkout speeds, and organic shopping SEO for retail and D2C brands in Jaipur, Rajasthan.',
+  description: 'Headless Next.js e-commerce development, simplified checkout speeds, and organic shopping SEO for retail and D2C brands in Jaipur, Rajasthan.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/ecommerce',
   },
@@ -31,7 +31,7 @@ export const metadata = {
     url: 'https://www.siyaradigitals.com/industries/ecommerce',
     siteName: 'Siyara Innovations',
     title: 'E-Commerce Website Development Jaipur | Siyara Innovations',
-    description: 'Headless Next.js e-commerce development, streamlined checkout speeds, and organic shopping SEO for retail and D2C brands in Jaipur, Rajasthan.',
+    description: 'Headless Next.js e-commerce development, simplified checkout speeds, and organic shopping SEO for retail and D2C brands in Jaipur, Rajasthan.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
@@ -65,7 +65,7 @@ const FAQS = [
   },
   {
     q: 'Which payment gateways are supported for Indian businesses?',
-    a: 'We integrate Razorpay, Cashfree, PhonePe, Paytm, Stripe, and direct UPI intent flows for seamless mobile transactions.',
+    a: 'We integrate Razorpay, Cashfree, PhonePe, Paytm, Stripe, and direct UPI intent flows for smooth mobile transactions.',
   },
   {
     q: 'Can our store be optimized for Google Shopping and SearchGPT?',
@@ -224,7 +224,7 @@ export default function EcommerceIndustryPage() {
                 E-Commerce Website Development Cost in India (2026 Guide): Shopify vs Custom Next.js
               </h3>
               <p className="font-lora text-xs sm:text-sm text-[#9D9B91] mt-2 font-light leading-relaxed">
-                A rigorous breakdown comparing Shopify versus bespoke Next.js headless architectures, Core Web Vitals impact on conversion rate, and real cost of ownership.
+                A rigorous breakdown comparing Shopify versus custom Next.js headless architectures, Core Web Vitals impact on conversion rate, and real cost of ownership.
               </p>
             </div>
             <div className="shrink-0">

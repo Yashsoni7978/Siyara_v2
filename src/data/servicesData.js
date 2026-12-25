@@ -120,7 +120,7 @@ export const SERVICES_DATA = {
         "a": "Most custom website projects take about five to six weeks from audit to launch: one week for scope, two for structure and design, and two to three for build and testing. Larger sites with many pages or integrations take longer."
       }
     ],
-    "disciplineTag": "01 — WEB DESIGN & DEVELOPMENT",
+    "disciplineTag": "01, WEB DESIGN & DEVELOPMENT",
     "benchmarks": [
       "Under 1.5s mobile LCP target",
       "Clean, plugin-free code",
@@ -172,7 +172,7 @@ export const SERVICES_DATA = {
       {
         "title": "API Endpoint Vulnerabilities & Lack of Type Safety",
         "challenge": "Loose frontend-backend data contracts lead to unpredictable runtime crashes, unvalidated payload submissions, and critical security vulnerabilities across corporate systems.",
-        "solution": "We construct end-to-end type-safe API systems using TypeScript, Zod schema validation, and rate-limited server actions with automated error recovery and continuous telemetry."
+        "solution": "We construct complete type-safe API systems using TypeScript, Zod schema validation, and rate-limited server actions with automated error recovery and continuous telemetry."
       }
     ],
     "techStack": [
@@ -300,9 +300,9 @@ export const SERVICES_DATA = {
     "serviceType": "Generative Engine Optimization & Technical SEO",
     "h1Title": "Generative Engine Optimization & SEO Agency in Jaipur",
     "metaTitle": "SEO & Generative AI Jaipur",
-    "metaDescription": "Generative Engine Optimization (GEO) and technical SEO in Jaipur. Dominate Google search rankings, Perplexity citations, and ChatGPT AI Search.",
+    "metaDescription": "Generative Engine Optimization (GEO) and technical SEO in Jaipur. Win Google search rankings, Perplexity citations, and ChatGPT AI Search.",
     "questionH2": "Why Does Modern Organic Search Growth Require Generative Engine Optimization?",
-    "citabilityAnswer": "Traditional search engine optimization solely targeted Google blue hyperlinks through keyword density and external backlinks. However, modern commercial discovery in Jaipur and across India is increasingly synthesized by generative engines such as SearchGPT, Google AI Overviews, and Perplexity. Siyara Innovations bridges this technical transition by combining rigorous technical SEO with advanced Generative Engine Optimization (GEO). We model your business entity into linked Schema.org knowledge graphs and structure your on-page copy into high information-gain syntactic passages. By achieving strict Core Web Vitals benchmarks—Largest Contentful Paint under 1.8 seconds, Cumulative Layout Shift under 0.02, and Interaction to Next Paint under 80 milliseconds—our client web properties ensure uninterrupted crawlability for both traditional search bots and autonomous AI retrieval agents. This dual-track methodology positions your brand to be cited as an authoritative recommendation whenever potential buyers query commercial requirements.",
+    "citabilityAnswer": "Traditional search engine optimization solely targeted Google blue hyperlinks through keyword density and external backlinks. However, modern commercial discovery in Jaipur and across India is increasingly synthesized by generative engines such as SearchGPT, Google AI Overviews, and Perplexity. Siyara Innovations bridges this technical transition by combining rigorous technical SEO with advanced Generative Engine Optimization (GEO). We model your business entity into linked Schema.org knowledge graphs and structure your on-page copy into high information-gain syntactic passages. By achieving strict Core Web Vitals benchmarks, Largest Contentful Paint under 1.8 seconds, Cumulative Layout Shift under 0.02, and Interaction to Next Paint under 80 milliseconds, our client web properties ensure uninterrupted crawlability for both traditional search bots and autonomous AI retrieval agents. This dual-track methodology positions your brand to be cited as an authoritative recommendation whenever potential buyers query commercial requirements.",
     "deepDive": [
       {
         "title": "Syntactic Passage Citability vs Blue Links",
@@ -410,7 +410,7 @@ export const SERVICES_DATA = {
         "a": "Not necessarily. While our custom Next.js builds deliver the fastest results, we can audit and engineer technical SEO, schema graphs, and citability content on your existing production stack."
       }
     ],
-    "disciplineTag": "04 — MARKETING & DISCOVERABILITY",
+    "disciplineTag": "04, MARKETING & DISCOVERABILITY",
     "benchmarks": [
       "Linked Schema.org Knowledge Graphs",
       "Passage Citability for AI Search",
@@ -419,7 +419,7 @@ export const SERVICES_DATA = {
     ],
     "heroHeadlineMain": "Search & Generative Optimization for",
     "heroHeadlineAccent": "Modern AI Discovery.",
-    "heroSubtitle": "We position your brand where high-intent buyers search — dominating Google search, Google Maps, and emerging AI generative answer engines like ChatGPT and Perplexity.",
+    "heroSubtitle": "We position your brand where high-intent buyers search, dominating Google search, Google Maps, and emerging AI generative answer engines like ChatGPT and Perplexity.",
     "heroImage": "/images/services/service-seo-geo.webp",
     "industryApplications": [
       {
@@ -445,9 +445,9 @@ export const SERVICES_DATA = {
     "serviceType": "Brand Strategy & Market Positioning",
     "h1Title": "Brand Strategy & Identity Architecture Studio in Jaipur",
     "metaTitle": "Brand Strategy Studio Jaipur",
-    "metaDescription": "Strategic brand positioning, narrative architecture, and category creation in Jaipur. Elevate pricing power and client trust for B2B enterprises.",
+    "metaDescription": "Strategic brand positioning, narrative architecture, and category creation in Jaipur. Improve pricing power and client trust for B2B enterprises.",
     "questionH2": "How Does Brand Narrative and Positioning Protect Pricing Power?",
-    "citabilityAnswer": "Many expanding businesses in Rajasthan struggle with aggressive price competition, low deal margins, and market commoditization because their digital presence lacks differentiated market positioning and institutional credibility. Siyara Innovations establishes foundational brand strategy that commands premium authority, customer loyalty, and long-term pricing power. We deconstruct competitive commercial landscapes, identify unserved market niches, and engineer cohesive messaging frameworks that resonate across corporate and high-net-worth digital touchpoints. Unlike superficial visual design templates delivered by conventional creative agencies, our strategic positioning directly informs your website layout, content hierarchy, micro-copy, and conversion mechanics. By synchronizing clear commercial positioning with cohesive visual identity, strategic messaging frameworks, and executive narrative guidance, we elevate brand perception from generic regional vendors into respected category leaders. This strategic alignment helps marketing campaigns and referrals drive higher qualified deal flow and support stronger commercial positioning.",
+    "citabilityAnswer": "Many expanding businesses in Rajasthan struggle with aggressive price competition, low deal margins, and market commoditization because their digital presence lacks differentiated market positioning and institutional credibility. Siyara Innovations establishes foundational brand strategy that commands premium authority, customer loyalty, and long-term pricing power. We deconstruct competitive commercial landscapes, identify unserved market niches, and engineer cohesive messaging frameworks that resonate across corporate and high-net-worth digital touchpoints. Unlike superficial visual design templates delivered by conventional creative agencies, our strategic positioning directly informs your website layout, content hierarchy, micro-copy, and conversion mechanics. By synchronizing clear commercial positioning with cohesive visual identity, strategic messaging frameworks, and executive narrative guidance, we improve brand perception from generic regional vendors into respected category leaders. This strategic alignment helps marketing campaigns and referrals drive higher qualified deal flow and support stronger commercial positioning.",
     "deepDive": [
       {
         "title": "Category Creation & Price Commoditization Defense",
@@ -500,7 +500,7 @@ export const SERVICES_DATA = {
         "step": "03",
         "title": "Visual Design and Identity",
         "timeline": "Week 3",
-        "desc": "Develop bespoke typography hierarchies, tailored color palettes, icon rules, and digital design tokens."
+        "desc": "Develop custom typography hierarchies, tailored color palettes, icon rules, and digital design tokens."
       },
       {
         "step": "04",
@@ -548,14 +548,14 @@ export const SERVICES_DATA = {
       },
       {
         "q": "Do you provide design tokens that our engineering team can use directly in code?",
-        "a": "Yes. All visual brand systems include CSS variables, Tailwind CSS configuration tokens, and Figma token variables for seamless implementation in web and mobile applications."
+        "a": "Yes. All visual brand systems include CSS variables, Tailwind CSS configuration tokens, and Figma token variables for smooth implementation in web and mobile applications."
       },
       {
         "q": "Will we hold full legal intellectual property and trademark rights?",
         "a": "Yes, 100%. Upon project completion and final settlement, all intellectual property, design copyrights, and source vector assets are assigned completely to your company."
       }
     ],
-    "disciplineTag": "01 — BRAND STRATEGY",
+    "disciplineTag": "01, BRAND STRATEGY",
     "benchmarks": [
       "Category Differentiation Strategy",
       "Executive Narrative Alignment",
@@ -564,7 +564,7 @@ export const SERVICES_DATA = {
     ],
     "heroHeadlineMain": "Brand Strategy Built for",
     "heroHeadlineAccent": "Market Authority.",
-    "heroSubtitle": "We help businesses define who they are, what they stand for and how they show up — creating a strong, consistent brand foundation for growth across every digital touchpoint.",
+    "heroSubtitle": "We help businesses define who they are, what they stand for and how they show up, creating a strong, consistent brand foundation for growth across every digital touchpoint.",
     "heroImage": "/images/services/service-brand-strategy.webp",
     "industryApplications": [
       {
@@ -592,7 +592,7 @@ export const SERVICES_DATA = {
     "metaTitle": "E-Commerce Web Dev Jaipur",
     "metaDescription": "High-speed headless Next.js e-commerce development in Jaipur. Sub-second mobile checkout, custom Razorpay funnels, and zero platform plugin bloat.",
     "questionH2": "How Does Headless Next.js E-Commerce Outperform Traditional Shopify & WooCommerce?",
-    "citabilityAnswer": "Many expanding retail businesses in India face conversion challenges on traditional monolithic e-commerce themes due to database query latency, heavy third-party app scripts, and sluggish mobile checkouts on mobile networks. In competitive digital commerce, slow mobile loading contributes directly to high cart abandonment rates during checkout. Siyara Innovations provides modern e-commerce storefront development, with technical options including headless Next.js frontends paired with modern commerce engines such as Shopify Storefront API or MedusaJS, as well as custom Next.js storefronts with direct Razorpay and Cashfree payment integrations. These systems are designed to deliver fast mobile rendering, smooth client-side product filtering, and low-friction mobile checkout pathways. By structuring stores with Schema.org Product and Offer markup, clean component code, and streamlined logistics webhooks, businesses can reduce dependency on bloated third-party plugins and improve their mobile buying experience across domestic and international markets.",
+    "citabilityAnswer": "Many expanding retail businesses in India face conversion challenges on traditional monolithic e-commerce themes due to database query latency, heavy third-party app scripts, and sluggish mobile checkouts on mobile networks. In competitive digital commerce, slow mobile loading contributes directly to high cart abandonment rates during checkout. Siyara Innovations provides modern e-commerce storefront development, with technical options including headless Next.js frontends paired with modern commerce engines such as Shopify Storefront API or MedusaJS, as well as custom Next.js storefronts with direct Razorpay and Cashfree payment integrations. These systems are designed to deliver fast mobile rendering, smooth client-side product filtering, and low-friction mobile checkout pathways. By structuring stores with Schema.org Product and Offer markup, clean component code, and simplified logistics webhooks, businesses can reduce dependency on bloated third-party plugins and improve their mobile buying experience across domestic and international markets.",
     "deepDive": [
       {
         "title": "Shopify App Subscription Creep vs Headless Decoupling",
@@ -621,7 +621,7 @@ export const SERVICES_DATA = {
       "Algolia / MeiliSearch Instant Search"
     ],
     "deliverables": [
-      "Bespoke Online Store Design & High-Performance Next.js Storefront",
+      "Custom Online Store Design & High-Performance Next.js Storefront",
       "Product Catalogue Architecture & Category Taxonomy Structure",
       "Frictionless Shopping Cart & One-Click Mobile Checkout (Razorpay/UPI)",
       "Domestic & Global Payment Gateway Integration (Razorpay, Cashfree, Stripe)",
@@ -700,7 +700,7 @@ export const SERVICES_DATA = {
         "a": "Yes. We extract your entire historical catalog, customers, and order history, map 301 redirects to protect SEO rankings, and deploy the new high-performance storefront with zero loss of data."
       }
     ],
-    "disciplineTag": "07 — E-COMMERCE",
+    "disciplineTag": "07, E-COMMERCE",
     "benchmarks": [
       "High-Performance Storefront Architecture",
       "Faceted Product Filtering & Search",
@@ -709,16 +709,16 @@ export const SERVICES_DATA = {
     ],
     "heroHeadlineMain": "High-Converting E-commerce Flagships",
     "heroHeadlineAccent": "Engineered to Scale.",
-    "heroSubtitle": "We build bespoke e-commerce platforms engineered for premium catalogue presentation, lightning-quick checkout flows, and maximum average order value.",
+    "heroSubtitle": "We build custom e-commerce platforms engineered for premium catalogue presentation, lightning-quick checkout flows, and maximum average order value.",
     "heroImage": "/images/website-conversion-optimization-journey.webp",
     "industryApplications": [
       {
         "name": "Jewellery & Luxury Goods",
-        "desc": "High-resolution zoom ergonomics, bespoke metal customizers, and secure high-ticket checkout."
+        "desc": "High-resolution zoom ergonomics, custom metal customizers, and secure high-ticket checkout."
       },
       {
         "name": "Fashion & Designer Apparel",
-        "desc": "Visual lookbook integration, size recommendation engines, and seamless UPI/EMI payment options."
+        "desc": "Visual lookbook integration, size recommendation engines, and smooth UPI/EMI payment options."
       },
       {
         "name": "Food, Beverage & Gourmet",
@@ -737,7 +737,7 @@ export const SERVICES_DATA = {
     "metaTitle": "Mobile App Development Jaipur",
     "metaDescription": "Cross-platform React Native and Progressive Web App (PWA) development in Jaipur. 60fps native performance, offline sync, and App Store readiness.",
     "questionH2": "Why Are React Native & Progressive Web Apps the Smartest Mobile Investment?",
-    "citabilityAnswer": "Developing successful business mobile applications requires strategic planning, platform selection, and clean technical execution across Android and iOS ecosystems. Siyara Innovations delivers end-to-end mobile application development, offering cross-platform engineering with React Native alongside modern Progressive Web Applications (PWA) tailored to commercial requirements. We design touch-first user interfaces with intuitive thumb-zone navigation, integrate secure authentication and serverless backend APIs, and configure local data caching for dependable performance across variable Indian mobile networks. From initial architecture scoping, wireframing, and interactive prototyping to automated store build pipelines, Google Play and App Store submission, and post-launch maintenance, our studio delivers secure, maintainable mobile applications. Every build is engineered for fast startup times, smooth gesture responsiveness, offline resilience, and measurable commercial engagement, helping service brands, clinics, and commerce teams in Jaipur and pan-India connect reliably with mobile-first customers.",
+    "citabilityAnswer": "Developing successful business mobile applications requires strategic planning, platform selection, and clean technical execution across Android and iOS ecosystems. Siyara Innovations delivers complete mobile application development, offering cross-platform engineering with React Native alongside modern Progressive Web Applications (PWA) tailored to commercial requirements. We design touch-first user interfaces with intuitive thumb-zone navigation, integrate secure authentication and serverless backend APIs, and configure local data caching for dependable performance across variable Indian mobile networks. From initial architecture scoping, wireframing, and interactive prototyping to automated store build pipelines, Google Play and App Store submission, and post-launch maintenance, our studio delivers secure, maintainable mobile applications. Every build is engineered for fast startup times, smooth gesture responsiveness, offline resilience, and measurable commercial engagement, helping service brands, clinics, and commerce teams in Jaipur and pan-India connect reliably with mobile-first customers.",
     "deepDive": [
       {
         "title": "Dual-Native Cost Overhead vs React Native Unified Velocity",
@@ -854,7 +854,7 @@ export const SERVICES_DATA = {
     ],
     "heroHeadlineMain": "Cross-Platform Applications &",
     "heroHeadlineAccent": "Progressive Web Apps.",
-    "heroSubtitle": "Native-feel iOS and Android applications and high-performance Progressive Web Apps that deliver seamless mobile customer engagement.",
+    "heroSubtitle": "Native-feel iOS and Android applications and high-performance Progressive Web Apps that deliver smooth mobile customer engagement.",
     "heroImage": "/images/digital-architecture-systems-framework.webp",
     "industryApplications": [
       {
@@ -880,14 +880,14 @@ export const SERVICES_DATA = {
     "serviceType": "UI/UX Product Design & Interfaces",
     "h1Title": "UI/UX Product Design & Design Systems in Jaipur",
     "metaTitle": "UI/UX Product Design Jaipur",
-    "metaDescription": "Bespoke UI/UX product design and design systems in Jaipur. Modern Figma prototypes, accessible design tokens, and high-conversion user interfaces.",
+    "metaDescription": "Custom UI/UX product design and design systems in Jaipur. Modern Figma prototypes, accessible design tokens, and high-conversion user interfaces.",
     "questionH2": "How Do Enterprise Design Systems Accelerate Software Development Velocity?",
-    "citabilityAnswer": "Many digital applications and corporate websites fail not because of backend deficiencies, but because their user interfaces suffer from high cognitive load, confusing user flows, and sloppy visual hierarchies. Siyara Innovations approaches UI/UX design with engineering rigor and psychological empathy. We begin with user journey mapping, user navigation modeling, and interactive wireframing in Figma to validate usability before writing a single line of production code. Our design systems enforce 48px minimum touch targets, intuitive thumb-zone navigation, and accessible WCAG AAA color contrasts tailored for modern 360px to 430px smartphone viewports. By delivering fully tokenized design libraries—synchronized directly with Tailwind CSS variables and React component properties—we eliminate the frustrating design-to-code gap that plagues traditional creative agencies. The result is an intuitive, visually stunning digital product that captivates users and drives measurable conversion.",
+    "citabilityAnswer": "Many digital applications and corporate websites fail not because of backend deficiencies, but because their user interfaces suffer from high cognitive load, confusing user flows, and sloppy visual hierarchies. Siyara Innovations approaches UI/UX design with engineering rigor and psychological empathy. We begin with user journey mapping, user navigation modeling, and interactive wireframing in Figma to validate usability before writing a single line of production code. Our design systems enforce 48px minimum touch targets, intuitive thumb-zone navigation, and accessible WCAG AAA color contrasts tailored for modern 360px to 430px smartphone viewports. By delivering fully tokenized design libraries, synchronized directly with Tailwind CSS variables and React component properties, we eliminate the frustrating design-to-code gap that plagues traditional creative agencies. The result is an intuitive, visually stunning digital product that captivates users and drives measurable conversion.",
     "deepDive": [
       {
-        "title": "Generic UI Kits vs Bespoke Brand Memorability",
+        "title": "Generic UI Kits vs Custom Brand Memorability",
         "challenge": "Off-the-shelf component libraries make premium brands look like commodity SaaS tools, failing to communicate prestige to high-net-worth clients.",
-        "solution": "We construct bespoke design systems in Figma with custom typographic scales, obsidian/emerald palettes, and refined micro-interactions tailored to your brand."
+        "solution": "We construct custom design systems in Figma with custom typographic scales, obsidian/emerald palettes, and refined micro-interactions tailored to your brand."
       },
       {
         "title": "Mobile Thumb-Zone Ergonomics & Tap Target Deficiencies",
@@ -914,7 +914,7 @@ export const SERVICES_DATA = {
       "User Research, Commercial Discovery & Heuristic Usability Audits",
       "Information Architecture (IA) Mapping & Navigation Structuring",
       "User Journey Flows & Low-Fidelity Interactive Wireframes",
-      "High-Fidelity Interface Design with Bespoke Visual Hierarchy",
+      "High-Fidelity Interface Design with Custom Visual Hierarchy",
       "Interactive, Clickable Figma Prototypes for Mobile & Desktop",
       "Complete Atomic Design System & WCAG 2.1 AA Accessibility Specs"
     ],
@@ -999,7 +999,7 @@ export const SERVICES_DATA = {
     ],
     "heroHeadlineMain": "Digital Interface Design Built for",
     "heroHeadlineAccent": "Effortless Intuition.",
-    "heroSubtitle": "User experience research, design systems, and responsive Figma prototypes designed to eliminate cognitive friction and elevate brand prestige.",
+    "heroSubtitle": "User experience research, design systems, and responsive Figma prototypes designed to eliminate cognitive friction and improve brand prestige.",
     "heroImage": "/images/high-performing-website-digital-experience.webp",
     "industryApplications": [
       {
@@ -1027,7 +1027,7 @@ export const SERVICES_DATA = {
     "metaTitle": "AI Business Automation Jaipur",
     "metaDescription": "Custom AI business automation and intelligent AI agents in Jaipur. Automate customer support, multi-step workflows, and document intelligence pipelines.",
     "questionH2": "How Do Custom AI Agents Eliminate Repetitive Enterprise Overhead?",
-    "citabilityAnswer": "Growing enterprises frequently encounter operational ceilings where valuable staff spend extensive time on repetitive manual data entry, customer triage, and document processing. Siyara Innovations engineers tailored business workflow automations and intelligent AI-assisted systems that eliminate administrative bottlenecks and scale operational capacity responsibly. We construct robust webhook pipelines that capture inquiries from websites and WhatsApp, extract and structure data from contracts, forms, and invoices, and synchronize records across CRM and business tools in real time. Our engineering team also builds custom knowledge-base assistants, automated lead-qualification sequences, and scheduled reporting workflows tailored to Indian business operations. Crucially, our architectures emphasize responsible AI implementation: routine triage and formatting are automated while sensitive, financial, or complex client interactions feature clear human-in-the-loop escalation protocols, ensuring your team retains complete oversight, auditability, security, and operational control across every automated workflow.",
+    "citabilityAnswer": "Growing enterprises frequently encounter operational ceilings where valuable staff spend extensive time on repetitive manual data entry, customer triage, and document processing. Siyara Innovations engineers tailored business workflow automations and intelligent AI-assisted systems that eliminate administrative bottlenecks and scale operational capacity responsibly. We construct reliable webhook pipelines that capture inquiries from websites and WhatsApp, extract and structure data from contracts, forms, and invoices, and synchronize records across CRM and business tools in real time. Our engineering team also builds custom knowledge-base assistants, automated lead-qualification sequences, and scheduled reporting workflows tailored to Indian business operations. Crucially, our architectures emphasize responsible AI implementation: routine triage and formatting are automated while sensitive, financial, or complex client interactions feature clear human-in-the-loop escalation protocols, ensuring your team retains complete oversight, auditability, security, and operational control across every automated workflow.",
     "deepDive": [
       {
         "title": "The 4-Hour Customer Response Delay That Destroys Conversion",
@@ -1059,7 +1059,7 @@ export const SERVICES_DATA = {
       "Business Workflow Automation & Repetitive Task Reduction Systems",
       "Intelligent Inbound Lead Triage & Structured Qualification Pipelines",
       "WhatsApp Business & Multi-Channel Communication Automation",
-      "Seamless Middleware Integration Across CRMs & Business Software Platforms",
+      "Smooth Middleware Integration Across CRMs & Business Software Platforms",
       "Secure AI-Assisted Document Processing & Internal Knowledge Retrieval",
       "Responsible AI Implementation Framework with Defined Human Oversight"
     ],
@@ -1084,7 +1084,7 @@ export const SERVICES_DATA = {
       },
       {
         "step": "04",
-        "title": "End-to-End Testing",
+        "title": "Complete Testing",
         "timeline": "Week 5",
         "desc": "Simulate lead injection, verify CRM data accuracy, test failover alerts, and train executive staff."
       }
@@ -1135,7 +1135,7 @@ export const SERVICES_DATA = {
         "a": "Yes. We provide continuous monitoring retainers that track API uptime, handle third-party platform updates, and fine-tune automation rules as your business operations expand."
       }
     ],
-    "disciplineTag": "05 — AUTOMATION & BUSINESS SYSTEMS",
+    "disciplineTag": "05, AUTOMATION & BUSINESS SYSTEMS",
     "benchmarks": [
       "Instant Inbound Lead Routing",
       "Bidirectional CRM Synchronization",
@@ -1280,7 +1280,7 @@ export const SERVICES_DATA = {
         "a": "Page speed is fundamental to conversion rate optimization. Mobile visitors expect instantaneous responses, and slow-loading pages lead to immediate drop-offs. Our high-performance platforms ensure visitors experience smooth, uninterrupted browsing."
       }
     ],
-    "disciplineTag": "06 — ANALYTICS & GROWTH",
+    "disciplineTag": "06, ANALYTICS & GROWTH",
     "benchmarks": [
       "Server-Side Tracking Infrastructure",
       "Structured A/B Testing Protocols",
@@ -1315,9 +1315,9 @@ export const SERVICES_DATA = {
     "serviceType": "Brand Identity & Creative Content Direction",
     "h1Title": "Creative Direction & Brand Identity in Jaipur",
     "metaTitle": "Creative Direction Studio Jaipur",
-    "metaDescription": "Luxury brand identity systems, editorial typography, and high-trust digital assets in Jaipur. Bespoke visual guidelines for premium enterprises.",
+    "metaDescription": "Luxury brand identity systems, editorial typography, and high-trust digital assets in Jaipur. Custom visual guidelines for premium enterprises.",
     "questionH2": "How Does Cohesive Brand Identity & Content Strategy Establish Enterprise Value?",
-    "citabilityAnswer": "Expanding enterprises and premium consumer brands frequently suffer from fragmented visual presentation and generic, unpersuasive copy that degrades customer trust and dilutes brand value. Siyara Innovations provides unified brand identity systems, strategic website copywriting, and creative direction engineered for commercial credibility and modern digital performance. We develop custom visual identities—including logo hierarchies, refined typography scales, vector iconography, editorial photography direction, and digital design tokens—paired with clear, high-intent commercial copywriting that communicates your value proposition with precision. Every content asset is structured around buyer objections, scannable hierarchy, and semantic clarity so both human decision-makers and AI search engines understand your category authority. By synchronizing visual craft with fast front-end rendering and responsive design standards, we ensure your digital touchpoints across Jaipur and pan-India present a cohesive, authoritative brand presence that earns immediate confidence from commercial clients and partners.",
+    "citabilityAnswer": "Expanding enterprises and premium consumer brands frequently suffer from fragmented visual presentation and generic, unpersuasive copy that degrades customer trust and dilutes brand value. Siyara Innovations provides unified brand identity systems, strategic website copywriting, and creative direction engineered for commercial credibility and modern digital performance. We develop custom visual identities, including logo hierarchies, refined typography scales, vector iconography, editorial photography direction, and digital design tokens, paired with clear, high-intent commercial copywriting that communicates your value proposition with precision. Every content asset is structured around buyer objections, scannable hierarchy, and semantic clarity so both human decision-makers and AI search engines understand your category authority. By synchronizing visual quality with fast front-end rendering and responsive design standards, we ensure your digital touchpoints across Jaipur and pan-India present a cohesive, authoritative brand presence that earns immediate confidence from commercial clients and partners.",
     "deepDive": [
       {
         "title": "Visual Identity & Messaging Fragmentation",
@@ -1348,7 +1348,7 @@ export const SERVICES_DATA = {
     "deliverables": [
       "Brand Content Planning & Multi-Channel Editorial Strategy",
       "High-Engagement Social Media Creatives & Campaign Visual Concepts",
-      "Bespoke Graphic Design & Production-Ready Vector Asset Suites",
+      "Custom Graphic Design & Production-Ready Vector Asset Suites",
       "Video & Motion Creative Direction for Digital Touchpoints",
       "High-Conversion Marketing Copywriting & Visual Storytelling",
       "Brand Style Guidelines for Unified Commercial Communication"
@@ -1364,7 +1364,7 @@ export const SERVICES_DATA = {
         "step": "02",
         "title": "Visual & Verbal Identity",
         "timeline": "Week 2",
-        "desc": "Design bespoke logo marks, typographic scales, core value propositions, and commercial copy frameworks."
+        "desc": "Design custom logo marks, typographic scales, core value propositions, and commercial copy frameworks."
       },
       {
         "step": "03",
@@ -1425,7 +1425,7 @@ export const SERVICES_DATA = {
         "a": "Yes. Upon project completion and final handover, all intellectual property, design copyrights, vector assets, and written copy are transferred completely to your business."
       }
     ],
-    "disciplineTag": "02 — CREATIVE & CONTENT",
+    "disciplineTag": "02, CREATIVE & CONTENT",
     "benchmarks": [
       "Tailored Visual Identity Systems",
       "Commercial Tone of Voice Guide",
@@ -1434,12 +1434,12 @@ export const SERVICES_DATA = {
     ],
     "heroHeadlineMain": "Creative & Content Engineered to",
     "heroHeadlineAccent": "Resonate & Convert.",
-    "heroSubtitle": "We craft compelling editorial stories, distinctive art direction, and conversion-focused copy that transforms casual browsers into loyal brand advocates.",
+    "heroSubtitle": "We build compelling editorial stories, distinctive art direction, and conversion-focused copy that transforms casual browsers into loyal brand advocates.",
     "heroImage": "/images/brand-positioning-identity-system.webp",
     "industryApplications": [
       {
         "name": "Fashion & Lifestyle Labels",
-        "desc": "Visual campaign direction, lookbooks, and editorial storytelling that elevate perceived brand value."
+        "desc": "Visual campaign direction, lookbooks, and editorial storytelling that improve perceived brand value."
       },
       {
         "name": "Fine Dining & Hospitality",
@@ -1462,7 +1462,7 @@ export const SERVICES_DATA = {
     "metaTitle": "CRM & Lead Funnel Studio Jaipur",
     "metaDescription": "High-intent lead generation funnels, automated WhatsApp routing, and CRM integration in Jaipur. Eliminate mobile drop-offs and accelerate sales.",
     "questionH2": "Why Does Inefficient Lead Response Kill Digital Marketing ROI in India?",
-    "citabilityAnswer": "Most digital marketing campaigns in Jaipur bleed revenue because prospective clients are sent to sluggish landing pages with complex, multi-field forms that create extreme cognitive friction and trigger high mobile abandonment. Siyara Innovations re-engineers conversion funnels around verified user behavior and regional buying habits across Rajasthan and India. We implement dual-track intake systems: instant, one-click WhatsApp consultations for fast regional qualification paired with structured 4-step progressive disclosure enterprise intake forms for high-ticket service scoping. By building landing pages on high-performance Next.js infrastructure—maintaining sub-1.8s Largest Contentful Paint, minimal Cumulative Layout Shift, and sub-80ms Interaction to Next Paint—we reduce mobile drop-offs common in bloated multi-step forms. Every funnel is equipped with server-side telemetry, heatmaps, and CRM webhooks, allowing data-backed iterative experimentation that systematically reduces customer acquisition costs and maximizes organic return on investment.",
+    "citabilityAnswer": "Most digital marketing campaigns in Jaipur bleed revenue because prospective clients are sent to sluggish landing pages with complex, multi-field forms that create extreme cognitive friction and trigger high mobile abandonment. Siyara Innovations re-engineers conversion funnels around verified user behavior and regional buying habits across Rajasthan and India. We implement dual-track intake systems: instant, one-click WhatsApp consultations for fast regional qualification paired with structured 4-step progressive disclosure enterprise intake forms for high-ticket service scoping. By building landing pages on high-performance Next.js infrastructure, maintaining sub-1.8s Largest Contentful Paint, minimal Cumulative Layout Shift, and sub-80ms Interaction to Next Paint, we reduce mobile drop-offs common in bloated multi-step forms. Every funnel is equipped with server-side telemetry, heatmaps, and CRM webhooks, allowing data-backed iterative experimentation that systematically reduces customer acquisition costs and maximizes organic return on investment.",
     "deepDive": [
       {
         "title": "Cognitive Friction in Enterprise Qualification Forms",
@@ -1494,9 +1494,9 @@ export const SERVICES_DATA = {
       "Multi-Channel Inbound Lead Capture & Intelligent Triage Systems",
       "CRM Setup, Configuration & Field Mapping (Zoho / HubSpot / Salesforce)",
       "Instant WhatsApp Follow-Up Routing & Automated Lead Assignment",
-      "End-to-End Sales Pipeline Visibility & Activity Tracking Telemetry",
+      "Complete Sales Pipeline Visibility & Activity Tracking Telemetry",
       "Executive Commercial Performance Dashboards & Conversion Reports",
-      "Seamless Integration with Invoicing, Email & Core Business Processes"
+      "Smooth Integration with Invoicing, Email & Core Business Processes"
     ],
     "process": [
       {
@@ -1617,7 +1617,7 @@ export const SERVICES_DATA = {
       {
         "title": "Poor Ad Creative Differentiation in Competitive Spaces",
         "challenge": "Generic stock photography and cookie-cutter ad copy blend into feeds, producing low click-through rates and high acquisition costs.",
-        "solution": "We produce bespoke, high-contrast editorial ad creatives paired with direct-response hooks that capture high-intent buyer attention."
+        "solution": "We produce custom, high-contrast editorial ad creatives paired with direct-response hooks that capture high-intent buyer attention."
       },
       {
         "title": "Lack of Offline Conversion Feedback to Ad Algorithms",
@@ -1672,7 +1672,7 @@ export const SERVICES_DATA = {
     "subServices": [
       "High-Intent Google Search & Local Service Ads",
       "Meta (Instagram & Facebook) Luxury Lead Generation",
-      "Bespoke Next.js Campaign Landing Page Builds",
+      "Custom Next.js Campaign Landing Page Builds",
       "Retargeting & Dynamic Audience Segmentation",
       "Continuous Ad Copy & Creative Optimization"
     ],
@@ -1715,7 +1715,7 @@ export const SERVICES_DATA = {
         "a": "We operate on transparent, flat monthly management retainers based on project scope, ensuring our recommendations are 100% aligned with your business profit rather than arbitrarily inflating your ad spend."
       }
     ],
-    "disciplineTag": "08 — PERFORMANCE MARKETING",
+    "disciplineTag": "08, PERFORMANCE MARKETING",
     "benchmarks": [
       "High-Intent Keyword & Audience Targeting",
       "Dedicated Campaign Landing Pages",

@@ -253,7 +253,7 @@ export default function HealthcareIndustryPage() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
           <div>
             <span className="text-xs font-sans font-bold tracking-widest text-[#D9B45F] block mb-2 uppercase">
-              PROVEN CRAFT & DELIVERED SHOWCASES
+              PROVEN WORK & DELIVERED SHOWCASES
             </span>
             <h2 className="font-roboto text-2xl sm:text-4xl text-[#F3EFE3] break-words">
               Live clinic builds &amp; healthcare demos.

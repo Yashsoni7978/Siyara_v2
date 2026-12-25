@@ -82,7 +82,7 @@ export default function InteriorDesignIndustryPage() {
     },
     {
       title: 'Categorized Project Portfolios',
-      desc: 'Seamless filtering by aesthetic: residential villas, commercial hospitality, heritage restoration, and bespoke millwork.',
+      desc: 'Smooth filtering by aesthetic: residential villas, commercial hospitality, heritage restoration, and custom millwork.',
     },
     {
       title: 'High-Ticket Client Inquiries',
@@ -180,7 +180,7 @@ export default function InteriorDesignIndustryPage() {
                 Crisp Retina Rendering
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] leading-relaxed">
-                Lossless texture preservation for marble, bespoke wood finishes, lighting fixtures, and custom textiles.
+                Lossless texture preservation for marble, custom wood finishes, lighting fixtures, and custom textiles.
               </p>
             </div>
 
@@ -200,7 +200,7 @@ export default function InteriorDesignIndustryPage() {
                 Luxury Editorial Polish
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] leading-relaxed">
-                Warm ivory textures, bespoke typography, and subtle micro-interactions that mirror architectural elegance.
+                Warm ivory textures, custom typography, and subtle micro-interactions that mirror architectural elegance.
               </p>
             </div>
 
@@ -287,7 +287,7 @@ export default function InteriorDesignIndustryPage() {
                 Luxury Interior Designer Portfolio Website Design Jaipur: Visual Storytelling & Client Acquisition
               </h3>
               <p className="font-lora text-xs sm:text-sm text-[#9D9B91] mt-2 font-light leading-relaxed">
-                Explore our guide on showcasing bespoke residential transformations, architectural project galleries, and private consultation funnels for elite interior studios in Rajasthan.
+                Explore our guide on showcasing custom residential transformations, architectural project galleries, and private consultation funnels for elite interior studios in Rajasthan.
               </p>
             </div>
             <div className="shrink-0">

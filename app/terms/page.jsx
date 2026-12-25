@@ -114,7 +114,7 @@ export default function TermsPage() {
             </h2>
             <ul className="list-disc pl-6 space-y-2 text-[#B8B5AB]">
               <li>
-                <strong className="text-[#F3EFE3]">Client Deliverables:</strong> Upon receipt of full and final milestone payments, all bespoke code, custom graphic assets, brand guidelines, and copy crafted specifically for the client transfer to the client as defined in the project SOW.
+                <strong className="text-[#F3EFE3]">Client Deliverables:</strong> Upon receipt of full and final milestone payments, all custom code, custom graphic assets, brand guidelines, and copy built specifically for the client transfer to the client as defined in the project SOW.
               </li>
               <li>
                 <strong className="text-[#F3EFE3]">Agency Proprietary Assets:</strong> Pre-existing software frameworks, starter components, optimization scripts, and internal workflow tools remain the exclusive intellectual property of Siyara Innovations.

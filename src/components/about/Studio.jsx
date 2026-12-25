@@ -103,7 +103,7 @@ export default function Studio() {
                   HERITAGE PRINCIPLE
                 </span>
                 <p className="font-lora text-xs text-[#F3EFE4]/80 font-light leading-snug">
-                  Proportion, patience, and uncompromising aesthetic craft.
+                  Proportion, patience, and uncompromising visual precision.
                 </p>
               </div>
               <div>

@@ -60,7 +60,7 @@ export default function NewsletterCTA() {
                 <span>Inquiry Received</span>
               </div>
               <p className="font-lora text-xs text-[#CFC9BB]/90 leading-relaxed font-light mb-5">
-                Our curated newsletter is launching soon. In the meantime, connect directly with our studio team on WhatsApp or follow our publication on LinkedIn.
+                Our selected newsletter is launching soon. In the meantime, connect directly with our studio team on WhatsApp or follow our publication on LinkedIn.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3">
                 <a
@@ -131,7 +131,7 @@ export default function NewsletterCTA() {
           )}
 
           <p className="font-lora text-[10px] text-[#CFC9BB]/50 tracking-wider uppercase mt-6">
-            Curated dispatches launching soon. Zero spam. Unsubscribe anytime.
+            Selected dispatches launching soon. Zero spam. Unsubscribe anytime.
           </p>
 
         </div>

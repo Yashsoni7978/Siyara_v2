@@ -11,7 +11,7 @@ export default function MissionVision() {
     {
       id: 'mission',
       title: 'Our Mission',
-      text: 'To empower businesses with strategic thinking, thoughtful design and technology that creates meaningful progress.',
+      text: 'To help businesses with strategic thinking, thoughtful design and technology that creates meaningful progress.',
       icon: (
         <svg 
           className="w-8 h-8 text-[#D4AF37]" 

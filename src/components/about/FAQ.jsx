@@ -15,7 +15,7 @@ export default function FAQ() {
   const faqs = [
     {
       q: 'What services does Siyara Innovations offer?',
-      a: 'We unite brand strategy, bespoke Next.js web engineering, search discoverability (SEO & GEO), automation workflows, and continuous growth optimization into a single, cohesive studio discipline.',
+      a: 'We unite brand strategy, custom Next.js web engineering, search discoverability (SEO & GEO), automation workflows, and continuous growth optimization into a single, cohesive studio discipline.',
     },
     {
       q: 'How is Siyara different from a typical agency?',

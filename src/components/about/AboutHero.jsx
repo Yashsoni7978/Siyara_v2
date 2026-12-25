@@ -55,7 +55,7 @@ export default function AboutHero() {
             {/* Brand Introduction — Cleaned of 'digital architecture studio' phrase */}
             <div className="max-w-xl space-y-4 mb-8 sm:mb-10">
               <p className="font-lora text-base sm:text-lg text-[#C5D2CE] font-light leading-relaxed">
-                Siyara Innovations unites brand strategy, bespoke web engineering, and commercial growth systems into one connected discipline.
+                Siyara Innovations unites brand strategy, custom web engineering, and commercial growth systems into one connected discipline.
               </p>
               <p className="font-lora text-sm sm:text-base text-[#9D9B91] font-light leading-relaxed">
                 We believe that good businesses should not have to navigate disconnected vendors, fragmented tools, and inconsistent digital execution. We design and engineer cohesive systems built to scale.

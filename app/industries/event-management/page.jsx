@@ -78,7 +78,7 @@ export default function EventManagementIndustryPage() {
   const deliverables = [
     {
       title: 'Cinematic Celebration Portfolios',
-      desc: 'Showcase palace weddings, luxury corporate galas, and bespoke festival productions with immersive visual storytelling.',
+      desc: 'Showcase palace weddings, luxury corporate galas, and custom festival productions with immersive visual storytelling.',
     },
     {
       title: 'Destination Wedding Inquiry Funnel',
@@ -86,7 +86,7 @@ export default function EventManagementIndustryPage() {
     },
     {
       title: 'Video Highlight Integration',
-      desc: 'Seamless, lightweight video reel embedding that brings event atmosphere and live entertainment to life without slowing the page.',
+      desc: 'Smooth, lightweight video reel embedding that brings event atmosphere and live entertainment to life without slowing the page.',
     },
     {
       title: 'Vendor & Service Matrices',
@@ -200,7 +200,7 @@ export default function EventManagementIndustryPage() {
                 Date & Season Inquiries
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] leading-relaxed">
-                Streamlined intake capturing wedding season dates, guest counts, and venue preferences in seconds.
+                Simplified intake capturing wedding season dates, guest counts, and venue preferences in seconds.
               </p>
             </div>
 
@@ -275,7 +275,7 @@ export default function EventManagementIndustryPage() {
                 EVENT DESIGN & CELEBRATIONS
               </span>
               <h3 className="font-roboto text-xl sm:text-2xl text-[#F3EFE3] mb-3">
-                Bespoke Event & Wedding Management Studio Concept
+                Custom Event & Wedding Management Studio Concept
               </h3>
               <p className="font-lora text-xs text-[#9D9B91] font-light leading-relaxed mb-6">
                 Interactive live site built for event and wedding studios: destination celebration showcases, fast photo galleries, and date-and-budget enquiry funnels.

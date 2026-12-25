@@ -74,7 +74,7 @@ export default function WhatWeDo() {
       icon: Sparkles,
       isDark: false, // Light Ivory Card
       image: '/images/services/service-brand-strategy.webp',
-      imageAlt: 'Luxury emerald green leather brand book, gold monogram and bespoke stationery',
+      imageAlt: 'Luxury emerald green leather brand book, gold monogram and custom stationery',
       objectPosition: 'object-[75%_center] sm:object-right',
       overlayGradient:
         'linear-gradient(180deg, rgba(243, 239, 228, 0.35) 0%, rgba(243, 239, 228, 0.10) 25%, rgba(243, 239, 228, 0.70) 52%, rgba(243, 239, 228, 0.94) 74%, #F3EFE4 100%)',

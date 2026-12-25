@@ -56,7 +56,7 @@ const auditChecks = [
   {
     icon: Bot,
     title: '2. SSR & AI-Crawler Readability (GEO)',
-    desc: 'We inspect raw server-rendered HTML to see if GPTBot, PerplexityBot, ClaudeBot, and Googlebot can read your copy—plus check robots.txt and llms.txt.',
+    desc: 'We inspect raw server-rendered HTML to see if GPTBot, PerplexityBot, ClaudeBot, and Googlebot can read your copy, plus check robots.txt and llms.txt.',
   },
   {
     icon: Code2,
@@ -71,7 +71,7 @@ const auditChecks = [
   {
     icon: MousePointerClick,
     title: '5. Conversion & WhatsApp Lead-Capture Leaks',
-    desc: 'We pinpoint where mobile visitors drop off—unclear above-the-fold offers, buried contact buttons, or missing WhatsApp enquiry triggers.',
+    desc: 'We pinpoint where mobile visitors drop off, unclear above-the-fold offers, buried contact buttons, or missing WhatsApp enquiry triggers.',
   },
 ];
 
@@ -90,7 +90,7 @@ const faqs = [
   },
   {
     q: 'Can you audit my Google Business Profile even if I don\'t have a website yet?',
-    a: 'Yes. If you do not have a website yet, share your Google Maps listing link and business category—we will audit your Map Pack ranking gaps, categories, photos, and review strategy.',
+    a: 'Yes. If you do not have a website yet, share your Google Maps listing link and business category, we will audit your Map Pack ranking gaps, categories, photos, and review strategy.',
   },
 ];
 
@@ -170,7 +170,7 @@ export default function FreeAuditPage() {
       <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
         <div className="mb-10">
           <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            01 — WHAT WE INSPECT
+            01, WHAT WE INSPECT
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
             5 Things We Check in Every Free Audit
@@ -204,7 +204,7 @@ export default function FreeAuditPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
               <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-                02 — HOW TO REQUEST YOUR AUDIT
+                02, HOW TO REQUEST YOUR AUDIT
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] mb-4">
                 Send your website URL and WhatsApp number
@@ -223,7 +223,7 @@ export default function FreeAuditPage() {
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#19A878] shrink-0" />
-                  <span>Zero sales pressure—keep the checklist for your team</span>
+                  <span>Zero sales pressure, keep the checklist for your team</span>
                 </li>
               </ul>
             </div>
@@ -260,7 +260,7 @@ export default function FreeAuditPage() {
       <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
         <div className="mb-10">
           <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            03 — FREQUENTLY ASKED QUESTIONS
+            03, FREQUENTLY ASKED QUESTIONS
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
             Free Audit FAQs

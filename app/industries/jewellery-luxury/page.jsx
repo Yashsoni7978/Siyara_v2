@@ -22,7 +22,7 @@ export const metadata = {
     follow: true,
   },
   title: 'Luxury Jewellery Web Design Jaipur',
-  description: 'Bespoke Next.js websites, high-trust digital flagships, and local luxury SEO for jewellery brands and gemstone exporters in Jaipur, Rajasthan.',
+  description: 'Custom Next.js websites, high-trust digital flagships, and local luxury SEO for jewellery brands and gemstone exporters in Jaipur, Rajasthan.',
   alternates: {
     canonical: 'https://www.siyaradigitals.com/industries/jewellery-luxury',
   },
@@ -31,7 +31,7 @@ export const metadata = {
     url: 'https://www.siyaradigitals.com/industries/jewellery-luxury',
     siteName: 'Siyara Innovations',
     title: 'Luxury Jewellery Web Design Jaipur | Siyara Innovations',
-    description: 'Bespoke Next.js websites, high-trust digital flagships, and local luxury SEO for jewellery brands and gemstone exporters in Jaipur, Rajasthan.',
+    description: 'Custom Next.js websites, high-trust digital flagships, and local luxury SEO for jewellery brands and gemstone exporters in Jaipur, Rajasthan.',
     images: [
       {
         url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
@@ -45,7 +45,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Luxury Jewellery Web Design Jaipur | Siyara Innovations',
-    description: 'Bespoke Next.js websites, high-trust digital flagships, and local luxury SEO for jewellery brands in Jaipur.',
+    description: 'Custom Next.js websites, high-trust digital flagships, and local luxury SEO for jewellery brands in Jaipur.',
     images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
@@ -83,7 +83,7 @@ export default function JewelleryLuxuryPage() {
   const serviceSchema = buildServiceSchema({
     name: 'Luxury Jewellery Website Design & SEO Jaipur',
     serviceType: 'Luxury Web Design & Branding',
-    description: 'Bespoke Next.js websites and luxury SEO for heritage jewellery brands and gemstone exporters in Jaipur.',
+    description: 'Custom Next.js websites and luxury SEO for heritage jewellery brands and gemstone exporters in Jaipur.',
     url: 'https://www.siyaradigitals.com/industries/jewellery-luxury',
     offers: CAPABILITIES,
   });
@@ -120,7 +120,7 @@ export default function JewelleryLuxuryPage() {
           </h1>
 
           <p className="font-lora text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            Bespoke digital flagships, macro gemstone portfolios, and local luxury SEO engineered for heritage jewelers and private bridal salons.
+            Custom digital flagships, macro gemstone portfolios, and local luxury SEO engineered for heritage jewelers and private bridal salons.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 sm:gap-4">
@@ -159,7 +159,7 @@ export default function JewelleryLuxuryPage() {
             </h2>
             <div className="p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-[#070A09]/80 border border-[#18A982]/20 mb-6">
               <p className="font-lora text-xs sm:text-base text-[#ECE7D8] leading-relaxed font-light">
-                Luxury jewellery houses, gemstone exporters, and heritage bridal ateliers in Jaipur often struggle with off-the-shelf e-commerce templates that fail to convey royal craftsmanship and suffer from sluggish mobile load times during peak shopping seasons. Siyara Innovations eliminates this revenue bottleneck by engineering bespoke Next.js and React digital architectures specifically tailored for high-ticket jewellery portfolios. Our digital showcases for luxury jewellery brands demonstrate how high-resolution macro gemstone photography and editorial typography can be delivered with sub-second responsiveness. By leveraging edge caching, serverless streaming, and next-gen AVIF image formatting, our builds achieve Largest Contentful Paint (LCP) under 1.8 seconds, Cumulative Layout Shift (CLS) under 0.02, and Interaction to Next Paint (INP) under 80 milliseconds. Furthermore, we integrate verified LocalBusiness and Product schemas alongside dual-track inquiry funnels connecting directly to private VIP WhatsApp concierges, transforming affluent organic search traffic into qualified private salon appointments.
+                Luxury jewellery houses, gemstone exporters, and heritage bridal ateliers in Jaipur often struggle with off-the-shelf e-commerce templates that fail to convey royal craftsmanship and suffer from sluggish mobile load times during peak shopping seasons. Siyara Innovations eliminates this revenue bottleneck by engineering custom Next.js and React digital architectures specifically tailored for high-ticket jewellery portfolios. Our digital showcases for luxury jewellery brands demonstrate how high-resolution macro gemstone photography and editorial typography can be delivered with sub-second responsiveness. By using edge caching, serverless streaming, and next-gen AVIF image formatting, our builds achieve Largest Contentful Paint (LCP) under 1.8 seconds, Cumulative Layout Shift (CLS) under 0.02, and Interaction to Next Paint (INP) under 80 milliseconds. Furthermore, we integrate verified LocalBusiness and Product schemas alongside dual-track inquiry funnels connecting directly to private VIP WhatsApp concierges, transforming affluent organic search traffic into qualified private salon appointments.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-xs text-[#9D9B91]">

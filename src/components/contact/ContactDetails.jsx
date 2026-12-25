@@ -152,7 +152,7 @@ export default function ContactDetails() {
                 Global Delivery Radius
               </span>
               <p className="font-lora font-light text-[#C5D2CE]/80 leading-relaxed">
-                Serving visionary brands across India, UAE, UK, and North America with seamless remote collaboration.
+                Serving visionary brands across India, UAE, UK, and North America with smooth remote collaboration.
               </p>
             </div>
           </div>

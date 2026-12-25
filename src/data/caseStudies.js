@@ -30,7 +30,7 @@ export const caseStudies = [
     slug: 'dr-rajeshwari-sharma',
     name: 'Dr. Rajeshwari Sharma',
     industry: 'Healthcare',
-    summary: 'A clinical web presence designed for high patient trust, procedure clarity, and streamlined appointment scheduling for a specialized medical practice.',
+    summary: 'A clinical web presence designed for high patient trust, procedure clarity, and simplified appointment scheduling for a specialized medical practice.',
     whatWeBuilt: [
       'Clinical Procedure Guides & FAQs',
       'Mobile-First Patient Booking Workflow',
@@ -55,7 +55,7 @@ export const caseStudies = [
     whatWeBuilt: [
       'High-Resolution Responsive Gallery Grid',
       'Editorial Project Narrative Layouts',
-      'Curated Materials & Finishes Showcase',
+      'Selected Materials & Finishes Showcase',
       'Private Studio Consultation Intake'
     ],
     stack: ['Next.js 15', 'React 19', 'Tailwind CSS', 'Framer Motion'],
@@ -84,7 +84,7 @@ export const caseStudies = [
     screenshot: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80',
     results: [
       'Mobile-first event experience for wedding planning couples',
-      'Streamlined date inquiry and guest-count scoping',
+      'Simplified date inquiry and guest-count scoping',
       'High-speed image loading via modern AVIF/WebP formats'
     ],
     approved: false

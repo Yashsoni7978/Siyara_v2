@@ -62,7 +62,7 @@ const TECH_SPECS = [
     icon: Database,
     title: 'Full-Stack Scalability & APIs',
     desc: 'Clean REST and GraphQL API routes, database integrations (PostgreSQL, Supabase, Redis), and enterprise auth pipelines engineered for zero downtime.',
-    features: ['Serverless & Edge Middleware', 'Webhook Integrations', 'End-to-End Type Safety'],
+    features: ['Serverless & Edge Middleware', 'Webhook Integrations', 'Complete Type Safety'],
   },
   {
     icon: Lock,
@@ -115,7 +115,7 @@ const FAQS = [
   },
   {
     q: 'Do you provide maintenance and ongoing feature development after launch?',
-    a: 'Yes. Because Next.js code is clean and modular, ongoing feature expansion is seamless. We offer continuous technical maintenance, monthly SEO audits, and conversion rate optimization (CRO) retainer agreements.',
+    a: 'Yes. Because Next.js code is clean and modular, ongoing feature expansion is smooth. We offer continuous technical maintenance, monthly SEO audits, and conversion rate optimization (CRO) retainer agreements.',
   },
 ];
 

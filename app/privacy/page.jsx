@@ -141,7 +141,7 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-6 space-y-2 text-[#B8B5AB]">
               <li><strong className="text-[#F3EFE3]">Vercel Inc.:</strong> Application hosting, edge caching, and serverless runtime execution.</li>
               <li><strong className="text-[#F3EFE3]">Transactional Mail Delivery:</strong> Contact form submissions are processed via secure email dispatch services (e.g., Resend / Webhooks) directly to our verified company inbox.</li>
-              <li><strong className="text-[#F3EFE3]">WhatsApp (Meta Platforms):</strong> When you click our WhatsApp links, conversations are governed by WhatsApp&rsquo;s end-to-end encryption and terms.</li>
+              <li><strong className="text-[#F3EFE3]">WhatsApp (Meta Platforms):</strong> When you click our WhatsApp links, conversations are governed by WhatsApp&rsquo;s complete encryption and terms.</li>
             </ul>
           </section>
 

@@ -200,7 +200,7 @@ export const projectsData = [
     "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80",
     "brandLogo": "EMBER & IVORY",
     "heroHeadline": "CUSTOM EVENT BRANDING",
-    "heroSubline": "Curated celebrations and luxury experience architecture.",
+    "heroSubline": "Selected celebrations and luxury experience architecture.",
     "ctaText": "VISIT LIVE DEMO",
     "featured": false,
     "gridSize": "medium"
@@ -238,7 +238,7 @@ export const projectsData = [
     "industry": "Fashion",
     "projectType": "Delivered Project",
     "tagline": "Bridal & Ethnic Couture Storefront",
-    "description": "Bridal and ethnic couture storefront with detailed product pages, wishlist saving, mobile-first navigation, and a streamlined checkout flow.",
+    "description": "Bridal and ethnic couture storefront with detailed product pages, wishlist saving, mobile-first navigation, and a simplified checkout flow.",
     "services": [
       "FASHION E-COMMERCE",
       "COUTURE STOREFRONT",
@@ -288,7 +288,7 @@ export const projectsData = [
     "industry": "E-Commerce",
     "projectType": "Delivered Project",
     "tagline": "Plant-Based Skincare & Home Goods D2C",
-    "description": "Small-batch plant-based skincare and home goods D2C storefront featuring clean product pages, fast mobile browsing, and streamlined checkout.",
+    "description": "Small-batch plant-based skincare and home goods D2C storefront featuring clean product pages, fast mobile browsing, and simplified checkout.",
     "services": [
       "D2C E-COMMERCE",
       "SKINCARE STORE",

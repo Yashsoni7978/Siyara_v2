@@ -129,7 +129,7 @@ export default async function OpenGraphImage() {
               textAlign: 'center',
             }}
           >
-            Bespoke web applications, verified Schema.org knowledge graphs, and high-conversion commercial funnels for enterprises in Jaipur &amp; across India.
+            Custom web applications, verified Schema.org knowledge graphs, and high-conversion commercial funnels for enterprises in Jaipur &amp; across India.
           </div>
         </div>
 

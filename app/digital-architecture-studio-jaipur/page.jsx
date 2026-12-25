@@ -65,8 +65,8 @@ const PILLARS = [
   },
   {
     icon: ShieldCheck,
-    title: 'Enterprise Precision & Craft',
-    desc: 'Bespoke obsidian and champagne-gold aesthetics designed specifically for luxury real estate, healthcare specialists, interior designers, and high-ticket service firms.',
+    title: 'Enterprise Precision & Build',
+    desc: 'Custom obsidian and champagne-gold aesthetics designed specifically for luxury real estate, healthcare specialists, interior designers, and high-ticket service firms.',
     points: ['High-Trust Typography Systems', 'Fluid Micro-Interactions', 'Client-Centric Intake Funnels'],
   },
 ];
@@ -75,7 +75,7 @@ const COMPARISON_ROWS = [
   {
     metric: 'Core Philosophy',
     traditional: 'Disconnected freelance tasks & template reselling',
-    siyara: 'Single end-to-end digital architecture system',
+    siyara: 'Single complete digital architecture system',
   },
   {
     metric: 'Technology Stack',
@@ -102,7 +102,7 @@ const COMPARISON_ROWS = [
 const FAQS = [
   {
     q: 'What is a Digital Architecture Studio, and how does it differ from a regular web design agency in Jaipur?',
-    a: 'A traditional web agency in Jaipur usually builds disconnected WordPress websites or runs isolated social media ads. A Digital Architecture Studio takes an engineering and holistic systems approach: we build custom Next.js web applications, design systems, technical search optimization (SEO/GEO), and conversion funnels that work together as a single scalable asset.',
+    a: 'A traditional web agency in Jaipur usually builds disconnected WordPress websites or runs isolated social media ads. A Digital Architecture Studio takes an engineering and connected systems approach: we build custom Next.js web applications, design systems, technical search optimization (SEO/GEO), and conversion funnels that work together as a single scalable asset.',
   },
   {
     q: 'Why should Jaipur enterprises choose custom Next.js architecture over WordPress or Shopify?',

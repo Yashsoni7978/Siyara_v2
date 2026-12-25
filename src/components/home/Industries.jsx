@@ -58,7 +58,7 @@ export default function Industries() {
   return (
     <section
       id="industries"
-      aria-label="Industries We Empower"
+      aria-label="Industries We Help"
       className="relative pt-12 sm:pt-16 lg:pt-18 pb-12 sm:pb-16 lg:pb-18 bg-[#070A09] text-[#F3EFE4] overflow-hidden border-b border-[#D4AF37]/15"
     >
       {/* Background Deep Emerald Atmosphere with Curved Ribbons */}

@@ -30,8 +30,8 @@ export default function Approach() {
       id: '03',
       title: 'DESIGN',
       subtitle: 'UI/UX & Identity',
-      description: 'We design bespoke interfaces with refined typographic hierarchy, responsive pacing, and brand prestige.',
-      deliverable: 'Bespoke UI/UX System',
+      description: 'We design custom interfaces with refined typographic hierarchy, responsive pacing, and brand prestige.',
+      deliverable: 'Custom UI/UX System',
       icon: Edit3,
     },
     {

@@ -46,7 +46,7 @@ export default function Capabilities() {
       services: [
         {
           name: 'Web Design & Development',
-          description: 'Bespoke Next.js platforms engineered for visual richness and zero layout shift.',
+          description: 'Custom Next.js platforms engineered for visual richness and zero layout shift.',
           href: '/services/web-design-development',
           icon: Code2,
         },

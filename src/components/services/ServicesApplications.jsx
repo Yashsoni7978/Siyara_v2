@@ -29,7 +29,7 @@ export default function ServicesApplications() {
       id: '03',
       name: 'JEWELLERY & LUXURY',
       icon: Gem,
-      tagline: "High-craft digital presence for jewellery houses and luxury retailers rooted in Jaipur's heritage market.",
+      tagline: "High-quality digital presence for jewellery houses and luxury retailers rooted in Jaipur's heritage market.",
       details: 'Elevating product storytelling through cinematic visuals, catalog-grade product pages, and search visibility built for high-intent, high-value buyers.',
       ctaText: 'APPLY SYSTEM TO JEWELLERY & LUXURY',
     },

@@ -32,7 +32,7 @@ const testimonials = [
   {
     id: '04',
     quoteLead:
-      'From initial concepts to final launch, the team demonstrated remarkable technical discipline and craft. Our digital experience ',
+      'From initial concepts to final launch, the team demonstrated remarkable technical discipline and build. Our digital experience ',
     quoteHighlight: 'matches the high standard of our physical events.',
     author: 'Creative Director',
     category: 'EVENTS & EXPERIENCES BRAND',

@@ -220,7 +220,7 @@ export default function Work() {
               className="flex items-center gap-2.5 mb-5 sm:mb-6"
             >
               <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.24em] text-[#D4AF37] uppercase">
-                — SIYARA PORTFOLIO &amp; SHOWCASE ARCHIVE —
+                SIYARA PORTFOLIO &amp; SHOWCASE ARCHIVE
               </span>
             </motion.div>
 
@@ -339,7 +339,7 @@ export default function Work() {
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-6">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#C99742] uppercase">
-              — CURATED HIGHLIGHTS —
+              SELECTED HIGHLIGHTS
             </span>
           </div>
 
@@ -616,7 +616,7 @@ export default function Work() {
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-6">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#C99742] uppercase">
-              — COMPLETE SHOWCASE ARCHIVE —
+              COMPLETE SHOWCASE ARCHIVE
             </span>
           </div>
 
@@ -750,7 +750,7 @@ export default function Work() {
               )}
               <div>
                 <strong className="text-[#080B0A] font-roboto block mb-1">Engineering &amp; Transparency Standard</strong>
-                Every showcase above is deployed on live infrastructure and tagged honestly as a studio demonstration—never misrepresented as a third-party client testimonial.
+                Every showcase above is deployed on live infrastructure and tagged honestly as a studio demonstration, never misrepresented as a third-party client testimonial.
               </div>
             </div>
           </div>
@@ -912,7 +912,7 @@ export default function Work() {
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-6">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#D4AF37] uppercase">
-              — HOW WE BUILD —
+              HOW WE BUILD
             </span>
           </div>
 
@@ -941,8 +941,8 @@ export default function Work() {
               },
               {
                 step: '02',
-                title: 'Editorial & Brand Craft',
-                desc: 'We design bespoke typography scales, tailored color tokens, and responsive mobile-first layouts that inspire immediate institutional trust.',
+                title: 'Editorial & Brand design',
+                desc: 'We design custom typography scales, tailored color tokens, and responsive mobile-first layouts that inspire immediate institutional trust.',
               },
               {
                 step: '03',
@@ -994,7 +994,7 @@ export default function Work() {
           
           <div className="mb-6 sm:mb-8">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.24em] text-[#D4AF37] uppercase">
-              — LET&apos;S BUILD YOUR NEXT SUCCESS STORY —
+              LET&apos;S BUILD YOUR NEXT SUCCESS STORY
             </span>
           </div>
 

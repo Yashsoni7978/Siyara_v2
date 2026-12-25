@@ -137,7 +137,7 @@ const faqs = [
   },
   {
     q: 'Can you manage multiple Jaipur office or branch listings under one brand?',
-    a: 'Yes—provided each location has a distinct, verifiable physical presence or compliant service-area setup and links to a dedicated location or contact page on your website.',
+    a: 'Yes, provided each location has a distinct, verifiable physical presence or compliant service-area setup and links to a dedicated location or contact page on your website.',
   },
   {
     q: 'Do we need a website to rank well on Google Maps in Jaipur?',
@@ -197,7 +197,7 @@ export default function GoogleBusinessProfileJaipurPage() {
           </h1>
 
           <p className="font-sans text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            Structured Google Business Profile management turns local Jaipur searches into direct phone calls, direction requests, and UTM-tracked website enquiries—without spammy tactics that risk suspension.
+            Structured Google Business Profile management turns local Jaipur searches into direct phone calls, direction requests, and UTM-tracked website enquiries, without spammy tactics that risk suspension.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">

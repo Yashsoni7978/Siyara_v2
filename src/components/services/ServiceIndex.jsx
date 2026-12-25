@@ -54,7 +54,7 @@ export default function ServiceIndex({ onNavigate }) {
       id: '03',
       name: 'EXPERIENCE',
       tagline: 'UI/UX, web design, digital products and customer experience.',
-      description: 'Bespoke web applications, high-conversion UI/UX digital portals, and fast engineering.',
+      description: 'Custom web applications, high-conversion UI/UX digital portals, and fast engineering.',
       icon: Code,
       slug: '/services/web-design-development',
       subServices: [

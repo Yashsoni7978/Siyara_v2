@@ -154,7 +154,7 @@ export default function BlogPost({ article, allArticles = [], onBack, onSelectAr
       { title: 'UI/UX Product Design & Digital Interfaces', slug: 'ui-ux-design', desc: 'Mobile-first ergonomics, intuitive gestures, and platform-native UI patterns.' }
     ],
     'art-b1': [
-      { title: 'Custom E-Commerce Store Design & Development', slug: 'ecommerce-development', desc: 'Bespoke Next.js storefronts, international currencies, and catalog architecture.' },
+      { title: 'Custom E-Commerce Store Design & Development', slug: 'ecommerce-development', desc: 'Custom Next.js storefronts, international currencies, and catalog architecture.' },
       { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Luxury editorial presentation and high-resolution portfolio layouts.' }
     ],
     'art-b2': [
@@ -178,8 +178,8 @@ export default function BlogPost({ article, allArticles = [], onBack, onSelectAr
       { title: 'Generative Engine Optimization (GEO) & Technical SEO', slug: 'seo-geo', desc: 'B2B export search visibility and entity knowledge graph architecture.' }
     ],
     'art-b7': [
-      { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Architectural portfolio galleries, bespoke typography, and fast image pipelines.' },
-      { title: 'Brand Identity, Content Strategy & Creative Direction', slug: 'content-creative', desc: 'Comprehensive brand identity systems, strategic website copywriting, and bespoke typography.' }
+      { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Architectural portfolio galleries, custom typography, and fast image pipelines.' },
+      { title: 'Brand Identity, Content Strategy & Creative Direction', slug: 'content-creative', desc: 'Comprehensive brand identity systems, strategic website copywriting, and custom typography.' }
     ],
     'art-b8': [
       { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Editorial destination wedding showcases, testimonial carousels, and luxury aesthetics.' },
@@ -199,7 +199,7 @@ export default function BlogPost({ article, allArticles = [], onBack, onSelectAr
     ],
     'art-c4': [
       { title: 'Custom Web Application & Next.js Development', slug: 'web-development', desc: 'Resilient web application architecture built with Next.js, Node.js, and TypeScript.' },
-      { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Bespoke corporate website design, visual identity systems, and responsive layouts.' }
+      { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Custom corporate website design, visual identity systems, and responsive layouts.' }
     ],
     'art-d1': [
       { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Modern responsive corporate web design tailored for established enterprises.' },
@@ -210,8 +210,8 @@ export default function BlogPost({ article, allArticles = [], onBack, onSelectAr
       { title: 'Conversion Rate Optimization (CRO) & Growth Analytics', slug: 'growth-optimization', desc: 'Ensure technical search visitors convert into verified commercial inquiries.' }
     ],
     'art-d3': [
-      { title: 'Custom Web Application & Next.js Development', slug: 'web-development', desc: 'Modern web engineering, robust cloud backends, and full source code ownership.' },
-      { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Bespoke corporate websites engineered for brand authority and mobile performance.' }
+      { title: 'Custom Web Application & Next.js Development', slug: 'web-development', desc: 'Modern web engineering, reliable cloud backends, and full source code ownership.' },
+      { title: 'Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Custom corporate websites engineered for brand authority and mobile performance.' }
     ],
     'art-c5': [
       { title: 'Generative Engine Optimization (GEO) & Technical SEO', slug: 'seo-geo', desc: 'Transition from traditional keyword search to AI engine citations and synthesis.' },
@@ -243,7 +243,7 @@ export default function BlogPost({ article, allArticles = [], onBack, onSelectAr
     ],
     'art-original-2': [
       { title: 'Brand Strategy & Market Positioning', slug: 'brand-strategy', desc: 'Strategic brand positioning, messaging frameworks, and category creation.' },
-      { title: 'Brand Identity, Content Strategy & Creative Direction', slug: 'content-creative', desc: 'Comprehensive brand identity systems, bespoke typography, and vector iconography.' }
+      { title: 'Brand Identity, Content Strategy & Creative Direction', slug: 'content-creative', desc: 'Comprehensive brand identity systems, custom typography, and vector iconography.' }
     ],
     'art-original-3': [
       { title: 'Custom Web Application & Next.js Development', slug: 'web-development', desc: 'High-performance Next.js architecture, edge caching, and resilient database queries.' },
@@ -264,7 +264,7 @@ export default function BlogPost({ article, allArticles = [], onBack, onSelectAr
     if (cat === 'Web Development' || cat === 'Technology') {
       return [
         { title: 'Custom Web Application & Next.js Engineering', slug: 'web-development', desc: 'Scalable Next.js applications, server actions, and PostgreSQL database architectures.' },
-        { title: 'Bespoke Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Modern responsive UX, luxury brand aesthetics, and headless CMS publishing.' }
+        { title: 'Custom Website Design & Digital Brand Experience', slug: 'web-design-development', desc: 'Modern responsive UX, luxury brand aesthetics, and headless CMS publishing.' }
       ];
     }
     if (cat === 'SEO & GEO' || cat === 'SEO') {
@@ -282,7 +282,7 @@ export default function BlogPost({ article, allArticles = [], onBack, onSelectAr
     if (cat === 'Brand' || cat === 'Design') {
       return [
         { title: 'Strategic Brand Positioning & Identity Design', slug: 'brand-strategy', desc: 'Establish market differentiation, pricing power, and commercial trust.' },
-        { title: 'UI/UX Product Design & Digital Interfaces', slug: 'ui-ux-design', desc: 'Bespoke Figma component systems, accessible design tokens, and user journeys.' }
+        { title: 'UI/UX Product Design & Digital Interfaces', slug: 'ui-ux-design', desc: 'Custom Figma component systems, accessible design tokens, and user journeys.' }
       ];
     }
     if (cat === 'Conversion' || cat === 'Growth') {

@@ -106,7 +106,7 @@ export default function Hero() {
         href: '/work',
       },
       image: '/images/hero/hero-brand-strategy.webp',
-      alt: 'Luxury Emerald Green Brand Book and Bespoke Stationery',
+      alt: 'Luxury Emerald Green Brand Book and Custom Stationery',
       objectPosition: 'object-[70%_center] sm:object-center lg:object-[75%_center]',
       overlayGradient:
         'linear-gradient(90deg, rgba(6, 20, 15, 0.55) 0%, rgba(6, 20, 15, 0.40) 35%, rgba(6, 28, 20, 0.14) 55%, transparent 75%)',

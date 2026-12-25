@@ -89,7 +89,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
                 className="flex items-center gap-2.5 mb-5 sm:mb-6"
               >
                 <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#D4AF37] uppercase">
-                  — {service.disciplineTag || 'STUDIO DISCIPLINE'} —
+                  {service.disciplineTag || 'STUDIO DISCIPLINE'}
                 </span>
               </motion.div>
 
@@ -181,7 +181,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-6">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#7A5813] uppercase">
-              — STRATEGIC OVERVIEW —
+              STRATEGIC OVERVIEW
             </span>
           </div>
 
@@ -229,7 +229,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
             {/* Eyebrow */}
             <div className="flex items-center gap-2.5 mb-6">
               <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#7A5813] uppercase">
-                — COMMERCIAL DIAGNOSIS —
+                COMMERCIAL DIAGNOSIS
               </span>
             </div>
 
@@ -259,7 +259,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
                 >
                   <div>
                     <span className="text-xs font-roboto font-bold text-[#7A5813] tracking-widest block mb-2">
-                      0{idx + 1} — CASE ANALYSIS
+                      0{idx + 1} · CASE ANALYSIS
                     </span>
                     <h3 className="font-roboto font-bold text-lg sm:text-xl text-[#080B0A] leading-snug mb-4">
                       {item.title}
@@ -306,7 +306,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-6">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#7A5813] uppercase">
-              — SPECIFICATIONS &amp; DELIVERABLES —
+              SPECIFICATIONS &amp; DELIVERABLES
             </span>
           </div>
 
@@ -393,7 +393,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-6">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#D4AF37] uppercase">
-              — WORKING METHODOLOGY —
+              WORKING METHODOLOGY
             </span>
           </div>
 
@@ -487,7 +487,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
             {/* Eyebrow */}
             <div className="flex items-center gap-2.5 mb-6">
               <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#7A5813] uppercase">
-                — SECTOR APPLICATIONS —
+                SECTOR APPLICATIONS
               </span>
             </div>
 
@@ -546,7 +546,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
             {/* Eyebrow */}
             <div className="flex items-center gap-2.5 mb-6">
               <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#7A5813] uppercase">
-                — CONNECTED DISCIPLINES —
+                CONNECTED DISCIPLINES
               </span>
             </div>
 
@@ -609,7 +609,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
               <div className="lg:col-span-5">
                 <div className="flex items-center gap-2.5 mb-5">
                   <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#7A5813] uppercase">
-                    — FREQUENTLY ASKED QUESTIONS —
+                    FREQUENTLY ASKED QUESTIONS
                   </span>
                 </div>
                 <h2 className="font-lora text-3xl sm:text-4xl lg:text-[44px] font-normal text-[#080B0A] leading-[1.15] tracking-tight mb-4">
@@ -637,7 +637,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
                           {faq.q}
                         </span>
                         <span className="text-[#7A5813] text-sm shrink-0 font-bold transition-transform duration-200">
-                          {isOpen ? '—' : '+'}
+                          {isOpen ? '−' : '+'}
                         </span>
                       </button>
 
@@ -694,7 +694,7 @@ export default function ServiceDetailView({ service, relatedArticles = [] }) {
           {/* Eyebrow */}
           <div className="mb-6 sm:mb-8">
             <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.24em] text-[#D4AF37] uppercase">
-              — LET&apos;S BUILD TOGETHER —
+              LET&apos;S BUILD TOGETHER
             </span>
           </div>
 
