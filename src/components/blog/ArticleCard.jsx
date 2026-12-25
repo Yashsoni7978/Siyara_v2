@@ -15,7 +15,7 @@ export default function ArticleCard({ article, index = 0, onSelectArticle }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 18 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '60px 0px' }}
       transition={{ duration: 0.4, delay: Math.min((index % 3) * 0.04, 0.08) }}

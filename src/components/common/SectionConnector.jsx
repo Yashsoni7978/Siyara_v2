@@ -66,7 +66,7 @@ export default function SectionConnector({ fromDark = true, toDark, className = 
 
         {/* 3. Horizontal Champagne Gold Line & Central Node */}
         <motion.div
-          initial={{ opacity: 0, scaleX: 0.9 }}
+          initial={false}
           whileInView={{ opacity: 1, scaleX: 1 }}
           viewport={{ once: true, margin: '100px' }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}

@@ -25,7 +25,7 @@ export default function FinalCTA() {
         
         {/* Eyebrow Label */}
         <motion.div
-          initial={{ opacity: 0, y: 15 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '80px 0px' }}
           transition={{ duration: 0.4 }}
@@ -42,7 +42,7 @@ export default function FinalCTA() {
 
         {/* Large Centered Editorial Headline */}
         <motion.h2
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '80px 0px' }}
           transition={{ duration: 0.5 }}
@@ -54,7 +54,7 @@ export default function FinalCTA() {
 
         {/* Subcopy */}
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '80px 0px' }}
           transition={{ duration: 0.5, delay: 0.05 }}
@@ -65,7 +65,7 @@ export default function FinalCTA() {
 
         {/* CTAs */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '80px 0px' }}
           transition={{ duration: 0.5, delay: 0.05 }}

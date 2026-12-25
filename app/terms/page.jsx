@@ -54,7 +54,7 @@ export default function TermsPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#070A09] text-[#F3EFE3] pt-32 pb-24 px-6 sm:px-8 lg:px-12">
+    <div className="min-h-screen bg-[#070A09] text-[#F3EFE3] pt-32 pb-24 px-6 sm:px-8 lg:px-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -181,6 +181,6 @@ export default function TermsPage() {
           </section>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

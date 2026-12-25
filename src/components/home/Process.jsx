@@ -48,7 +48,7 @@ export default function Process() {
         
         {/* Section Header */}
         <motion.div
-          initial={{ opacity: 0, y: 15 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '80px 0px' }}
           transition={{ duration: 0.4 }}
@@ -66,7 +66,7 @@ export default function Process() {
         {/* Section Headline & Copy */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-end mb-10 sm:mb-12">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '80px 0px' }}
             transition={{ duration: 0.5 }}
@@ -82,7 +82,7 @@ export default function Process() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '80px 0px' }}
             transition={{ duration: 0.5, delay: 0.05 }}
@@ -113,7 +113,7 @@ export default function Process() {
 
           {/* 6 Stages Grid */}
           <motion.div
-            initial="hidden"
+            initial={false}
             whileInView="visible"
             viewport={{ once: true, margin: '80px 0px' }}
             variants={{

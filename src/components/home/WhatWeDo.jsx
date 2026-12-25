@@ -116,7 +116,7 @@ export default function WhatWeDo() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-10 sm:mb-14 lg:mb-14">
           {/* Left Column: Label and Large Editorial Headline */}
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '60px 0px' }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
@@ -139,7 +139,7 @@ export default function WhatWeDo() {
 
           {/* Right Column: Supporting Description and CTA */}
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '60px 0px' }}
             transition={{ duration: 0.5, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
@@ -170,7 +170,7 @@ export default function WhatWeDo() {
             return (
               <motion.div
                 key={service.id}
-                initial={{ opacity: 0, y: 22 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '60px 0px' }}
                 transition={{

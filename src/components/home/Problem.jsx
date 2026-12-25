@@ -67,7 +67,7 @@ export default function Problem() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left Column: Editorial Introduction */}
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '60px 0px' }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
@@ -114,7 +114,7 @@ export default function Problem() {
 
           {/* Right Column: Interactive Challenge Explorer */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '60px 0px' }}
             transition={{ duration: 0.5, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
