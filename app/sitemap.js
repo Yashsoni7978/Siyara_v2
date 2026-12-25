@@ -17,9 +17,10 @@ export default async function sitemap() {
     { path: '/contact', priority: 0.85, changeFrequency: 'monthly' },
     { path: '/insights', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/industries', priority: 0.85, changeFrequency: 'weekly' },
+    { path: '/pricing', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-25' },
   ].map((route) => ({
     url: `${baseUrl}${route.path}`,
-    lastModified: currentDate,
+    lastModified: route.lastModified || currentDate,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));

@@ -23,6 +23,7 @@ export default function Footer() {
   const companyLinks = [
     { name: 'About Siyara', href: '/about' },
     { name: 'Our Work', href: '/work' },
+    { name: 'Pricing & Packages', href: '/pricing' },
     { name: 'Insights & Editorial', href: '/insights' },
     { name: 'Frequently Asked Questions', href: '/faq' },
     { name: 'Contact Studio', href: '/contact' },

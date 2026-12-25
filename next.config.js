@@ -74,11 +74,6 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: '/pricing',
-        destination: '/insights/website-cost-jaipur',
-        permanent: true,
-      },
-      {
         source: '/industries/realestate',
         destination: '/industries/real-estate',
         permanent: true,

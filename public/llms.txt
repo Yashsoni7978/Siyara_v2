@@ -9,6 +9,7 @@
 - **Branding & Visual Identity**: Cohesive brand identity systems, logos, typography, and clear market positioning.
 - **AI Automation & Custom CRM (`/services/ai-automation-crm`)**: Lightweight Next.js + PostgreSQL CRMs, WhatsApp lead webhooks, and AI follow-up workflows with zero per-seat SaaS fees.
 - **Google Business Profile Optimization (`/services/google-business-profile-jaipur`)**: Jaipur Map Pack SEO, primary/secondary categories, locality targeting, review workflows, and UTM tracking.
+- **Transparent Agency Pricing (`/pricing`)**: Itemized 2027 ₹ pricing ranges for Starter sites (₹10k–₹22k), Custom Next.js websites (₹25k–₹75k), E-Commerce (₹45k–₹1.5L), and Custom AI CRMs (₹1L+), with full client ownership.
 
 ## Focus Industries
 - **Healthcare & Clinics**: Websites and local search visibility for doctors, clinics, and medical practices.
