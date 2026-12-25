@@ -9,6 +9,8 @@ export default function Footer() {
     { name: 'Search Engine Optimization (SEO)', href: '/services/seo-services' },
     { name: 'Social Media Marketing', href: '/services/social-media-marketing' },
     { name: 'Brand Strategy & Identity', href: '/services/branding' },
+    { name: 'AI Automation & Custom CRM', href: '/services/ai-automation-crm' },
+    { name: 'Google Business Profile Jaipur', href: '/services/google-business-profile-jaipur' },
   ];
 
   const industryLinks = [

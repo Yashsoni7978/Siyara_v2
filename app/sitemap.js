@@ -24,15 +24,17 @@ export default async function sitemap() {
     priority: route.priority,
   }));
 
-  // 2. 4 Core Services ONLY (Secondary services are noindexed)
+  // 2. Core Services (Secondary legacy services remain noindexed)
   const coreServiceRoutes = [
-    '/services/web-design-development',
-    '/services/seo-services',
-    '/services/social-media-marketing',
-    '/services/branding',
+    { path: '/services/web-design-development', lastModified: currentDate },
+    { path: '/services/seo-services', lastModified: currentDate },
+    { path: '/services/social-media-marketing', lastModified: currentDate },
+    { path: '/services/branding', lastModified: currentDate },
+    { path: '/services/ai-automation-crm', lastModified: '2026-12-25' },
+    { path: '/services/google-business-profile-jaipur', lastModified: '2026-12-25' },
   ].map((route) => ({
-    url: `${baseUrl}${route}`,
-    lastModified: currentDate,
+    url: `${baseUrl}${route.path}`,
+    lastModified: route.lastModified,
     changeFrequency: 'weekly',
     priority: 0.9,
   }));

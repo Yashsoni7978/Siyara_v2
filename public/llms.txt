@@ -7,6 +7,8 @@
 - **Search Engine Optimization (SEO)**: Local and technical SEO designed to attract qualified commercial enquiries and build steady organic visibility.
 - **Social Media Marketing**: Practical social campaigns and content systems that connect businesses with their target audience.
 - **Branding & Visual Identity**: Cohesive brand identity systems, logos, typography, and clear market positioning.
+- **AI Automation & Custom CRM (`/services/ai-automation-crm`)**: Lightweight Next.js + PostgreSQL CRMs, WhatsApp lead webhooks, and AI follow-up workflows with zero per-seat SaaS fees.
+- **Google Business Profile Optimization (`/services/google-business-profile-jaipur`)**: Jaipur Map Pack SEO, primary/secondary categories, locality targeting, review workflows, and UTM tracking.
 
 ## Focus Industries
 - **Healthcare & Clinics**: Websites and local search visibility for doctors, clinics, and medical practices.
