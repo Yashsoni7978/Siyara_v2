@@ -238,16 +238,20 @@ export default function IndustriesHubPage() {
         {/* Additional Sectors We Support */}
         <div className="mt-12 sm:mt-16 pt-8 border-t border-[#0C6B52]/30 text-center">
           <p className="text-xs font-sans text-[#9D9B91] uppercase tracking-[0.16em] mb-4">
-            Additional Industry Capabilities
+            More Jaipur Industry Silos
           </p>
-          <div className="flex flex-wrap justify-center items-center gap-3 text-xs font-sans text-[#ECE7D8]/80">
-            <span>E-Commerce &amp; D2C</span>
+          <div className="flex flex-wrap justify-center items-center gap-4 text-xs font-sans text-[#D9B45F]">
+            <Link href="/industries/jewellery-gemstones" className="hover:underline">
+              Jewellery &amp; Gemstones
+            </Link>
             <span className="text-[#0C6B52]">·</span>
-            <span>Education &amp; Institutes</span>
+            <Link href="/industries/hotels-resorts" className="hover:underline">
+              Hotels, Resorts &amp; Venues
+            </Link>
             <span className="text-[#0C6B52]">·</span>
-            <span>Jewellery &amp; Luxury</span>
-            <span className="text-[#0C6B52]">·</span>
-            <span>Industrial Manufacturing</span>
+            <Link href="/industries/coaching-education" className="hover:underline">
+              Coaching &amp; Education
+            </Link>
           </div>
         </div>
 

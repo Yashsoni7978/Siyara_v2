@@ -18,6 +18,9 @@ export default function Footer() {
     { name: 'Luxury Interior Design', href: '/industries/interior-design' },
     { name: 'Events & Experiences', href: '/industries/event-management' },
     { name: 'Real Estate & Luxury Spaces', href: '/industries/real-estate' },
+    { name: 'Jewellery & Gemstones', href: '/industries/jewellery-gemstones' },
+    { name: 'Hotels, Resorts & Venues', href: '/industries/hotels-resorts' },
+    { name: 'Coaching & Education', href: '/industries/coaching-education' },
   ];
 
   const companyLinks = [

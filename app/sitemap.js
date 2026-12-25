@@ -40,15 +40,18 @@ export default async function sitemap() {
     priority: 0.9,
   }));
 
-  // 3. 4 Indexable Industry Verticals ONLY (per Owner Default D3)
+  // 3. Indexable Industry Verticals
   const indexableIndustryRoutes = [
-    '/industries/healthcare',
-    '/industries/interior-design',
-    '/industries/event-management',
-    '/industries/real-estate',
+    { path: '/industries/healthcare', lastModified: currentDate },
+    { path: '/industries/interior-design', lastModified: currentDate },
+    { path: '/industries/event-management', lastModified: currentDate },
+    { path: '/industries/real-estate', lastModified: currentDate },
+    { path: '/industries/jewellery-gemstones', lastModified: '2026-12-25' },
+    { path: '/industries/hotels-resorts', lastModified: '2026-12-25' },
+    { path: '/industries/coaching-education', lastModified: '2026-12-25' },
   ].map((route) => ({
-    url: `${baseUrl}${route}`,
-    lastModified: currentDate,
+    url: `${baseUrl}${route.path}`,
+    lastModified: route.lastModified,
     changeFrequency: 'monthly',
     priority: 0.88,
   }));

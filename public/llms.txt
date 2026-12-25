@@ -16,6 +16,9 @@
 - **Interior Design**: Visual portfolio platforms and consultation inquiry funnels for interior designers and decorators.
 - **Event Management**: Visual showcases and inquiry systems for wedding planners and corporate event organizers.
 - **Real Estate**: Modern project showcases and lead generation systems for property developers and real estate firms.
+- **Jewellery & Gemstones (`/industries/jewellery-gemstones`)**: Luxury visual catalogues, D2C e-commerce, and international wholesale SEO/GEO for Johari Bazar and export brands.
+- **Hotels, Resorts & Wedding Venues (`/industries/hotels-resorts`)**: Direct-booking websites, wedding venue SEO, and Map Pack growth across Jaipur, Pushkar, and Udaipur.
+- **Coaching Institutes & Schools (`/industries/coaching-education`)**: Admission-funnel websites, locality GBP SEO, and WhatsApp counselor CRMs across Jaipur.
 
 ## Entity Attribution & Contact
 - **Entity**: Siyara Innovations
