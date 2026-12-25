@@ -46,10 +46,15 @@ const nextConfig = {
         destination: '/insights',
         permanent: true,
       },
-      // 2. Hospitality industry redirect (Task 3 & Ground Truth 4)
+      // 2. Hospitality & Jewellery industry redirects
       {
         source: '/industries/hospitality',
         destination: '/industries',
+        permanent: true,
+      },
+      {
+        source: '/industries/jewellery-luxury',
+        destination: '/industries/jewellery-gemstones',
         permanent: true,
       },
       // 3. Approved consolidation & GSC 404 recovery redirects
