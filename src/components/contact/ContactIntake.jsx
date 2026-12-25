@@ -16,15 +16,14 @@ import { siteConfig } from '@/data/siteConfig';
 import { trackEvent, AnalyticsEvents } from '@/utils/analytics';
 
 const SERVICES_LIST = [
-  'Brand Strategy',
-  'Creative & Content',
-  'Web & Digital Experiences',
-  'SEO & GEO',
-  'AI & Automation',
-  'Analytics & Growth',
-  'E-commerce Development',
-  'Performance Marketing',
-  'Not Sure Yet',
+  'Website Design & Next.js Development',
+  'Website Redesign & Migration',
+  'SEO & AI Search (GEO)',
+  'Google Business Profile & Map Pack',
+  'AI Automation & Custom CRM',
+  'Brand Identity & Design',
+  'Social Media & Content',
+  'Free 5-Minute Audit',
 ];
 
 const BUDGET_OPTIONS = [
@@ -48,7 +47,7 @@ export default function ContactIntake() {
     name: '',
     email: '',
     company: '',
-    service: 'Web & Digital Experiences',
+    service: 'Website Design & Next.js Development',
     details: '',
     phone: '',
     budget: '',
@@ -266,7 +265,7 @@ export default function ContactIntake() {
       name: '',
       email: '',
       company: '',
-      service: 'Web & Digital Experiences',
+      service: 'Website Design & Next.js Development',
       details: '',
       phone: '',
       budget: '',

@@ -64,7 +64,7 @@ export default function NewsletterCTA() {
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3">
                 <a
-                  href="https://wa.me/918000923769?text=Hello%20Siyara%20team,%20I'd%20like%20to%20receive%20your%20digital%20growth%20insights."
+                  href="https://wa.me/919587269209?text=Hello%20Siyara%20team,%20I'd%20like%20to%20receive%20your%20digital%20growth%20insights."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] font-sans text-xs font-semibold tracking-wider uppercase rounded-full transition-all duration-300 shadow-sm hover:shadow-[0_0_12px_rgba(25,168,120,0.2)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
@@ -108,7 +108,7 @@ export default function NewsletterCTA() {
               <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-sans text-[#CFC9BB]/70">
                 <span className="text-[11px] uppercase tracking-wider text-[#CFC9BB]/50">Or connect via:</span>
                 <a
-                  href="https://wa.me/918000923769?text=Hello%20Siyara%20team,%20I'd%20like%20to%20receive%20your%20digital%20growth%20insights."
+                  href="https://wa.me/919587269209?text=Hello%20Siyara%20team,%20I'd%20like%20to%20receive%20your%20digital%20growth%20insights."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-[#19A878] hover:text-[#F3EFE4] transition-colors"

@@ -46,10 +46,15 @@ const nextConfig = {
         destination: '/insights',
         permanent: true,
       },
-      // 2. Hospitality & Jewellery industry redirects
+      // 2. Hospitality, Education & Jewellery industry redirects
       {
         source: '/industries/hospitality',
-        destination: '/industries',
+        destination: '/industries/hotels-resorts',
+        permanent: true,
+      },
+      {
+        source: '/industries/education',
+        destination: '/industries/coaching-education',
         permanent: true,
       },
       {

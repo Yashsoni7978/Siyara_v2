@@ -18,6 +18,8 @@ export default function Navbar() {
   else if (pathname === '/services' || pathname.startsWith('/services')) currentPage = 'services';
   else if (pathname === '/industries' || pathname.startsWith('/industries')) currentPage = 'industries';
   else if (pathname === '/work' || pathname.startsWith('/work')) currentPage = 'work';
+  else if (pathname === '/pricing' || pathname.startsWith('/pricing')) currentPage = 'pricing';
+  else if (pathname === '/free-audit' || pathname.startsWith('/free-audit')) currentPage = 'free-audit';
   else if (pathname === '/contact' || pathname.startsWith('/contact')) currentPage = 'contact';
   else if (pathname.startsWith('/insights') || pathname.startsWith('/blog')) currentPage = 'insights';
 
@@ -41,6 +43,7 @@ export default function Navbar() {
     { name: 'INDUSTRIES', href: '/industries', id: 'industries' },
     { name: 'ABOUT', href: '/about', id: 'about' },
     { name: 'OUR WORK', href: '/work', id: 'work' },
+    { name: 'PRICING', href: '/pricing', id: 'pricing' },
     { name: 'INSIGHTS', href: '/insights', id: 'insights' },
     { name: 'CONTACT', href: '/contact', id: 'contact' },
   ];
@@ -126,7 +129,7 @@ export default function Navbar() {
           </Link>
 
           {/* CENTRE: Horizontal Navigation Links with Emerald Active Indicator */}
-          <nav aria-label="Main Navigation" className="flex items-center gap-6 xl:gap-8 relative z-10">
+          <nav aria-label="Main Navigation" className="flex items-center gap-5 xl:gap-7 relative z-10">
             {navLinks.map((link) => {
               const isActive = link.id === currentPage;
 
@@ -154,8 +157,15 @@ export default function Navbar() {
             })}
           </nav>
 
-          {/* RIGHT: Outlined Deep-Emerald CTA Button */}
-          <div className="relative z-10">
+          {/* RIGHT: Outlined Deep-Emerald CTA Buttons */}
+          <div className="relative z-10 flex items-center gap-2.5">
+            <Link
+              href="/free-audit"
+              onClick={(e) => handleLinkClick(e, { id: 'free-audit', href: '/free-audit' })}
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-lg border border-[#D9B45F]/35 hover:border-[#D9B45F] text-[#D9B45F] hover:text-[#F3EFE4] text-[10.5px] xl:text-[11px] font-sans font-semibold tracking-[0.14em] uppercase transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+            >
+              <span>Free Audit</span>
+            </Link>
             <Link
               href="/contact"
               onClick={(e) => handleLinkClick(e, { id: 'contact', href: '/contact' })}
@@ -211,11 +221,11 @@ export default function Navbar() {
           {/* Right: Tablet CTA & Minimal Hamburger */}
           <div className="flex items-center gap-3 relative z-10">
             <Link
-              href="/contact"
-              onClick={(e) => handleLinkClick(e, { id: 'contact', href: '/contact' })}
+              href="/free-audit"
+              onClick={(e) => handleLinkClick(e, { id: 'free-audit', href: '/free-audit' })}
               className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-[#0B5A43] hover:border-[#19A878] bg-[#063C2D]/35 text-[#F3EFE4] text-[10px] font-sans font-semibold tracking-[0.14em] uppercase transition-colors"
             >
-              <span>BOOK SESSION</span>
+              <span>Free Audit</span>
               <ArrowUpRight className="w-3 h-3" />
             </Link>
 
@@ -280,7 +290,15 @@ export default function Navbar() {
               })}
             </nav>
 
-            <div className="pt-6 mt-6 border-t border-[#0B5A43]/40">
+            <div className="pt-6 mt-6 border-t border-[#0B5A43]/40 flex flex-col gap-3">
+              <Link
+                href="/free-audit"
+                onClick={(e) => handleLinkClick(e, { id: 'free-audit', href: '/free-audit' })}
+                className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-[#D9B45F]/40 hover:border-[#D9B45F] text-[#D9B45F] text-xs font-sans font-semibold tracking-[0.16em] uppercase transition-all duration-300 min-h-[44px]"
+              >
+                <span>Free Audit</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </Link>
               <Link
                 href="/contact"
                 onClick={(e) => handleLinkClick(e, { id: 'contact', href: '/contact' })}

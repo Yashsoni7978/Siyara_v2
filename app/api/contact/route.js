@@ -32,15 +32,14 @@ function isRateLimited(ip) {
 
 // Approved Siyara Service Disciplines
 const APPROVED_SERVICES = [
-  'Brand Strategy',
-  'Creative & Content',
-  'Web & Digital Experiences',
-  'SEO & GEO',
-  'AI & Automation',
-  'Analytics & Growth',
-  'E-commerce Development',
-  'Performance Marketing',
-  'Not Sure Yet',
+  'Website Design & Next.js Development',
+  'Website Redesign & Migration',
+  'SEO & AI Search (GEO)',
+  'Google Business Profile & Map Pack',
+  'AI Automation & Custom CRM',
+  'Brand Identity & Design',
+  'Social Media & Content',
+  'Free 5-Minute Audit',
 ];
 
 export async function POST(request) {

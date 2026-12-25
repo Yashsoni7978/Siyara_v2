@@ -69,13 +69,21 @@ export default function FinalCTA() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '80px 0px' }}
           transition={{ duration: 0.5, delay: 0.05 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5"
+          className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-5"
         >
           <Link
             href="/contact"
             className="w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] gap-2.5 px-9 py-3.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] text-xs font-bold tracking-[0.18em] uppercase rounded-full transition-all duration-300 shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
           >
             <span>Start a Project</span>
+            <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
+          </Link>
+
+          <Link
+            href="/free-audit"
+            className="w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] gap-2.5 px-9 py-3.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] text-xs font-bold tracking-[0.18em] uppercase rounded-full transition-all duration-300 shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+          >
+            <span>Get Free 5-Min Audit</span>
             <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
           </Link>
 

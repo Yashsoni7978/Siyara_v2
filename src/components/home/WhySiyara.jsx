@@ -106,8 +106,7 @@ export default function WhySiyara() {
                 Why businesses<br />
                 pick us over<br />
                 <span className="italic font-roboto text-[#063C2D]">
-                  page builders
-                  <span className="text-[#D4AF37] font-normal not-italic">.</span>
+                  page builders<span className="text-[#D4AF37] font-normal not-italic">.</span>
                 </span>
               </h2>
             </div>
