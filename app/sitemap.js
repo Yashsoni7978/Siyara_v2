@@ -23,6 +23,7 @@ export default async function sitemap() {
     { path: '/digital-marketing-agency-rajasthan', priority: 0.88, changeFrequency: 'monthly', lastModified: '2026-12-26' },
     { path: '/nextjs-development-agency-india', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-26' },
     { path: '/white-label-partner', priority: 0.88, changeFrequency: 'monthly', lastModified: '2026-12-26' },
+    { path: '/best-seo-agency-jaipur', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-26' },
   ].map((route) => ({
     url: `${baseUrl}${route.path}`,
     lastModified: route.lastModified || currentDate,

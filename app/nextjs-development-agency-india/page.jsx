@@ -93,7 +93,7 @@ const pricing = [
   ['WordPress to Next.js Migration', '2 - 4 weeks', '₹45,000 - ₹1,50,000', '$850 - $3,000'],
   ['Custom CRM / Internal Tool', '3 - 6 weeks', '₹90,000 - ₹3,50,000', '$1,600 - $6,000'],
   ['SaaS MVP / Client Portal', '4 - 8 weeks', '₹1,50,000 - ₹5,00,000', '$2,800 - $9,000'],
-  ['E-Commerce Storefront', '3 - 5 weeks', '₹45,000 - ₹2,50,000', '$850 - $4,500'],
+  ['E-Commerce Storefront', '3 - 5 weeks', '₹85,000 - ₹2,50,000', '$1,500 - $4,500'],
   ['Technical SEO + GEO Architecture', '1 - 2 weeks', '₹20,000 - ₹60,000', '$400 - $1,100'],
 ];
 

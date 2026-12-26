@@ -1,444 +1,376 @@
-import React from 'react';
 import Link from 'next/link';
-import {
-  ArrowUpRight,
-  MessageCircle,
-  Code2,
-  Search,
-  MapPin,
-  Cpu,
-  ShieldCheck,
-  CheckCircle2,
-} from 'lucide-react';
-import JsonLd, { buildBreadcrumbs, buildFaqSchema } from '../../src/components/common/JsonLd';
-import { siteConfig } from '@/data/siteConfig';
+
+const URL = 'https://www.siyaradigitals.com/pricing';
+const WHATSAPP =
+  'https://wa.me/919587269209?text=Hi%20Siyara%20team%2C%20I%20want%20a%20written%20quote%20for%20a%20project.';
+const DESCRIPTION =
+  'Transparent INR and USD pricing for Next.js websites, e-commerce stores, custom CRMs, technical SEO, Google and Meta ads, and white-label builds.';
 
 export const metadata = {
-  title: 'Agency Pricing & Packages Jaipur',
-  description:
-    'Transparent pricing for website development, SEO & GEO, Google Business Profile management, and custom AI CRMs in Jaipur by Siyara Innovations.',
-  alternates: {
-    canonical: 'https://www.siyaradigitals.com/pricing',
-  },
+  title: 'Web, SEO & App Pricing (INR & USD)',
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  robots: { index: true, follow: true },
   openGraph: {
+    title: 'Web, SEO & App Pricing (INR & USD) | Siyara Innovations',
+    description: DESCRIPTION,
+    url: URL,
     type: 'website',
-    url: 'https://www.siyaradigitals.com/pricing',
-    siteName: 'Siyara Innovations',
-    title: 'Agency Pricing & Packages Jaipur | Siyara Innovations',
-    description:
-      'Transparent pricing for website development, SEO & GEO, Google Business Profile management, and custom AI CRMs in Jaipur by Siyara Innovations.',
     images: [
       {
-        url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
+        url: '/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Siyara Innovations Pricing & Packages Jaipur',
+        alt: 'Website, App, CRM and SEO Pricing - Siyara Innovations',
       },
     ],
-    locale: 'en_IN',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Agency Pricing & Packages Jaipur | Siyara Innovations',
-    description:
-      'Transparent pricing for website development, SEO & GEO, Google Business Profile management, and custom AI CRMs in Jaipur by Siyara Innovations.',
-    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
-const webPackages = [
+const trust = [
+  'Written Fixed-Scope Quotes',
+  'Direct Ad-Spend & Hosting Billing',
+  'Zero Per-Seat Lock-In',
+  '100% Code & Domain Ownership',
+];
+
+const tables = [
   {
-    name: 'Starter Business Site (3–6 pages)',
-    price: '₹10,000 – ₹22,000',
-    timeline: '1–2 weeks',
-    bestFor: 'Clinics, coaching centres, consultants, local shops',
+    id: 'websites',
+    title: 'Websites, redesigns and e-commerce',
+    intro: 'This is the usual Next.js website development cost in India for our fixed-scope work, with Shopify alongside.',
+    rows: [
+      ['Campaign / Offer Landing Page', '7 - 10 days', '₹20,000 - ₹45,000', '$400 - $850'],
+      ['Business Website / Redesign (Next.js)', '2 - 3 weeks', '₹40,000 - ₹1,50,000', '$750 - $3,000'],
+      ['WordPress / Wix / Webflow to Next.js Migration', '2 - 4 weeks', '₹45,000 - ₹1,50,000', '$850 - $3,000'],
+      ['Shopify D2C Storefront', '2 - 3 weeks', '₹45,000 - ₹1,10,000', '$850 - $2,000'],
+      ['Custom Next.js E-Commerce Store', '3 - 5 weeks', '₹85,000 - ₹2,50,000', '$1,500 - $4,500'],
+    ],
   },
   {
-    name: 'Growth / Custom Next.js Website (8–20 pages)',
-    price: '₹25,000 – ₹75,000',
-    timeline: '3–5 weeks',
-    bestFor: 'Hotels, event venues, exporters, B2B agencies, schools',
+    id: 'apps',
+    title: 'Web apps, SaaS MVPs and custom CRMs',
+    intro: 'Custom CRM development cost in India depends mostly on user roles, integrations and data cleanup.',
+    rows: [
+      ['Lead Capture & WhatsApp Webhook Setup', '5 - 10 days', '₹25,000 - ₹65,000', '$450 - $1,200'],
+      ['Workflow & AI Automation Sprint', '1 - 2 weeks', '₹30,000 - ₹85,000', '$550 - $1,600'],
+      ['Custom PostgreSQL CRM / Internal Portal', '3 - 6 weeks', '₹90,000 - ₹3,50,000', '$1,600 - $6,000'],
+      ['SaaS MVP / Client Portal', '4 - 8 weeks', '₹1,50,000 - ₹5,00,000', '$2,800 - $9,000'],
+      ['Cross-Platform Mobile App (React Native / PWA)', '6 - 10 weeks', '₹1,80,000 - ₹5,50,000', '$3,200 - $10,000'],
+    ],
   },
   {
-    name: 'E-Commerce Store (UPI, COD, GST)',
-    price: '₹45,000 – ₹1,50,000',
-    timeline: '4–8 weeks',
-    bestFor: 'Jewellery, textiles, handicrafts, Jaipur D2C brands',
+    id: 'marketing',
+    title: 'SEO, local maps and performance marketing',
+    intro: 'SEO and Google Ads retainer pricing in India, shown as our fee only. Ad spend is extra.',
+    rows: [
+      ['GBP Audit, Category & Profile Overhaul', '5 - 7 days', '₹12,000 - ₹25,000', '$250 - $500'],
+      ['Technical SEO, Schema & GEO Architecture', '1 - 2 weeks', '₹20,000 - ₹60,000', '$400 - $1,100'],
+      ['Monthly Local SEO & Map Pack Retainer', 'Monthly', '₹15,000 - ₹35,000/mo', '$300 - $650/mo'],
+      ['Full Technical SEO, Content & GEO Retainer', 'Monthly', '₹25,000 - ₹60,000/mo', '$500 - $1,100/mo'],
+      ['Google Ads or Meta Lead Ads (Single Channel)', 'Monthly', '₹20,000 - ₹50,000/mo', '$400 - $950/mo'],
+      ['Combined Google + Meta + Landing Page Retainer', 'Monthly', '₹35,000 - ₹75,000/mo', '$650 - $1,500/mo'],
+    ],
+  },
+  {
+    id: 'white-label',
+    title: 'White-label partner rates',
+    intro: 'White-label Next.js partner pricing for agencies that resell our work under their own brand.',
+    rows: [
+      ['Fixed-Scope Agency Partner Build', 'Per project', '₹25,000 - ₹1,20,000', '$450 - $2,200'],
+      ['Technical SEO & Migration Pack', '5 - 10 days', '₹15,000 - ₹45,000', '$300 - $850'],
+      ['Monthly White-Label Sprint Retainer', 'Monthly', '₹40,000 - ₹90,000/mo', '$800 - $1,800/mo'],
+    ],
   },
 ];
 
-const ownershipGuarantees = [
-  {
-    title: 'Domain & Hosting in Your Name',
-    desc: 'Every domain, cloud hosting account, and analytics property is registered under your company email—never locked inside an agency account.',
-  },
-  {
-    title: 'Full Source-Code Handover',
-    desc: 'Once final milestones clear, you receive full ownership of the GitHub repository, Next.js codebase, and PostgreSQL database.',
-  },
-  {
-    title: 'Itemized Renewal Transparency',
-    desc: 'Standard .in/.com domain renewals (₹800–₹1,500/year), reliable hosting (₹2,500–₹6,000/year), and optional AMC (₹2,000–₹15,000/month) are listed upfront.',
-  },
-  {
-    title: '18% GST Clearly Noted',
-    desc: 'All quoted ₹ ranges exclude standard 18% GST, which is itemized clearly on every formal invoice with zero surprise surcharges.',
-  },
+const factors = [
+  ['Pages and templates', 'Ten pages on two layouts cost less than ten different designs.'],
+  ['Content readiness', 'Final copy, photos and product data lower the price. Writing or cleaning them adds to it.'],
+  ['Integrations', 'Payment gateways, CRMs, WhatsApp and third-party APIs each need setup and failure testing.'],
+  ['Logins and roles', 'Every user type adds screens, permissions and checks.'],
+  ['Migration and data', 'Old URLs, redirects and messy records take careful work.'],
+  ['Deadline', 'A tight date may mean a smaller first release or a higher quote.'],
+];
+
+const thirdParty = [
+  ['GST', 'Added to INR amounts where it applies.'],
+  ['Ad spend', 'Paid by you to Google and Meta from accounts you own.'],
+  ['Domains, Vercel and hosting', 'Billed to your own accounts by the provider.'],
+  ['WhatsApp Business Platform', 'Message fees are charged according to Meta\'s current rates.'],
+  ['Shopify and payment gateways', 'Plan, app and transaction fees are set by those providers.'],
+  ['Other services', 'AI API usage, email, paid plugins, fonts and stock media, where used.'],
+];
+
+const milestones = [
+  ['40% to start', 'Paid after you approve the written scope. We book the dates.'],
+  ['30% at staging review', 'Paid when the working build is ready for your feedback.'],
+  ['30% before launch', 'Paid after approval. Code and access are then handed over.'],
+];
+
+const goodFit = [
+  'You want a written price and scope before work begins.',
+  'You can name one decision maker and give consolidated feedback.',
+  'You prefer to own your code, domain and ad accounts.',
+  'You have a budget range and a real deadline to share.',
+];
+
+const badFit = [
+  'You need the cheapest possible template site.',
+  'You want unlimited changes for a fixed fee.',
+  'You expect guaranteed rankings, leads or sales.',
+  'The scope cannot be agreed in writing.',
 ];
 
 const faqs = [
-  {
-    q: 'Are domain, hosting, and GST included in these website prices?',
-    a: 'No. Quoted project ranges cover design, engineering, and launch setup. Domain renewals (₹800–₹1,500/year), hosting (₹2,500–₹6,000/year), business email, and 18% GST are itemized separately so you know exact ongoing costs upfront.',
-  },
-  {
-    q: 'Do we get full ownership of our website code, domain, and database?',
-    a: 'Yes. Every domain, hosting account, GitHub repository, and database is set up in your name and transferred in full upon project completion with zero proprietary lock-in.',
-  },
-  {
-    q: 'How are payments structured for website or custom CRM projects?',
-    a: 'We work on milestone-based payments tied to written deliverables—typically split across project kickoff, design/staging approval, and final launch handover.',
-  },
-  {
-    q: 'Is monthly maintenance (AMC) mandatory after launch?',
-    a: 'No. Monthly maintenance (₹2,000–₹15,000/month depending on scope) is completely optional. Your site continues running cleanly on your own hosting even without an ongoing retainer.',
-  },
-  {
-    q: 'Can we combine website development with SEO, GEO, or GBP management?',
-    a: 'Yes. Most clients pair a custom Next.js website build with technical SEO, AI search (GEO) setup, or Jaipur Google Business Profile optimization so the site starts generating enquiries immediately after launch.',
-  },
+  [
+    'Why do you publish INR and USD price ranges instead of saying "contact for pricing"?',
+    'So you can check the budget fits before spending time on a call. A range is not a quote. The exact figure depends on your scope, content, integrations and deadline, and we confirm it in writing before work starts.',
+  ],
+  [
+    'How are project payments split across milestones?',
+    'Our standard split for projects is 40% to start, 30% at staging review and 30% before launch and handover. Your quote confirms the split. Monthly retainers are billed each month as set out in the agreement.',
+  ],
+  [
+    'Is GST included in the INR ranges, and how do international clients pay?',
+    'No. GST is added to INR prices where it applies. International clients are invoiced in USD, and the quote states the payment method and who covers bank or platform charges.',
+  ],
+  [
+    'Are ad spend, domains, hosting, and WhatsApp API fees included in these prices?',
+    'No. You pay those providers directly from your own accounts. This keeps our fee separate from third-party costs and lets you see exactly what each one charges.',
+  ],
+  [
+    'What happens if we need extra pages or features mid-project?',
+    'We describe the change, price it and tell you how it affects the date. Work on it starts after you approve in writing. You can also move it to a later phase.',
+  ],
+  [
+    'Do we get a bug-fix warranty and full code ownership after final payment?',
+    'Yes. Defects against the agreed scope are fixed at no extra charge for 14 days after launch. Custom code is yours after final payment. Open-source libraries and third-party products keep their own licences.',
+  ],
 ];
 
-export default function PricingPage() {
-  const pageUrl = 'https://www.siyaradigitals.com/pricing';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Web, SEO & App Pricing (INR & USD)', description: DESCRIPTION },
+    {
+      '@type': 'Service',
+      '@id': `${URL}#service`,
+      name: 'Web Development, CRM, SEO and Performance Marketing Services',
+      url: URL,
+      provider: { '@type': 'Organization', name: 'Siyara Innovations', url: 'https://www.siyaradigitals.com' },
+      areaServed: ['India', 'Worldwide'],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.siyaradigitals.com' },
+        { '@type': 'ListItem', position: 2, name: 'Pricing', item: URL },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+};
 
-  const webPageSchema = {
-    '@type': 'WebPage',
-    '@id': `${pageUrl}#webpage`,
-    url: pageUrl,
-    name: 'Agency Pricing & Packages Jaipur | Siyara Innovations',
-    description:
-      'Transparent pricing for website development, SEO & GEO, Google Business Profile management, and custom AI CRMs in Jaipur by Siyara Innovations.',
-    isPartOf: { '@id': 'https://www.siyaradigitals.com/#website' },
-    about: { '@id': 'https://www.siyaradigitals.com/#organization' },
-  };
+const wrap = 'mx-auto max-w-6xl px-5 sm:px-8';
+const h2 = 'max-w-3xl font-serif text-3xl leading-tight sm:text-4xl';
+const lead = 'mt-4 max-w-2xl text-base leading-7 opacity-80';
+const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B08D57]';
+const primary = `inline-block rounded-md bg-[#B08D57] px-6 py-3 font-semibold text-[#141414] ${focus}`;
+const secondary = `inline-block rounded-md border border-current px-6 py-3 font-semibold ${focus}`;
+const inline = `font-semibold underline underline-offset-4 ${focus}`;
 
-  const breadcrumbsSchema = buildBreadcrumbs([
-    { name: 'Home', url: 'https://www.siyaradigitals.com' },
-    { name: 'Pricing', url: pageUrl },
-  ]);
-
-  const offerCatalogSchema = {
-    '@type': 'OfferCatalog',
-    '@id': `${pageUrl}#offers`,
-    name: 'Siyara Innovations Web, SEO, GBP & Custom CRM Pricing (Jaipur, 2027)',
-    itemListElement: [
-      {
-        '@type': 'Offer',
-        name: 'Starter Business Website (3–6 pages)',
-        priceCurrency: 'INR',
-        price: '10000',
-        description: 'Starter 3–6 page business website (₹10,000 – ₹22,000, 1–2 weeks) excluding 18% GST.',
-        url: 'https://www.siyaradigitals.com/services/web-design-development',
-      },
-      {
-        '@type': 'Offer',
-        name: 'Growth / Custom Next.js Website (8–20 pages)',
-        priceCurrency: 'INR',
-        price: '25000',
-        description: 'Custom 8–20 page Next.js website (₹25,000 – ₹75,000, 3–5 weeks) excluding 18% GST.',
-        url: 'https://www.siyaradigitals.com/services/web-design-development',
-      },
-      {
-        '@type': 'Offer',
-        name: 'E-Commerce Store (UPI, COD, GST)',
-        priceCurrency: 'INR',
-        price: '45000',
-        description: 'E-commerce website with UPI, COD, and GST setup (₹45,000 – ₹1,50,000, 4–8 weeks) excluding 18% GST.',
-        url: 'https://www.siyaradigitals.com/services/web-design-development',
-      },
-      {
-        '@type': 'Offer',
-        name: 'Custom Web App / AI CRM & Workflow Automation',
-        priceCurrency: 'INR',
-        price: '100000',
-        description: 'Custom Next.js + PostgreSQL CRM, WhatsApp webhooks, and AI workflows starting at ₹1,00,000+ excluding 18% GST.',
-        url: 'https://www.siyaradigitals.com/services/ai-automation-crm',
-      },
-    ],
-  };
-
-  const faqSchema = buildFaqSchema(faqs);
-
-  const fullSchema = {
-    '@context': 'https://schema.org',
-    '@graph': [webPageSchema, breadcrumbsSchema, offerCatalogSchema, faqSchema],
-  };
-
+function Actions() {
   return (
-    <div className="bg-[#070A09] text-[#F3EFE3] min-h-screen pt-24 sm:pt-32 pb-20 sm:pb-24 selection:bg-[#071E18] selection:text-[#D9B45F]">
-      <JsonLd schema={fullSchema} />
+    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={primary}>
+        Ask for a quote on WhatsApp
+      </a>
+      <Link href="/contact" className={secondary}>
+        Send us your brief
+      </Link>
+    </div>
+  );
+}
 
-      {/* 1. HERO SECTION */}
-      <section className="relative px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-[600px] h-[320px] bg-gradient-to-b from-[#18A982]/15 via-[#071E18]/30 to-transparent blur-3xl pointer-events-none rounded-full" />
+export default function PricingPage() {
+  return (
+    <div className="bg-[#F7F3EA] text-[#141414]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
 
-        <div className="relative z-10 max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#D9B45F]/30 bg-[#071E18]/60 backdrop-blur-md mb-5 sm:mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#D9B45F] animate-pulse" />
-            <span className="text-[10px] sm:text-xs font-semibold tracking-[0.18em] sm:tracking-[0.2em] text-[#D9B45F] uppercase">
-              TRANSPARENT PRICING · JAIPUR &amp; INDIA
-            </span>
-          </div>
-
-          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-[#F3EFE3] leading-[1.15] mb-5 sm:mb-6 break-words">
-            Transparent Digital &amp; Web Agency Pricing in Jaipur
-          </h1>
-
-          <p className="font-sans text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            Business websites at Siyara Innovations start at ₹10,000–₹22,000 for starter sites, ₹25,000–₹75,000 for custom Next.js builds, ₹45,000–₹1,50,000 for e-commerce, and ₹1,00,000+ for custom AI CRMs (all excluding 18% GST). Every project includes a written itemized scope and 100% client ownership of domains, hosting, and source code.
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} pt-28 pb-20 sm:pt-36 sm:pb-28`}>
+          <p className="text-sm font-semibold tracking-widest text-[#C7C7C7]">
+            TRANSPARENT PRICING • INDIA (INR) &amp; INTERNATIONAL (USD)
           </p>
-
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
-            <Link
-              href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <span>Request Itemized Quote</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <a
-              href={siteConfig.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Chat on WhatsApp</span>
-            </a>
+          <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-tight sm:text-6xl">
+            Transparent Website, App, CRM and SEO Pricing in INR and USD
+          </h1>
+          <div className="mt-6 max-w-2xl space-y-4 text-lg leading-8">
+            <p>
+              Here is what our work usually costs. Use these ranges to plan, then ask for a fixed-scope
+              web development quote that states what you get, when and for how much.
+            </p>
+            <p>
+              Web development pricing in Jaipur varies widely because scopes do. Compare what is
+              included, who owns the result and what is billed on top, not only the first number.
+            </p>
           </div>
-        </div>
-      </section>
-
-      {/* 2. 4 CORE PRICING BLOCKS */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-6xl mx-auto mb-16 sm:mb-24 space-y-8">
-        {/* Block 1: Website & E-Commerce */}
-        <div className="p-6 sm:p-10 rounded-2xl sm:rounded-3xl bg-[#0D1412] border border-[#0C6B52]/40 shadow-2xl">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#063C2D] border border-[#D9B45F]/30 flex items-center justify-center text-[#D9B45F]">
-                <Code2 className="w-5 h-5" />
-              </div>
-              <div>
-                <span className="text-[11px] font-sans font-semibold tracking-[0.18em] text-[#D9B45F] uppercase block">
-                  01 · ONE-TIME PROJECT BUILDS
-                </span>
-                <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
-                  Website &amp; E-Commerce Development
-                </h2>
-              </div>
-            </div>
-            <Link
-              href="/services/web-design-development"
-              className="text-xs font-semibold uppercase tracking-[0.15em] text-[#D9B45F] hover:text-[#E8C979] inline-flex items-center gap-1.5"
-            >
-              <span>View Web Design Scope</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {webPackages.map((pkg) => (
-              <div key={pkg.name} className="p-5 sm:p-6 rounded-xl bg-[#070A09]/70 border border-white/10 flex flex-col justify-between">
-                <div>
-                  <h3 className="font-serif text-lg text-[#F3EFE3] mb-2">{pkg.name}</h3>
-                  <div className="font-sans text-xl sm:text-2xl font-bold text-[#D9B45F] mb-1">
-                    {pkg.price}
-                  </div>
-                  <div className="text-xs text-[#A5B8AA] mb-3">Timeline: {pkg.timeline} · Excl. 18% GST</div>
-                </div>
-                <p className="text-xs text-[#9D9B91] font-light leading-relaxed border-t border-white/10 pt-3">
-                  Best for: {pkg.bestFor}
-                </p>
-              </div>
+          <Actions />
+          <ul className="mt-12 grid border-t border-[#B08D57] sm:grid-cols-2 lg:grid-cols-4">
+            {trust.map((item) => (
+              <li key={item} className="border-b border-[#B08D57]/40 py-4 pr-4 text-sm font-medium">
+                {item}
+              </li>
             ))}
-          </div>
-        </div>
-
-        {/* Blocks 2, 3, 4 */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
-          {/* Block 2: SEO & GEO */}
-          <div className="p-6 sm:p-8 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/40 flex flex-col justify-between">
-            <div>
-              <div className="w-10 h-10 rounded-xl bg-[#063C2D] border border-[#D9B45F]/30 flex items-center justify-center text-[#D9B45F] mb-5">
-                <Search className="w-5 h-5" />
-              </div>
-              <span className="text-[10px] font-sans font-semibold tracking-[0.18em] text-[#D9B45F] uppercase block mb-1">
-                02 · MONTHLY RETAINERS
-              </span>
-              <h2 className="font-serif text-2xl text-[#F3EFE3] font-normal mb-2">
-                SEO &amp; AI Search (GEO)
-              </h2>
-              <p className="text-xs sm:text-sm text-[#D9B45F] font-semibold mb-3">
-                Monthly retainers starting with a written audit scope
-              </p>
-              <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-5">
-                Technical Search Console fixes, SSR/Schema.org cleanup, llms.txt setup, high-intent content, and monthly AI citation checks across ChatGPT, Perplexity, and Google AI Overviews.
-              </p>
-            </div>
-            <Link
-              href="/services/seo-services"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.15em] text-[#D9B45F] hover:text-[#E8C979] pt-4 border-t border-[#0C6B52]/30"
-            >
-              <span>Explore SEO &amp; GEO Services</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-
-          {/* Block 3: GBP & Map Pack */}
-          <div className="p-6 sm:p-8 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/40 flex flex-col justify-between">
-            <div>
-              <div className="w-10 h-10 rounded-xl bg-[#063C2D] border border-[#D9B45F]/30 flex items-center justify-center text-[#D9B45F] mb-5">
-                <MapPin className="w-5 h-5" />
-              </div>
-              <span className="text-[10px] font-sans font-semibold tracking-[0.18em] text-[#D9B45F] uppercase block mb-1">
-                03 · LOCAL MAP PACK
-              </span>
-              <h2 className="font-serif text-2xl text-[#F3EFE3] font-normal mb-2">
-                Google Business Profile SEO
-              </h2>
-              <p className="text-xs sm:text-sm text-[#D9B45F] font-semibold mb-3">
-                One-time Jaipur GBP overhaul + monthly growth option
-              </p>
-              <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-5">
-                Primary/secondary category fixes, Jaipur locality targeting, Services buildout, review response workflows, NAP citation parity, and UTM-tracked Map Pack reporting.
-              </p>
-            </div>
-            <Link
-              href="/services/google-business-profile-jaipur"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.15em] text-[#D9B45F] hover:text-[#E8C979] pt-4 border-t border-[#0C6B52]/30"
-            >
-              <span>Explore Jaipur GBP Service</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-
-          {/* Block 4: Custom AI CRM */}
-          <div className="p-6 sm:p-8 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/40 flex flex-col justify-between">
-            <div>
-              <div className="w-10 h-10 rounded-xl bg-[#063C2D] border border-[#D9B45F]/30 flex items-center justify-center text-[#D9B45F] mb-5">
-                <Cpu className="w-5 h-5" />
-              </div>
-              <span className="text-[10px] font-sans font-semibold tracking-[0.18em] text-[#D9B45F] uppercase block mb-1">
-                04 · CUSTOM SYSTEMS
-              </span>
-              <h2 className="font-serif text-2xl text-[#F3EFE3] font-normal mb-2">
-                AI CRM &amp; Automations
-              </h2>
-              <p className="text-xs sm:text-sm text-[#D9B45F] font-semibold mb-3">
-                ₹1,00,000+ for full custom portals/CRMs (6–14 weeks)
-              </p>
-              <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light mb-5">
-                Modular WhatsApp/ad webhooks or full custom Next.js + PostgreSQL role-based CRMs with AI follow-up drafts and stale-lead alerts—zero per-seat SaaS lock-in.
-              </p>
-            </div>
-            <Link
-              href="/services/ai-automation-crm"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.15em] text-[#D9B45F] hover:text-[#E8C979] pt-4 border-t border-[#0C6B52]/30"
-            >
-              <span>Explore Custom AI CRM</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
+          </ul>
         </div>
       </section>
 
-      {/* 3. ZERO HIDDEN COSTS OWNERSHIP STRIP */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-6xl mx-auto mb-16 sm:mb-24">
-        <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0B110F] border border-[#D9B45F]/30">
-          <div className="flex items-center gap-2.5 mb-3">
-            <ShieldCheck className="w-5 h-5 text-[#D9B45F]" />
-            <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase">
-              ZERO HIDDEN COSTS
-            </span>
+      <nav aria-label="Pricing sections" className={`${wrap} pt-12`}>
+        <ul className="flex flex-wrap gap-x-8 gap-y-3">
+          {tables.map((t) => (
+            <li key={t.id}>
+              <a href={`#${t.id}`} className={inline}>{t.title}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      {tables.map((t) => (
+        <section key={t.id} id={t.id} className={`${wrap} scroll-mt-28 py-12`}>
+          <h2 className={h2}>{t.title}</h2>
+          <p className={lead}>{t.intro}</p>
+          <div className="mt-8 overflow-x-auto border border-[#141414]">
+            <table className="w-full min-w-[680px] table-fixed border-collapse bg-white text-left">
+              <caption className="sr-only">{t.title}: timelines and prices</caption>
+              <thead className="bg-[#141414] text-[#F7F3EA]">
+                <tr>
+                  <th scope="col" className="w-2/5 p-4 font-semibold">Scope</th>
+                  <th scope="col" className="p-4 font-semibold">Timeline</th>
+                  <th scope="col" className="p-4 font-semibold">India (INR)</th>
+                  <th scope="col" className="p-4 font-semibold">International (USD)</th>
+                </tr>
+              </thead>
+              <tbody>
+                {t.rows.map(([name, time, inr, usd]) => (
+                  <tr key={name} className="border-t border-[#C7C7C7]">
+                    <th scope="row" className="p-4 font-semibold">{name}</th>
+                    <td className="p-4 whitespace-nowrap">{time}</td>
+                    <td className="p-4 whitespace-nowrap">{inr}</td>
+                    <td className="p-4 whitespace-nowrap">{usd}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
-          <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal mb-8">
-            What stays in your name on every project
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {ownershipGuarantees.map((item) => (
-              <div key={item.title} className="flex items-start gap-3">
-                <CheckCircle2 className="w-4 h-4 text-[#D9B45F] shrink-0 mt-1" />
-                <div>
-                  <h3 className="font-serif text-base sm:text-lg text-[#F3EFE3] mb-1">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
+          {t.id === 'white-label' && (
+            <p className="mt-4">
+              <Link href="/white-label-partner" className={inline}>How our white-label partnership works</Link>
+            </p>
+          )}
+        </section>
+      ))}
+
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>What moves a quote up or down</h2>
+          <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+            {factors.map(([title, body]) => (
+              <li key={title} className="border-b border-[#C7C7C7] py-5">
+                <h3 className="font-semibold">{title}</h3>
+                <p className="mt-1 leading-7">{body}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>What is billed directly by third parties</h2>
+        <p className={lead}>These are not inside our ranges.</p>
+        <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+          {thirdParty.map(([title, body]) => (
+            <li key={title} className="border-b border-[#C7C7C7] py-5">
+              <h3 className="font-semibold">{title}</h3>
+              <p className="mt-1 leading-7">{body}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="bg-[#141414] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Milestone payments for projects</h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-3">
+            {milestones.map(([title, body]) => (
+              <li key={title} className="border-t border-[#B08D57] pt-4">
+                <h3 className="font-serif text-2xl text-[#B08D57]">{title}</h3>
+                <p className="mt-2 leading-7">{body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Good fit and not a fit</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {[
+              ['Good fit', goodFit, 'border-[#0F3D2E]'],
+              ['Not a fit', badFit, 'border-[#C7C7C7]'],
+            ].map(([title, items, border]) => (
+              <div key={title} className={`border-2 p-6 sm:p-8 ${border}`}>
+                <h3 className="font-serif text-2xl">{title}</h3>
+                <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 4. FREQUENTLY ASKED QUESTIONS */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto mb-16 sm:mb-24">
-        <div className="text-center mb-10 sm:mb-12">
-          <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase mb-2 block">
-            PRICING FAQS
-          </span>
-          <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
-            Common questions about quotes, GST &amp; ownership
-          </h2>
-        </div>
-
-        <div className="space-y-4">
-          {faqs.map((faq, idx) => (
-            <div key={idx} className="p-5 sm:p-6 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30">
-              <h3 className="font-serif text-base sm:text-lg text-[#F3EFE3] font-normal mb-2">
-                {faq.q}
-              </h3>
-              <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-                {faq.a}
-              </p>
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Pricing questions</h2>
+        <div className="mt-10 max-w-3xl divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+          {faqs.map(([q, a]) => (
+            <div key={q} className="py-6">
+              <h3 className="font-serif text-xl">{q}</h3>
+              <p className="mt-3 leading-7">{a}</p>
             </div>
           ))}
         </div>
       </section>
 
-      {/* 5. RELATED GUIDES & SERVICES + CLOSING CTA */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#063C2D] via-[#071E18] to-[#070A09] border border-[#D9B45F]/40 text-center relative overflow-hidden shadow-2xl">
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal mb-4">
-            Want a written, itemized quote for your project?
-          </h2>
-          <p className="font-sans text-xs sm:text-base text-[#ECE7D8]/80 max-w-xl mx-auto mb-6 font-light leading-relaxed">
-            Read our{' '}
-            <Link href="/insights/website-development-cost-jaipur-2027" className="text-[#D9B45F] underline">
-              2027 Jaipur Website Cost Guide
-            </Link>{' '}
-            or share your requirements directly for a fixed-scope proposal within 24 hours.
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Get a written quote for your scope</h2>
+          <p className="mt-4 max-w-2xl leading-7">
+            Tell us what you need, your deadline and your budget range. We will say what fits.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
-            <Link
-              href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <span>Request Itemized Quote</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <a
-              href={siteConfig.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Chat on WhatsApp</span>
-            </a>
-          </div>
+          <Actions />
+          <nav aria-label="Related pages" className="mt-12 border-t border-[#B08D57] pt-6">
+            <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm underline underline-offset-4">
+              <li><Link href="/free-audit" className={focus}>Request a free site audit</Link></li>
+              <li><Link href="/nextjs-development-agency-india" className={focus}>Next.js development in India</Link></li>
+              <li><Link href="/white-label-partner" className={focus}>For agencies</Link></li>
+              <li><Link href="/case-studies" className={focus}>Case studies</Link></li>
+            </ul>
+          </nav>
         </div>
       </section>
     </div>

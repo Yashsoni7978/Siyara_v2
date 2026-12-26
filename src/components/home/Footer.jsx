@@ -7,6 +7,7 @@ export default function Footer() {
   const servicesLinks = [
     { name: 'Website Design & Development', href: '/services/web-design-development' },
     { name: 'Search Engine Optimization (SEO)', href: '/services/seo-services' },
+    { name: 'Best SEO Agency in Jaipur', href: '/best-seo-agency-jaipur' },
     { name: 'Social Media Marketing', href: '/services/social-media-marketing' },
     { name: 'Brand Strategy & Identity', href: '/services/branding' },
     { name: 'AI Automation & Custom CRM', href: '/services/ai-automation-crm' },
