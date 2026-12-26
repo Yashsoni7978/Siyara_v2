@@ -252,6 +252,10 @@ export default function IndustriesHubPage() {
             <Link href="/industries/coaching-education" className="hover:underline">
               Coaching &amp; Education
             </Link>
+            <span className="text-[#0C6B52]">·</span>
+            <Link href="/industries/saas-b2b" className="hover:underline">
+              SaaS &amp; B2B
+            </Link>
           </div>
         </div>
 

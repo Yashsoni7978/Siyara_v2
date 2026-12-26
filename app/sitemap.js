@@ -21,6 +21,8 @@ export default async function sitemap() {
     { path: '/free-audit', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-26' },
     { path: '/case-studies', priority: 0.88, changeFrequency: 'monthly', lastModified: '2026-12-26' },
     { path: '/digital-marketing-agency-rajasthan', priority: 0.88, changeFrequency: 'monthly', lastModified: '2026-12-26' },
+    { path: '/nextjs-development-agency-india', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-26' },
+    { path: '/white-label-partner', priority: 0.88, changeFrequency: 'monthly', lastModified: '2026-12-26' },
   ].map((route) => ({
     url: `${baseUrl}${route.path}`,
     lastModified: route.lastModified || currentDate,
@@ -56,6 +58,7 @@ export default async function sitemap() {
     { path: '/industries/jewellery-gemstones', lastModified: '2026-12-25' },
     { path: '/industries/hotels-resorts', lastModified: '2026-12-25' },
     { path: '/industries/coaching-education', lastModified: '2026-12-25' },
+    { path: '/industries/saas-b2b', lastModified: '2026-12-26' },
   ].map((route) => ({
     url: `${baseUrl}${route.path}`,
     lastModified: route.lastModified,

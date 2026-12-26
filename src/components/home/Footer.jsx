@@ -25,6 +25,7 @@ export default function Footer() {
     { name: 'Jewellery & Gemstones', href: '/industries/jewellery-gemstones' },
     { name: 'Hotels, Resorts & Venues', href: '/industries/hotels-resorts' },
     { name: 'Coaching & Education', href: '/industries/coaching-education' },
+    { name: 'SaaS & B2B', href: '/industries/saas-b2b' },
   ];
 
   const companyLinks = [
@@ -33,6 +34,8 @@ export default function Footer() {
     { name: 'Technical Case Studies', href: '/case-studies' },
     { name: 'Pricing & Packages', href: '/pricing' },
     { name: 'Free Website Audit', href: '/free-audit' },
+    { name: 'Next.js Agency India', href: '/nextjs-development-agency-india' },
+    { name: 'White-Label Partner', href: '/white-label-partner' },
     { name: 'Rajasthan Agency', href: '/digital-marketing-agency-rajasthan' },
     { name: 'Insights & Editorial', href: '/insights' },
     { name: 'Frequently Asked Questions', href: '/faq' },

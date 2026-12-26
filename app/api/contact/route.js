@@ -42,6 +42,7 @@ const APPROVED_SERVICES = [
   'E-Commerce Website Development',
   'Web & Mobile App Development',
   'Performance Marketing (Google & Meta Ads)',
+  'White-Label Engineering Partner',
   'Free 5-Minute Audit',
 ];
 

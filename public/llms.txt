@@ -11,6 +11,8 @@
 - **Portfolio & Case Studies**: https://www.siyaradigitals.com/work
 - **Technical Case Studies & Architecture**: https://www.siyaradigitals.com/case-studies — Verifiable engineering breakdowns across Next.js SSR/GEO, custom PostgreSQL lead CRMs, and Jaipur Map Pack attribution.
 - **Digital Marketing Agency in Rajasthan**: https://www.siyaradigitals.com/digital-marketing-agency-rajasthan — Web development, SEO, GEO, and CRM services across Jaipur, Udaipur, Jodhpur, Ajmer, Pushkar, Kota, Bikaner, and Alwar.
+- **Next.js Development Agency in India**: https://www.siyaradigitals.com/nextjs-development-agency-india — Dedicated Next.js, React, and PostgreSQL engineering team for fast websites, SaaS MVPs, and custom CRMs across India and globally.
+- **White-Label Partner for Agencies**: https://www.siyaradigitals.com/white-label-partner — NDA-backed white-label Next.js development and technical SEO for marketing agencies and design studios.
 - **Insights & Guides**: https://www.siyaradigitals.com/insights
 - **About Studio**: https://www.siyaradigitals.com/about
 - **Contact & Discovery Call**: https://www.siyaradigitals.com/contact
@@ -36,6 +38,7 @@
 - **Jewellery & Gemstones**: https://www.siyaradigitals.com/industries/jewellery-gemstones — Luxury visual catalogues, D2C e-commerce, and international wholesale SEO/GEO for Johari Bazar and export brands.
 - **Hotels, Resorts & Wedding Venues**: https://www.siyaradigitals.com/industries/hotels-resorts — Direct-booking websites, wedding venue SEO, and Map Pack growth across Jaipur, Pushkar, and Udaipur.
 - **Coaching Institutes & Schools**: https://www.siyaradigitals.com/industries/coaching-education — Admission-funnel websites, locality GBP SEO, and WhatsApp counselor CRMs across Jaipur.
+- **SaaS & B2B Companies**: https://www.siyaradigitals.com/industries/saas-b2b — Next.js marketing sites, technical SEO, AI search (GEO), and custom MVP engineering for SaaS and B2B teams.
 
 ## Key Guides & Commercial Resources
 - **Website Development Cost in Jaipur (2027)**: https://www.siyaradigitals.com/insights/website-development-cost-jaipur-2027
