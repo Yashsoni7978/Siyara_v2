@@ -1,431 +1,398 @@
-import React from 'react';
 import Link from 'next/link';
-import {
-  ArrowUpRight,
-  MessageCircle,
-  Cpu,
-  CheckCircle2,
-  Webhook,
-  Sparkles,
-  BellRing,
-  FileSpreadsheet,
-  Database,
-  Users,
-} from 'lucide-react';
-import JsonLd, { buildBreadcrumbs, buildServiceSchema, buildFaqSchema } from '../../../src/components/common/JsonLd';
-import { siteConfig } from '@/data/siteConfig';
+
+const URL = 'https://www.siyaradigitals.com/services/ai-automation-crm';
+const WHATSAPP =
+  'https://wa.me/919587269209?text=Hi%20Siyara%20team%2C%20I%20want%20to%20discuss%20a%20custom%20CRM%20or%20workflow%20automation.';
+const DESCRIPTION =
+  'Custom PostgreSQL CRMs, WhatsApp Business lead routing, and practical AI workflow automation built in Jaipur for Indian and global sales teams.';
 
 export const metadata = {
-  title: 'AI Automation & Custom CRM in Jaipur',
-  description:
-    'Custom Next.js CRMs, WhatsApp lead webhooks, and AI workflow automation in Jaipur by Siyara Innovations. Built for Indian agencies and SMBs.',
-  alternates: {
-    canonical: 'https://www.siyaradigitals.com/services/ai-automation-crm',
-  },
+  title: 'AI Automation & Custom CRM India',
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  robots: { index: true, follow: true },
   openGraph: {
+    title: 'AI Automation & Custom CRM India | Siyara Innovations',
+    description: DESCRIPTION,
+    url: URL,
     type: 'website',
-    url: 'https://www.siyaradigitals.com/services/ai-automation-crm',
-    siteName: 'Siyara Innovations',
-    title: 'AI Automation & Custom CRM in Jaipur | Siyara Innovations',
-    description:
-      'Custom Next.js CRMs, WhatsApp lead webhooks, and AI workflow automation in Jaipur by Siyara Innovations. Built for Indian agencies and SMBs.',
     images: [
       {
-        url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
+        url: '/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'AI Automation & Custom CRM in Jaipur · Siyara Innovations',
+        alt: 'AI Automation and Custom CRM Development India - Siyara Innovations',
       },
     ],
-    locale: 'en_IN',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'AI Automation & Custom CRM in Jaipur | Siyara Innovations',
-    description:
-      'Custom Next.js CRMs, WhatsApp lead webhooks, and AI workflow automation in Jaipur by Siyara Innovations. Built for Indian agencies and SMBs.',
-    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
-const capabilities = [
+const trust = [
+  'PostgreSQL & Prisma CRMs',
+  'WhatsApp & Webhook Routing',
+  'Zero Per-Seat SaaS Lock-In',
+  '100% Code & Data Ownership',
+];
+
+const pains = [
   {
-    icon: Users,
-    title: '1. Custom Role-Based CRMs',
-    desc: 'Dedicated admin and calling/sales workspaces, Kanban pipelines, lead scoring, and daily target tracking built around your exact sales process.',
+    title: 'Leads arrive in too many places',
+    body: 'Website forms go to email, Meta leads sit in a download, referrals come on WhatsApp and someone keeps a private spreadsheet. The same person gets two calls, or none, and nobody can say which list is correct.',
   },
   {
-    icon: Webhook,
-    title: '2. WhatsApp & Inbound Lead Webhooks',
-    desc: 'Instant lead capture from website forms, Meta/Google ads, and portals directly into your pipeline with zero manual copy-paste.',
+    title: 'Follow-up depends on memory',
+    body: 'A salesperson promises to call on Thursday and writes it nowhere. A quote goes out and is never chased. When that person is on leave or resigns, the history and the next step leave with them.',
   },
   {
-    icon: Sparkles,
-    title: '3. AI Lead Drafting & Note Summarization',
-    desc: 'Built-in AI assistance for follow-up drafts, call-note summaries, and smart pipeline filtering so reps spend time closing instead of typing.',
-  },
-  {
-    icon: BellRing,
-    title: '4. Automated Reminders & Stale-Lead Alerts',
-    desc: 'Scheduled alerts when hot leads go untouched, plus one-tap mobile calling and WhatsApp templates for faster response times.',
-  },
-  {
-    icon: FileSpreadsheet,
-    title: '5. Quote Generation & CSV/Bulk Operations',
-    desc: 'Fast itemized quote workflows, bulk status updates, and clean reporting exports without fighting slow spreadsheets.',
-  },
-  {
-    icon: Database,
-    title: '6. Full Code & Database Ownership',
-    desc: 'Deployed on your own infrastructure with zero per-seat SaaS lock-in fees as your team scales across Jaipur and India.',
+    title: 'The subscription does not fit',
+    body: 'You pay for every seat and for features nobody opens. The stage you need sits in a higher plan or a workaround, so the team goes back to Excel and the CRM becomes a second job.',
   },
 ];
 
-const processSteps = [
+const services = [
   {
-    step: '01',
-    title: 'Workflow Audit',
-    desc: 'We map how leads currently arrive, where follow-ups stall, and what your sales or calling team needs on a single screen.',
+    name: 'Inbound lead webhook automation',
+    time: '5 - 10 days',
+    body: 'Website forms and Meta lead ads flow into one sheet or CRM, with source, duplicate checks and an alert to the right person. WhatsApp Business API lead routing uses approved templates and recorded consent.',
+    ask: 'Send us: your forms, ad account access and assignment rules.',
   },
   {
-    step: '02',
-    title: 'Schema & UI Design',
-    desc: 'We design the PostgreSQL database structure and role-based Next.js views for admins and sales reps before writing production code.',
+    name: 'Sales follow-up and quote automation',
+    time: '1 - 2 weeks',
+    body: 'Reminders for untouched leads, scheduled follow-ups, quote drafts from your price list and manager alerts. A person approves anything that carries a price or a commitment.',
+    ask: 'Send us: sales stages, price list and a sample quote.',
   },
   {
-    step: '03',
-    title: 'Webhook & AI Integration',
-    desc: 'We connect website forms, Meta/Google lead forms, WhatsApp notifications, and AI drafting or summary tools, then test every edge case.',
+    name: 'Practical AI workflow steps',
+    time: '1 - 2 weeks',
+    body: 'As an AI workflow automation agency in Jaipur, we use AI where the input is messy: summarising enquiries, sorting messages, pulling fields from documents and drafting replies for review.',
+    ask: 'Send us: real sample messages or files with private details removed.',
   },
   {
-    step: '04',
-    title: 'Team Onboarding & Handover',
-    desc: 'We deploy to your cloud accounts, onboard your team, and hand over full source code, database credentials, and documentation.',
+    name: 'Custom PostgreSQL CRM and operations portal',
+    time: '3 - 6 weeks',
+    body: 'A Next.js PostgreSQL CRM with your stages, roles, quotes, tasks, visit or job tracking and reports. Custom CRM development in India that starts with the screens your team uses daily.',
+    ask: 'Send us: current spreadsheets, user list and the reports you need.',
   },
 ];
 
-const idealFor = [
-  {
-    title: 'Digital & Marketing Agencies',
-    desc: 'Track inbound client briefs, itemized proposals, retainers, and follow-up reminders without paying per-seat SaaS fees.',
-  },
-  {
-    title: 'Real Estate Developers & Brokers',
-    desc: 'Route Meta and Google ad enquiries straight into a mobile-ready pipeline with project tags, site-visit reminders, and WhatsApp templates.',
-  },
-  {
-    title: 'Clinics & Healthcare Teams',
-    desc: 'Keep reception and counselling desks synced on patient callbacks, treatment enquiries, and follow-up schedules.',
-  },
-  {
-    title: 'Coaching Centres & Service SMBs',
-    desc: 'Replace messy Google Sheets with role-based counsellor views, daily call targets, and automated stale-lead alerts.',
-  },
+const pricing = [
+  ['Lead Capture & WhatsApp Webhook Setup', '5 - 10 days', '₹25,000 - ₹65,000', '$450 - $1,200'],
+  ['Workflow & AI Automation Sprint', '1 - 2 weeks', '₹30,000 - ₹85,000', '$550 - $1,600'],
+  ['Custom PostgreSQL CRM / Operations Portal', '3 - 6 weeks', '₹90,000 - ₹3,50,000', '$1,600 - $6,000'],
+  ['Monthly Automation & CRM Maintenance', 'Monthly', '₹20,000 - ₹50,000/mo', '$400 - $950/mo'],
+];
+
+const steps = [
+  ['Map the Current Process', 'We follow one lead from first message to payment and note every manual copy and delay.'],
+  ['Agree Scope & Data', 'You approve fields, roles, integrations, price and what stays manual in the first release.'],
+  ['Build on Test Data', 'We build on staging with sample records, so no real customer is messaged by mistake.'],
+  ['Test Failures & Train', 'We break connections on purpose, check alerts and walk your team through daily use.'],
+  ['Launch & Hand Over', 'We import records, switch on live sources and give you code, access and notes.'],
+];
+
+const checklist = [
+  ['Database in your account', 'PostgreSQL with schema and migrations, plus a way to export your records.'],
+  ['Source code', 'A GitHub repository you control, with no secrets committed.'],
+  ['Roles and access', 'Each user sees what their job needs, and leavers can be removed quickly.'],
+  ['Failure alerts and logs', 'Failed webhooks and messages are recorded and someone is told.'],
+  ['Backups', 'A backup schedule and a restore that has been tried once before launch.'],
+  ['Working notes', 'Which services are connected, who bills them and what to do when one stops.'],
+];
+
+const goodFit = [
+  'Sales teams losing track of leads across forms, chats and spreadsheets.',
+  'Businesses whose process does not fit a standard CRM without workarounds.',
+  'Operations teams that repeat the same copy and paste work every day.',
+  'Owners who can name one person to own the system and its data.',
+];
+
+const badFit = [
+  'A small team that is happy on a free or low-cost CRM plan.',
+  'Bulk messaging to bought or scraped phone numbers.',
+  'AI that replies, quotes or decides with nobody checking important cases.',
+  'A process that changes daily and has not been agreed inside the team.',
 ];
 
 const faqs = [
-  {
-    q: 'Why build a custom CRM instead of paying monthly for HubSpot or Zoho?',
-    a: 'Off-the-shelf CRMs charge per user seat every month and force your team through dozens of tabs you never use. A custom Next.js and PostgreSQL CRM gives your sales and calling team only the screens they need, connects directly to your WhatsApp and ad webhooks, and runs on your own infrastructure with zero per-seat lock-in.',
-  },
-  {
-    q: 'Can you connect our website forms, Google Ads, and WhatsApp directly into the CRM?',
-    a: 'Yes. We build webhook endpoints that capture submissions from your website, Meta Lead Ads, Google Ads forms, and landing pages in real time, then trigger WhatsApp alerts and assign the lead inside your CRM immediately.',
-  },
-  {
-    q: 'How long does it take to build and launch a custom CRM or AI workflow?',
-    a: 'A focused custom CRM with role-based workspaces, webhooks, and WhatsApp templates typically takes 4 to 8 weeks from workflow audit to team onboarding, depending on integrations and reporting requirements.',
-  },
-  {
-    q: 'Will we own the source code and database once the project is delivered?',
-    a: 'Yes. Upon milestone completion, you receive full ownership of the GitHub repository, Next.js codebase, and PostgreSQL database hosted on your own cloud accounts.',
-  },
-  {
-    q: 'Can you add AI features like call-note summaries or automated follow-up drafts later?',
-    a: 'Yes. Because the CRM is custom-built, we can add AI lead drafting, call-note summarization, or smart pipeline filtering either in the initial build or as modular upgrades once your team is using the core workflow.',
-  },
+  [
+    'When should a business build a custom CRM instead of paying per seat for Zoho or HubSpot?',
+    'Build when seat costs keep rising, your process needs workarounds or you need it tied to your own product or operations. Stay with Zoho or HubSpot if a standard plan already fits. Compare two or three years of subscription against the build, hosting and maintenance before deciding.',
+  ],
+  [
+    'How does automated WhatsApp lead routing work without getting our number banned?',
+    'We use the official WhatsApp Business Platform, message only people who opted in, use approved templates where required, offer a way to stop and hand over to a person. This follows the rules and lowers risk. No one can promise a number will never be limited, because Meta watches quality and complaints.',
+  ],
+  [
+    'What practical AI tasks actually save time for a sales or operations team?',
+    'Summarising long enquiries, tagging leads by need, extracting details from documents, drafting follow-ups and searching your own notes. These work best when a person checks the output. Fixed rules are cheaper and more reliable for assignment and reminders, so we use AI only where rules fall short.',
+  ],
+  [
+    'Can you connect our website forms, Meta lead ads, and existing spreadsheets into one pipeline?',
+    'Yes, in most cases. Forms and Meta lead ads can post to one database through webhooks, and existing sheets can be cleaned and imported. We agree how duplicates are matched first. Tools without an API or export may need a manual step.',
+  ],
+  [
+    'Who owns the PostgreSQL database, customer records, and source code?',
+    'You do. Customer records are yours throughout, and the code is yours once the agreed fee is paid. We can build inside your accounts from the start. Third-party platforms and open-source libraries keep their own terms.',
+  ],
+  [
+    'What happens if a webhook or third-party API fails after launch?',
+    'The system should log the failure, retry where it is safe and alert a named person, so the lead can be followed up by hand. Outages at Meta, an AI provider or a host are outside our control. Ongoing fixes are covered by the maintenance plan if you take it.',
+  ],
 ];
 
-export default function AiAutomationCrmPage() {
-  const breadcrumbsSchema = buildBreadcrumbs([
-    { name: 'Home', url: 'https://www.siyaradigitals.com' },
-    { name: 'Services', url: 'https://www.siyaradigitals.com/services' },
-    { name: 'AI Automation & Custom CRM', url: 'https://www.siyaradigitals.com/services/ai-automation-crm' },
-  ]);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${URL}#service`,
+      name: 'Custom CRM Development and AI Workflow Automation',
+      serviceType: 'CRM development and business process automation',
+      description: DESCRIPTION,
+      url: URL,
+      provider: { '@type': 'Organization', name: 'Siyara Innovations', url: 'https://www.siyaradigitals.com' },
+      areaServed: ['Jaipur', 'India', 'Worldwide'],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.siyaradigitals.com' },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.siyaradigitals.com/services' },
+        { '@type': 'ListItem', position: 3, name: 'AI Automation & CRM', item: URL },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+};
 
-  const serviceSchema = {
-    ...buildServiceSchema({
-      name: 'AI Automation & Custom CRM Development in Jaipur',
-      serviceType: 'Custom CRM Development & AI Workflow Automation',
-      description:
-        'Custom Next.js CRMs, WhatsApp lead webhooks, and AI workflow automation in Jaipur by Siyara Innovations. Built for Indian agencies and SMBs.',
-      url: 'https://www.siyaradigitals.com/services/ai-automation-crm',
-    }),
-    areaServed: [
-      { '@type': 'City', name: 'Jaipur' },
-      { '@type': 'Country', name: 'India' },
-      'Worldwide',
-    ],
-  };
+const wrap = 'mx-auto max-w-6xl px-5 sm:px-8';
+const h2 = 'max-w-3xl font-serif text-3xl leading-tight sm:text-4xl';
+const lead = 'mt-4 max-w-2xl text-base leading-7 opacity-80';
+const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B08D57]';
+const primary = `inline-block rounded-md bg-[#B08D57] px-6 py-3 font-semibold text-[#141414] ${focus}`;
+const secondary = `inline-block rounded-md border border-current px-6 py-3 font-semibold ${focus}`;
+const inline = `font-semibold underline underline-offset-4 ${focus}`;
 
-  const faqSchema = buildFaqSchema(faqs);
-
-  const fullSchema = {
-    '@context': 'https://schema.org',
-    '@graph': [breadcrumbsSchema, serviceSchema, faqSchema],
-  };
-
+function Actions() {
   return (
-    <div className="bg-[#070A09] text-[#F3EFE3] min-h-screen pt-24 sm:pt-32 pb-20 sm:pb-24 selection:bg-[#071E18] selection:text-[#D9B45F]">
-      <JsonLd schema={fullSchema} />
+    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={primary}>
+        Discuss your workflow on WhatsApp
+      </a>
+      <Link href="/contact" className={secondary}>
+        Send us your brief
+      </Link>
+    </div>
+  );
+}
 
-      {/* 1. HERO SECTION */}
-      <section className="relative px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-[600px] h-[320px] bg-gradient-to-b from-[#18A982]/15 via-[#071E18]/30 to-transparent blur-3xl pointer-events-none rounded-full" />
+export default function AiAutomationCrmPage() {
+  return (
+    <div className="bg-[#F7F3EA] text-[#141414]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
 
-        <div className="relative z-10 max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#D9B45F]/30 bg-[#071E18]/60 backdrop-blur-md mb-5 sm:mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#D9B45F] animate-pulse" />
-            <span className="text-[10px] sm:text-xs font-semibold tracking-[0.18em] sm:tracking-[0.2em] text-[#D9B45F] uppercase">
-              CUSTOM CRM &amp; AI WORKFLOWS · JAIPUR &amp; INDIA
-            </span>
-          </div>
-
-          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-[#F3EFE3] leading-[1.15] mb-5 sm:mb-6 break-words">
-            AI Automation &amp; Custom CRM Development in Jaipur
-          </h1>
-
-          <p className="font-sans text-sm sm:text-lg text-[#9D9B91] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light">
-            Siyara Innovations builds lightweight, zero-bloat custom CRMs in Next.js and PostgreSQL paired with WhatsApp lead webhooks and practical AI follow-up workflows, tailored for Indian sales teams without per-seat SaaS fees.
+      {/* 1. Hero */}
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} pt-28 pb-20 sm:pt-36 sm:pb-28`}>
+          <p className="text-sm font-semibold tracking-widest text-[#C7C7C7]">
+            CUSTOM CRM &amp; PRACTICAL AI AUTOMATION • JAIPUR &amp; INDIA
           </p>
-
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
-            <a
-              href={siteConfig.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Chat on WhatsApp</span>
-            </a>
-            <Link
-              href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 min-h-[44px] bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <span>Scope Your Custom CRM</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
+          <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-tight sm:text-6xl">
+            Custom CRM Development and Practical AI Workflow Automation
+          </h1>
+          <div className="mt-6 max-w-2xl space-y-4 text-lg leading-8">
+            <p>
+              Most sales problems we are asked to automate are simple to describe. A lead came in,
+              nobody owned it and the follow-up was forgotten. We build the system that records it,
+              assigns it and keeps asking until someone acts.
+            </p>
+            <p>
+              Siyara Innovations is based in Jaipur and builds CRMs and automation for sales and
+              operations teams in India and abroad. AI is used where it saves real time, not on every
+              screen.
+            </p>
           </div>
+          <Actions />
+          <ul className="mt-12 grid border-t border-[#B08D57] sm:grid-cols-2 lg:grid-cols-4">
+            {trust.map((item) => (
+              <li key={item} className="border-b border-[#B08D57]/40 py-4 pr-4 text-sm font-medium">
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* 2. 6 CORE CAPABILITIES */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-6xl mx-auto mb-16 sm:mb-24">
-        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase mb-2 block">
-            CORE CAPABILITIES
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            Six things we build into your sales &amp; lead system
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {capabilities.map((cap) => {
-            const Icon = cap.icon;
-            return (
-              <div
-                key={cap.title}
-                className="p-6 sm:p-8 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/40 flex flex-col justify-between"
-              >
-                <div>
-                  <div className="w-10 h-10 rounded-xl bg-[#063C2D] border border-[#D9B45F]/30 flex items-center justify-center text-[#D9B45F] mb-5">
-                    <Icon className="w-5 h-5" />
-                  </div>
-                  <h3 className="font-serif text-xl text-[#F3EFE3] font-normal mb-3">
-                    {cap.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-                    {cap.desc}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* 3. 4-STEP BUILD PROCESS */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-6xl mx-auto mb-16 sm:mb-24">
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase mb-2 block">
-            BUILD PROCESS
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            From messy spreadsheets to a live team CRM
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {processSteps.map((item) => (
-            <div
-              key={item.step}
-              className="p-6 rounded-2xl bg-[#0B110F] border border-[#D9B45F]/25"
-            >
-              <span className="text-xs font-mono font-bold text-[#D9B45F] block mb-3">
-                {item.step}
-              </span>
-              <h3 className="font-serif text-lg text-[#F3EFE3] mb-2">{item.title}</h3>
-              <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-                {item.desc}
-              </p>
-            </div>
+      {/* 2. Pain points */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Where sales and operations work breaks down</h2>
+        <p className={lead}>Fix the process first. Software then keeps people to it.</p>
+        <div className="mt-10 grid gap-8 md:grid-cols-3">
+          {pains.map((p) => (
+            <article key={p.title} className="border-t-4 border-[#0F3D2E] pt-5">
+              <h3 className="font-serif text-xl">{p.title}</h3>
+              <p className="mt-3 leading-7">{p.body}</p>
+            </article>
           ))}
         </div>
       </section>
 
-      {/* 4. WHO IT IS BUILT FOR */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-5xl mx-auto mb-16 sm:mb-24">
-        <div className="p-6 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-[#0D1412] border border-[#0C6B52]/40">
-          <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase block mb-2">
-            WHO IT&apos;S BUILT FOR
-          </span>
-          <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal mb-6">
-            Teams outgrowing spreadsheets and expensive per-seat CRMs
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {idealFor.map((item) => (
-              <div key={item.title} className="flex items-start gap-3">
-                <CheckCircle2 className="w-4 h-4 text-[#D9B45F] shrink-0 mt-1" />
+      {/* 3. Services */}
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>What we build</h2>
+          <p className={lead}>Start small with lead capture, or replace the spreadsheet altogether.</p>
+          <div className="mt-10 divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+            {services.map((s) => (
+              <article key={s.name} className="grid gap-3 py-8 md:grid-cols-[1fr_2fr] md:gap-10">
                 <div>
-                  <h3 className="font-serif text-base sm:text-lg text-[#F3EFE3] mb-1">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed">
-                    {item.desc}
-                  </p>
+                  <h3 className="font-serif text-xl">{s.name}</h3>
+                  <p className="mt-2 font-semibold text-[#0F3D2E]">{s.time}</p>
                 </div>
+                <div className="leading-7">
+                  <p>{s.body}</p>
+                  <p className="mt-2 text-sm font-medium">{s.ask}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p className="mt-8 leading-7">
+            Related:{' '}
+            <Link href="/services/app-development-jaipur" className={inline}>app development in Jaipur</Link>,{' '}
+            <Link href="/nextjs-development-agency-india" className={inline}>Next.js development</Link>,{' '}
+            <Link href="/industries/real-estate" className={inline}>real estate CRM</Link> and{' '}
+            <Link href="/industries/saas-b2b" className={inline}>SaaS and B2B</Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* 4. Pricing */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>CRM and automation pricing in INR and USD</h2>
+        <p className={lead}>
+          Planning ranges. Integrations, user roles, data cleanup and testing decide the quote.
+        </p>
+        <div className="mt-10 overflow-x-auto border border-[#141414]">
+          <table className="w-full min-w-[640px] border-collapse bg-white text-left">
+            <caption className="sr-only">CRM and automation pricing in INR and USD</caption>
+            <thead className="bg-[#141414] text-[#F7F3EA]">
+              <tr>
+                {['Scope', 'Timeline or billing', 'India (INR)', 'International (USD)'].map((h) => (
+                  <th key={h} scope="col" className="p-4 font-semibold">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {pricing.map(([name, time, inr, usd]) => (
+                <tr key={name} className="border-t border-[#C7C7C7]">
+                  <th scope="row" className="p-4 font-semibold">{name}</th>
+                  <td className="p-4 whitespace-nowrap">{time}</td>
+                  <td className="p-4 whitespace-nowrap">{inr}</td>
+                  <td className="p-4 whitespace-nowrap">{usd}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 text-sm leading-6">
+          GST is added where it applies. You pay WhatsApp Business Platform message fees, OpenAI or
+          other LLM API usage, and hosting and database bills directly. See{' '}
+          <Link href="/pricing" className={inline}>all pricing</Link>.
+        </p>
+      </section>
+
+      {/* 5. Workflow */}
+      <section className="bg-[#141414] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Five steps from messy process to working system</h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-5 md:gap-5">
+            {steps.map(([title, body], i) => (
+              <li key={title} className="border-t border-[#B08D57] pt-4">
+                <span className="font-serif text-3xl text-[#B08D57]">0{i + 1}</span>
+                <h3 className="mt-3 font-semibold">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#C7C7C7]">{body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 6. Handover */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>What you own at handover</h2>
+        <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+          {checklist.map(([title, body]) => (
+            <li key={title} className="border-b border-[#C7C7C7] py-5">
+              <h3 className="font-semibold">{title}</h3>
+              <p className="mt-1 leading-7">{body}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* 7. Fit */}
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Who this is for, and who it is not for</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {[
+              ['Good fit', goodFit, 'border-[#0F3D2E]'],
+              ['Not a fit', badFit, 'border-[#C7C7C7]'],
+            ].map(([title, items, border]) => (
+              <div key={title} className={`border-2 p-6 sm:p-8 ${border}`}>
+                <h3 className="font-serif text-2xl">{title}</h3>
+                <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 5. FREQUENTLY ASKED QUESTIONS */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto mb-16 sm:mb-24">
-        <div className="text-center mb-10 sm:mb-12">
-          <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase mb-2 block">
-            COMMON QUESTIONS
-          </span>
-          <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
-            Questions about custom CRMs &amp; AI automation
-          </h2>
-        </div>
-
-        <div className="space-y-4">
-          {faqs.map((faq, idx) => (
-            <div key={idx} className="p-5 sm:p-6 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30">
-              <h3 className="font-serif text-base sm:text-lg text-[#F3EFE3] font-normal mb-2">
-                {faq.q}
-              </h3>
-              <p className="text-xs sm:text-sm text-[#9D9B91] leading-relaxed font-light">
-                {faq.a}
-              </p>
+      {/* 8. FAQs */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>CRM and automation questions, answered plainly</h2>
+        <div className="mt-10 max-w-3xl divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+          {faqs.map(([q, a]) => (
+            <div key={q} className="py-6">
+              <h3 className="font-serif text-xl">{q}</h3>
+              <p className="mt-3 leading-7">{a}</p>
             </div>
           ))}
         </div>
       </section>
 
-      {/* 6. RELATED GUIDES & SERVICES */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto mb-16 sm:mb-24">
-        <div className="text-center mb-8">
-          <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase mb-2 block">
-            RELATED RESOURCES
-          </span>
-          <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] font-normal">
-            Connected guides &amp; services
-          </h2>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <Link
-            href="/insights/website-development-cost-jaipur-2027"
-            className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
-          >
-            <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              Website Development Cost in Jaipur (2027)
-            </h3>
-            <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              Real 2027 ₹ pricing bands for custom websites, e-commerce stores, and custom CRM portals.
-            </p>
-          </Link>
-
-          <Link
-            href="/insights/generative-engine-optimization-geo-guide-india"
-            className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
-          >
-            <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              GEO Guide for Indian Brands (2027)
-            </h3>
-            <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              How clean SSR HTML, Schema.org graphs, and llms.txt earn AI search citations.
-            </p>
-          </Link>
-
-          <Link
-            href="/services/web-design-development"
-            className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
-          >
-            <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              Custom Web Design &amp; Next.js Development
-            </h3>
-            <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              Fast mobile-first websites engineered to feed qualified enquiries straight into your CRM.
-            </p>
-          </Link>
-
-          <Link
-            href="/services/seo-services"
-            className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
-          >
-            <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] transition-colors mb-2">
-              Technical SEO &amp; AI Search Services
-            </h3>
-            <p className="text-xs text-[#9D9B91] font-light leading-relaxed">
-              Organic Google Search, Map Pack, and AI answer visibility that keeps your pipeline full.
-            </p>
-          </Link>
-        </div>
-      </section>
-
-      {/* 7. CLOSING CTA */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#063C2D] via-[#071E18] to-[#070A09] border border-[#D9B45F]/40 text-center relative overflow-hidden shadow-2xl">
-          <Cpu className="w-8 h-8 text-[#D9B45F] mx-auto mb-4" />
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal mb-4">
-            Ready to replace messy spreadsheets with a CRM you own?
-          </h2>
-          <p className="font-sans text-xs sm:text-base text-[#ECE7D8]/80 max-w-xl mx-auto mb-8 font-light leading-relaxed">
-            Tell us how your team tracks enquiries today, and we will share a clear scope, timeline, and fixed-price proposal.
+      {/* 9. Final CTA */}
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Show us the spreadsheet your team works from</h2>
+          <p className="mt-4 max-w-2xl leading-7">
+            Remove private customer details, then tell us who uses it and where leads get lost. We
+            will say whether a small automation or a full CRM makes more sense.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
-            <a
-              href={siteConfig.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Chat on WhatsApp</span>
-            </a>
-            <Link
-              href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <span>Contact Our Team</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-          </div>
+          <Actions />
+          <nav aria-label="Related pages" className="mt-12 border-t border-[#B08D57] pt-6">
+            <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm underline underline-offset-4">
+              <li><Link href="/free-audit" className={focus}>Request a free site audit</Link></li>
+              <li><Link href="/pricing" className={focus}>Pricing</Link></li>
+              <li><Link href="/case-studies" className={focus}>Case studies</Link></li>
+              <li><Link href="/contact" className={focus}>Contact Siyara</Link></li>
+            </ul>
+          </nav>
         </div>
       </section>
     </div>

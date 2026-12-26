@@ -1,290 +1,398 @@
-import React from 'react';
 import Link from 'next/link';
-import {
-  ArrowUpRight,
-  MessageCircle,
-  Target,
-  Search,
-  Share2,
-  Layout,
-  Activity,
-  Filter,
-  ShieldCheck,
-} from 'lucide-react';
-import JsonLd, {
-  buildBreadcrumbs,
-  buildServiceSchema,
-  buildFaqSchema,
-} from '../../../src/components/common/JsonLd';
-import { siteConfig } from '@/data/siteConfig';
+
+const URL = 'https://www.siyaradigitals.com/services/performance-marketing-jaipur';
+const WHATSAPP =
+  'https://wa.me/919587269209?text=Hi%20Siyara%20team%2C%20I%20want%20to%20discuss%20Google%20or%20Meta%20ads%20for%20my%20business.';
+const DESCRIPTION =
+  'Performance marketing, Google Search Ads, and Meta Lead Ads in Jaipur with dedicated landing pages, call tracking, and direct ad-account ownership.';
 
 export const metadata = {
   title: 'Google & Meta Ads Agency in Jaipur',
-  description:
-    'Performance marketing, Google Search Ads, and Meta Lead Ads in Jaipur with dedicated landing pages, call tracking, and direct ad-account ownership.',
-  alternates: {
-    canonical: 'https://www.siyaradigitals.com/services/performance-marketing-jaipur',
-  },
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  robots: { index: true, follow: true },
   openGraph: {
-    type: 'website',
-    url: 'https://www.siyaradigitals.com/services/performance-marketing-jaipur',
-    siteName: 'Siyara Innovations',
     title: 'Google & Meta Ads Agency in Jaipur | Siyara Innovations',
-    description:
-      'Performance marketing, Google Search Ads, and Meta Lead Ads in Jaipur with dedicated landing pages, call tracking, and direct ad-account ownership.',
+    description: DESCRIPTION,
+    url: URL,
+    type: 'website',
     images: [
       {
-        url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
+        url: '/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Google & Meta Ads Agency in Jaipur · Siyara Innovations',
+        alt: 'Google and Meta Ads Agency in Jaipur - Siyara Innovations',
       },
     ],
-    locale: 'en_IN',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Google & Meta Ads Agency in Jaipur | Siyara Innovations',
-    description:
-      'Performance marketing, Google Search Ads, and Meta Lead Ads in Jaipur with dedicated landing pages, call tracking, and direct ad-account ownership.',
-    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
-const deliverables = [
+const trust = [
+  'Direct Ad-Account Ownership',
+  'Dedicated Fast Landing Pages',
+  'GA4, Pixel & Call Tracking',
+  'Weekly Plain-English Reports',
+];
+
+const leaks = [
   {
-    icon: Search,
-    title: '1. High-Intent Google Search & Call Ads',
-    desc: 'Target local buyers actively searching for your service in Jaipur, with exact-match keywords and call-only extensions.',
+    title: 'Every ad lands on the homepage',
+    body: 'Someone searches for one service and arrives on a page about everything. They have to hunt for the offer, the area you serve and a way to contact you. Many go back and tap the next result, after you paid for the visit.',
   },
   {
-    icon: Share2,
-    title: '2. Meta Lead & Retargeting Campaigns',
-    desc: 'Instagram and Facebook campaigns built with clear offers, instant lead forms, and website visitor retargeting.',
+    title: 'Nobody knows which ad worked',
+    body: 'The phone rings and WhatsApp buzzes, but no source is recorded. The monthly report shows impressions and clicks. You cannot tell which keyword or creative brought a paying customer, so budget decisions become guesses.',
   },
   {
-    icon: Layout,
-    title: '3. Dedicated Fast-Loading Landing Pages',
-    desc: 'Never send paid clicks to a slow homepage. We pair campaigns with focused landing pages built to convert mobile traffic.',
-  },
-  {
-    icon: Activity,
-    title: '4. GA4, Meta Pixel & WhatsApp Tracking',
-    desc: 'Track real phone calls, form submissions, and WhatsApp clicks so every rupee of ad spend ties back to actual enquiries.',
-  },
-  {
-    icon: Filter,
-    title: '5. Negative Keyword & Junk-Lead Filtering',
-    desc: 'Weekly search-term audits and qualifying form questions that cut irrelevant clicks and low-intent leads.',
-  },
-  {
-    icon: ShieldCheck,
-    title: '6. Direct Ad-Account Ownership & Reporting',
-    desc: 'You pay Google and Meta directly from your own ad account and receive plain-English weekly cost-per-lead reports.',
+    title: 'Leads arrive and nobody replies',
+    body: 'Meta lead forms sit in a download file until someone remembers them. By evening the person has forgotten filling the form or bought elsewhere. The ad gets blamed for a follow-up problem.',
   },
 ];
 
-const sectors = [
-  'Clinics & Healthcare',
-  'Coaching & Schools',
-  'Hotels & Wedding Venues',
-  'Real Estate',
-  'D2C & Jewellery Brands',
+const services = [
+  {
+    name: 'Google Search and call ads',
+    time: 'Monthly management',
+    body: 'As a Google Ads agency in Jaipur, we target people already searching for what you sell. We set keywords, locations, schedules and negative terms, and check real search queries to cut wasted spend.',
+    ask: 'Send us: priority services, service areas, budget and business hours.',
+  },
+  {
+    name: 'Meta lead ads on Instagram and Facebook',
+    time: 'Monthly management',
+    body: 'A Meta lead ads agency in Jaipur has to earn attention from people who were not searching. We test offers, creative and audiences, and add qualifying questions so sales gets more context than a name.',
+    ask: 'Send us: offer, photos or videos, page access and past results.',
+  },
+  {
+    name: 'Landing page and conversion tracking',
+    time: '7 - 10 days',
+    body: 'One fast page per offer, with matching headline, proof, form, call button and WhatsApp button. Conversion events are set up and tested before the first rupee of ad spend.',
+    ask: 'Send us: copy points, brand files, real customer proof and domain access.',
+  },
+  {
+    name: 'WhatsApp and CRM lead routing',
+    time: 'Scoped separately',
+    body: 'New form leads are sent to your CRM or sheet and the right person is alerted. Automated WhatsApp messages use the WhatsApp Business Platform, approved templates and customer consent.',
+    ask: 'Send us: your CRM or lead sheet and who handles which enquiries.',
+  },
+];
+
+const pricing = [
+  ['Campaign Setup + Dedicated Landing Page', '7 - 10 days', '₹20,000 - ₹45,000', '$400 - $850'],
+  ['Google Search & Call Ads Management', 'Monthly', '₹20,000 - ₹50,000/mo', '$400 - $950/mo'],
+  ['Meta (Instagram & Facebook) Lead Ads', 'Monthly', '₹20,000 - ₹50,000/mo', '$400 - $950/mo'],
+  ['Combined Google + Meta + Landing Page Retainer', 'Monthly', '₹35,000 - ₹75,000/mo', '$650 - $1,500/mo'],
+];
+
+const steps = [
+  ['Offer & Numbers', 'We ask what you sell, what a customer is worth, which areas you serve and who answers enquiries.'],
+  ['Written Plan & Quote', 'You get the channels, management fee, suggested ad budget, what we will measure and what is excluded.'],
+  ['Page & Tracking Build', 'We build the landing page and set up GA4, Meta Pixel, call and WhatsApp click events.'],
+  ['Launch & Watch', 'Campaigns go live with a controlled budget. We check search terms, form quality and delivery early.'],
+  ['Weekly Report & Changes', 'You see spend, enquiries and cost per enquiry in plain English, with what we will change next.'],
+];
+
+const reportItems = [
+  ['Spend by campaign', 'What Google and Meta charged, matched to the accounts you can open yourself.'],
+  ['Enquiries by source', 'Forms, call taps and WhatsApp clicks, shown separately because they are not equal.'],
+  ['Lead quality', 'How many your team marked as relevant, visited or bought. This needs your team to update status.'],
+  ['Wasted spend', 'Search terms, placements or audiences we stopped paying for.'],
+  ['Next actions', 'What changes this week and why, in a few lines.'],
+  ['Honest gaps', 'Anything tracking cannot see, such as a customer who saves your number and calls later.'],
+];
+
+const goodFit = [
+  'Jaipur and Indian businesses with a clear offer and a defined service area.',
+  'Teams that call or message new leads quickly.',
+  'Owners who want to see their own ad accounts and spend.',
+  'Businesses ready to test for a few months and adjust from evidence.',
+];
+
+const badFit = [
+  'Anyone who needs guaranteed sales, lead counts or ROAS.',
+  'A budget that only covers the management fee and leaves little for ads.',
+  'Offers that break Google or Meta advertising policies.',
+  'Teams with nobody assigned to answer enquiries.',
 ];
 
 const faqs = [
-  {
-    q: 'Do we pay Google and Meta directly, or does the ad budget go through your agency?',
-    a: 'You pay Google and Meta directly from your own company ad account and card. You see every rupee spent in real time, and we charge a separate transparent management fee.',
-  },
-  {
-    q: 'What minimum monthly ad budget works for local lead generation in Jaipur?',
-    a: 'For most Jaipur local service categories, ₹15,000 - ₹30,000/month in direct ad spend is enough to gather reliable data and generate steady calls or WhatsApp enquiries.',
-  },
-  {
-    q: 'Do you build landing pages for our Google and Meta ad campaigns?',
-    a: 'Yes. Sending paid traffic to a slow generic homepage wastes ad spend. We design fast Next.js landing pages matched directly to each ad group.',
-  },
-  {
-    q: 'How do you track whether ads are generating real phone calls and WhatsApp leads?',
-    a: 'We configure GA4 events, Google Ads conversion tags, Meta Pixel events, and UTM parameters on every WhatsApp and form CTA.',
-  },
+  [
+    'Do we pay Google and Meta directly for ad spend?',
+    'Yes. Ad spend is billed by Google and Meta to your own payment method, inside accounts you own. Our management fee is invoiced separately and ad spend is never bundled into it. If we stop working together, the accounts and campaign history stay with you.',
+  ],
+  [
+    'What is a realistic minimum monthly ad budget in Jaipur?',
+    'As a planning figure, start with about ₹20,000 - ₹30,000 a month per platform, on top of management. Competitive categories such as real estate, education or healthcare can need more. With a small budget, we would rather run one platform properly than split it across two.',
+  ],
+  [
+    'Do you build fast landing pages for our ads?',
+    'Yes. We build a dedicated page for the offer, written for mobile first, with a form, call button and WhatsApp button. Setup with a campaign usually takes 7 - 10 days once we have content and access.',
+  ],
+  [
+    'How are calls and WhatsApp clicks tracked?',
+    'Taps on call and WhatsApp buttons are recorded as events in GA4 and, where relevant, sent to Google Ads and Meta. A tap is not a completed conversation. Where call reporting is available we add call duration, and your team confirms which enquiries were real.',
+  ],
+  [
+    'How do you filter junk leads?',
+    'We tighten locations and search terms, add negative keywords, ask qualifying questions on forms and screen duplicates and spam. Your team marks lead quality and we adjust from that. No setup removes every weak lead.',
+  ],
+  [
+    'Why do you not promise a guaranteed ROAS or lead count?',
+    'Results depend on your price, offer, season, competitors and how fast your team follows up, and ad auctions change daily. We can promise the work: what we set up, what we check, what we report and what we change.',
+  ],
 ];
 
-export default function PerformanceMarketingJaipurPage() {
-  const pageUrl = 'https://www.siyaradigitals.com/services/performance-marketing-jaipur';
-
-  const serviceSchema = {
-    ...buildServiceSchema({
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${URL}#service`,
       name: 'Performance Marketing, Google Ads and Meta Ads in Jaipur',
-      serviceType: 'Performance Marketing & Paid Lead Generation',
-      description:
-        'Performance marketing, Google Search Ads, and Meta Lead Ads in Jaipur with dedicated landing pages, call tracking, and direct ad-account ownership.',
-      url: pageUrl,
-    }),
-    areaServed: [
-      { '@type': 'City', name: 'Jaipur' },
-      { '@type': 'State', name: 'Rajasthan' },
-      { '@type': 'Country', name: 'India' },
-    ],
-  };
+      serviceType: 'Performance marketing',
+      description: DESCRIPTION,
+      url: URL,
+      provider: { '@type': 'Organization', name: 'Siyara Innovations', url: 'https://www.siyaradigitals.com' },
+      areaServed: ['Jaipur', 'India'],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.siyaradigitals.com' },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.siyaradigitals.com/services' },
+        { '@type': 'ListItem', position: 3, name: 'Performance Marketing Jaipur', item: URL },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+};
 
-  const breadcrumbsSchema = buildBreadcrumbs([
-    { name: 'Home', url: 'https://www.siyaradigitals.com' },
-    { name: 'Services', url: 'https://www.siyaradigitals.com/services' },
-    { name: 'Google & Meta Ads Agency in Jaipur', url: pageUrl },
-  ]);
+const wrap = 'mx-auto max-w-6xl px-5 sm:px-8';
+const h2 = 'max-w-3xl font-serif text-3xl leading-tight sm:text-4xl';
+const lead = 'mt-4 max-w-2xl text-base leading-7 opacity-80';
+const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B08D57]';
+const primary = `inline-block rounded-md bg-[#B08D57] px-6 py-3 font-semibold text-[#141414] ${focus}`;
+const secondary = `inline-block rounded-md border border-current px-6 py-3 font-semibold ${focus}`;
+const inline = `font-semibold underline underline-offset-4 ${focus}`;
 
-  const faqSchema = buildFaqSchema(faqs);
-
-  const schemaGraph = {
-    '@context': 'https://schema.org',
-    '@graph': [serviceSchema, breadcrumbsSchema, faqSchema].filter(Boolean),
-  };
-
+function Actions() {
   return (
-    <div className="min-h-screen bg-[#070A09] text-[#F3EFE3] pt-32 pb-24">
-      <JsonLd schema={schemaGraph} />
+    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={primary}>
+        Discuss your ads on WhatsApp
+      </a>
+      <Link href="/contact" className={secondary}>
+        Send us your brief
+      </Link>
+    </div>
+  );
+}
 
-      {/* 1. HERO */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="max-w-4xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#063C2D]/60 border border-[#0C6B52]/40 mb-6">
-            <Target className="w-3.5 h-3.5 text-[#D9B45F]" />
-            <span className="text-[11px] font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase">
-              Google Search Ads &amp; Meta Lead Ads · Jaipur
-            </span>
-          </div>
+export default function PerformanceMarketingJaipurPage() {
+  return (
+    <div className="bg-[#F7F3EA] text-[#141414]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
 
-          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal text-[#F3EFE3] leading-[1.08] tracking-tight mb-6">
+      {/* 1. Hero */}
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} pt-28 pb-20 sm:pt-36 sm:pb-28`}>
+          <p className="text-sm font-semibold tracking-widest text-[#C7C7C7]">
+            GOOGLE ADS &amp; META LEAD GENERATION • JAIPUR &amp; INDIA
+          </p>
+          <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-tight sm:text-6xl">
             Performance Marketing, Google Ads and Meta Ads in Jaipur
           </h1>
-
-          <p className="font-sans text-base sm:text-lg text-[#ECE7D8]/85 leading-relaxed mb-8 font-light max-w-3xl">
-            Paid lead generation built around real enquiries, not vanity clicks. You pay Google and Meta directly from your own ad account, and we manage targeting, landing pages, conversion tracking, and weekly cost-per-lead optimization.
-          </p>
-
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
-            <Link
-              href="/free-audit"
-              className="inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl"
-            >
-              <span>Audit My Current Ads &amp; Site</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <a
-              href={siteConfig.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#0D1412] hover:bg-[#152D24] border border-[#D9B45F]/40 hover:border-[#D9B45F] text-[#F3EFE4] rounded-full"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Chat on WhatsApp</span>
-            </a>
+          <div className="mt-6 max-w-2xl space-y-4 text-lg leading-8">
+            <p>
+              Ads are worth paying for when you can see what they bring back. We set up the
+              campaigns, the landing page and the tracking together, so an enquiry can be traced to
+              the ad that produced it wherever the tools allow.
+            </p>
+            <p>
+              Siyara Innovations is a performance marketing agency in Jaipur working with local
+              businesses and companies selling across India. Your accounts stay yours and the reports
+              are written for owners, not ad specialists.
+            </p>
           </div>
+          <Actions />
+          <ul className="mt-12 grid border-t border-[#B08D57] sm:grid-cols-2 lg:grid-cols-4">
+            {trust.map((item) => (
+              <li key={item} className="border-b border-[#B08D57]/40 py-4 pr-4 text-sm font-medium">
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* 2. 6 CORE DELIVERABLES */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="mb-10">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            01 : CORE DELIVERABLES
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            6 Pillars of Our Paid Campaigns
-          </h2>
+      {/* 2. Leaks */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Where ad budgets leak</h2>
+        <p className={lead}>
+          Raising the budget rarely fixes these. It only makes them more expensive.
+        </p>
+        <div className="mt-10 grid gap-8 md:grid-cols-3">
+          {leaks.map((p) => (
+            <article key={p.title} className="border-t-4 border-[#0F3D2E] pt-5">
+              <h3 className="font-serif text-xl">{p.title}</h3>
+              <p className="mt-3 leading-7">{p.body}</p>
+            </article>
+          ))}
         </div>
+      </section>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {deliverables.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={item.title}
-                className="p-6 sm:p-7 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/40 transition-colors"
-              >
-                <div className="w-10 h-10 rounded-xl bg-[#063C2D]/60 border border-[#D9B45F]/30 flex items-center justify-center mb-5 text-[#D9B45F]">
-                  <Icon className="w-5 h-5" />
+      {/* 3. Services */}
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>What we run for you</h2>
+          <p className={lead}>Search catches existing demand. Social creates interest. Your page and follow-up decide what happens next.</p>
+          <div className="mt-10 divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+            {services.map((s) => (
+              <article key={s.name} className="grid gap-3 py-8 md:grid-cols-[1fr_2fr] md:gap-10">
+                <div>
+                  <h3 className="font-serif text-xl">{s.name}</h3>
+                  <p className="mt-2 font-semibold text-[#0F3D2E]">{s.time}</p>
                 </div>
-                <h3 className="font-serif text-xl text-[#F3EFE3] mb-3">{item.title}</h3>
-                <p className="font-sans text-sm text-[#9D9B91] leading-relaxed font-light">
-                  {item.desc}
-                </p>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* 3. BEST-FIT JAIPUR SECTORS & LINKS */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="p-8 sm:p-10 rounded-3xl bg-[#0D1412] border border-[#0C6B52]/35">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            02 : BEST-FIT JAIPUR SECTORS
-          </span>
-          <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] mb-5">
-            Where Paid Search &amp; Meta Ads Work Best in Jaipur
-          </h2>
-          <div className="flex flex-wrap gap-2.5 mb-7">
-            {sectors.map((sector) => (
-              <span
-                key={sector}
-                className="px-4 py-2 rounded-full bg-[#063C2D]/50 border border-[#0C6B52]/40 text-xs font-sans text-[#ECE7D8]"
-              >
-                {sector}
-              </span>
+                <div className="leading-7">
+                  <p>{s.body}</p>
+                  <p className="mt-2 text-sm font-medium">{s.ask}</p>
+                </div>
+              </article>
             ))}
           </div>
-          <div className="flex flex-wrap gap-3">
-            <Link
-              href="/pricing"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] text-xs font-semibold tracking-[0.14em] uppercase text-[#F3EFE4]"
-            >
-              <span>View Agency Pricing</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/services/google-business-profile-jaipur"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#070A09] hover:bg-[#152D24] border border-[#D9B45F]/40 text-xs font-semibold tracking-[0.14em] uppercase text-[#F3EFE4]"
-            >
-              <span>Pair With Google Business Profile SEO</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#070A09] hover:bg-[#152D24] border border-[#0C6B52]/50 text-xs font-semibold tracking-[0.14em] uppercase text-[#F3EFE4]"
-            >
-              <span>Contact Our Team</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
+          <p className="mt-8 leading-7">
+            We also work on{' '}
+            <Link href="/industries/real-estate" className={inline}>real estate lead generation</Link>,{' '}
+            <Link href="/industries/hotels-resorts" className={inline}>hotel and resort marketing</Link> and{' '}
+            <Link href="/services/google-business-profile-jaipur" className={inline}>Google Business Profile in Jaipur</Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* 4. Pricing */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Performance marketing fees in INR and USD</h2>
+        <p className={lead}>
+          These are our fees. Ad spend is extra and paid by you directly to Google and Meta.
+        </p>
+        <div className="mt-10 overflow-x-auto border border-[#141414]">
+          <table className="w-full min-w-[640px] border-collapse bg-white text-left">
+            <caption className="sr-only">Advertising setup and management fees in INR and USD</caption>
+            <thead className="bg-[#141414] text-[#F7F3EA]">
+              <tr>
+                {['Scope', 'Timeline or billing', 'India (INR)', 'International (USD)'].map((h) => (
+                  <th key={h} scope="col" className="p-4 font-semibold">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {pricing.map(([name, time, inr, usd]) => (
+                <tr key={name} className="border-t border-[#C7C7C7]">
+                  <th scope="row" className="p-4 font-semibold">{name}</th>
+                  <td className="p-4 whitespace-nowrap">{time}</td>
+                  <td className="p-4 whitespace-nowrap">{inr}</td>
+                  <td className="p-4 whitespace-nowrap">{usd}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 text-sm leading-6">
+          GST is added where it applies. Ad spend is never bundled into the management fee. Hosting,
+          domains, CRM, WhatsApp message and call tracking charges are billed separately. See{' '}
+          <Link href="/pricing" className={inline}>all pricing</Link>.
+        </p>
+      </section>
+
+      {/* 5. Workflow */}
+      <section className="bg-[#141414] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>From first call to weekly reporting</h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-5 md:gap-5">
+            {steps.map(([title, body], i) => (
+              <li key={title} className="border-t border-[#B08D57] pt-4">
+                <span className="font-serif text-3xl text-[#B08D57]">0{i + 1}</span>
+                <h3 className="mt-3 font-semibold">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#C7C7C7]">{body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 6. Reports */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>What your weekly plain-English report covers</h2>
+        <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+          {reportItems.map(([title, body]) => (
+            <li key={title} className="border-b border-[#C7C7C7] py-5">
+              <h3 className="font-semibold">{title}</h3>
+              <p className="mt-1 leading-7">{body}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* 7. Fit */}
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Who this is for, and who it is not for</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {[
+              ['Good fit', goodFit, 'border-[#0F3D2E]'],
+              ['Not a fit', badFit, 'border-[#C7C7C7]'],
+            ].map(([title, items, border]) => (
+              <div key={title} className={`border-2 p-6 sm:p-8 ${border}`}>
+                <h3 className="font-serif text-2xl">{title}</h3>
+                <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* 4. FAQs */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
-        <div className="mb-10">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            03 : FREQUENTLY ASKED QUESTIONS
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            Performance Marketing FAQs
-          </h2>
-        </div>
-
-        <div className="space-y-4">
-          {faqs.map((faq) => (
-            <div
-              key={faq.q}
-              className="p-6 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/30"
-            >
-              <h3 className="font-serif text-lg text-[#F3EFE3] mb-2.5">{faq.q}</h3>
-              <p className="font-sans text-sm text-[#9D9B91] font-light leading-relaxed">
-                {faq.a}
-              </p>
+      {/* 8. FAQs */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Questions to ask before you spend on ads</h2>
+        <div className="mt-10 max-w-3xl divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+          {faqs.map(([q, a]) => (
+            <div key={q} className="py-6">
+              <h3 className="font-serif text-xl">{q}</h3>
+              <p className="mt-3 leading-7">{a}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* 9. Final CTA */}
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Tell us what one new customer is worth to you</h2>
+          <p className="mt-4 max-w-2xl leading-7">
+            Send your service, area, current ad spend and how enquiries are handled today. We will
+            tell you plainly whether ads are the right next step.
+          </p>
+          <Actions />
+          <nav aria-label="Related pages" className="mt-12 border-t border-[#B08D57] pt-6">
+            <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm underline underline-offset-4">
+              <li><Link href="/free-audit" className={focus}>Request a free site audit</Link></li>
+              <li><Link href="/pricing" className={focus}>Pricing</Link></li>
+              <li><Link href="/contact" className={focus}>Contact Siyara</Link></li>
+            </ul>
+          </nav>
         </div>
       </section>
     </div>
