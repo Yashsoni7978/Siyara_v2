@@ -1,284 +1,372 @@
-import React from 'react';
 import Link from 'next/link';
-import {
-  ArrowUpRight,
-  MessageCircle,
-  Gauge,
-  Bot,
-  Code2,
-  MapPin,
-  MousePointerClick,
-  CheckCircle2,
-  Video,
-} from 'lucide-react';
-import JsonLd, { buildBreadcrumbs, buildFaqSchema } from '../../src/components/common/JsonLd';
-import { siteConfig } from '@/data/siteConfig';
+
+const URL = 'https://www.siyaradigitals.com/free-audit';
+const WHATSAPP =
+  'https://wa.me/919587269209?text=Hi%20Siyara%20team%2C%20I%20would%20like%20a%20free%2048-hour%20website%20and%20SEO%20audit%20for%20my%20site.';
+const DESCRIPTION =
+  'Request a manual 48-hour website, technical SEO, Core Web Vitals, Google Business Profile, and lead-funnel audit from Siyara Innovations.';
 
 export const metadata = {
-  title: 'Free Website, SEO & GEO Audit Jaipur',
-  description:
-    'Get a free 5-minute technical SEO, Core Web Vitals, Google Maps & AI-search (GEO) video audit for your Jaipur business from Siyara Innovations.',
-  alternates: {
-    canonical: 'https://www.siyaradigitals.com/free-audit',
-  },
+  title: 'Free Website, SEO & Speed Audit',
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  robots: { index: true, follow: true },
   openGraph: {
+    title: 'Free Website, SEO & Speed Audit | Siyara Innovations',
+    description: DESCRIPTION,
+    url: URL,
     type: 'website',
-    url: 'https://www.siyaradigitals.com/free-audit',
-    siteName: 'Siyara Innovations',
-    title: 'Free Website, SEO & GEO Audit Jaipur | Siyara Innovations',
-    description:
-      'Get a free 5-minute technical SEO, Core Web Vitals, Google Maps & AI-search (GEO) video audit for your Jaipur business from Siyara Innovations.',
     images: [
       {
-        url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
+        url: '/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Free Website, SEO & GEO Audit Jaipur · Siyara Innovations',
+        alt: 'Free Website, SEO and Speed Audit - Siyara Innovations',
       },
     ],
-    locale: 'en_IN',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Free Website, SEO & GEO Audit Jaipur | Siyara Innovations',
-    description:
-      'Get a free 5-minute technical SEO, Core Web Vitals, Google Maps & AI-search (GEO) video audit for your Jaipur business from Siyara Innovations.',
-    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
-const auditChecks = [
+const trust = [
+  'Reviewed Manually by Engineers',
+  'Delivered Within 48 Hours',
+  'No Automated Score-Tool PDFs',
+  'Keep the Checklist Even If You Do Not Hire Us',
+];
+
+const pains = [
   {
-    icon: Gauge,
-    title: '1. Core Web Vitals & Mobile LCP',
-    desc: 'We test how fast your hero headline and main image load on a 4G mobile connection, flagging oversized PNGs, render-blocking scripts, and layout shifts.',
+    title: 'Green scores, slow phone',
+    body: 'A plugin shows a green tick while your real page still crawls on mobile data. One test on a fast office connection says little about what a buyer sees after tapping your ad.',
   },
   {
-    icon: Bot,
-    title: '2. SSR & AI-Crawler Readability (GEO)',
-    desc: 'We inspect raw server-rendered HTML to see if GPTBot, PerplexityBot, ClaudeBot, and Googlebot can read your copy, plus check robots.txt and llms.txt.',
+    title: 'Forty pages, no first step',
+    body: 'Automated reports list hundreds of warnings with equal weight. A missing image description sits beside a page Google cannot index, and you are left to guess which one matters.',
   },
   {
-    icon: Code2,
-    title: '3. On-Page & @graph Schema Gaps',
-    desc: 'We check title tags, H1 hierarchy, canonical URLs, redirect chains, and Schema.org JSON-LD (Organization, Service, LocalBusiness, FAQPage).',
+    title: 'The leaks tools miss',
+    body: 'A score tool will not tell you that your form mail never arrives, that WhatsApp enquiries wait until evening or that your Google profile sits in the wrong category.',
+  },
+];
+
+const checks = [
+  {
+    name: 'Mobile Speed & Core Web Vitals on 4G',
+    look: 'slow main content, layout shift, delayed taps, oversized images and blocking scripts on your key pages.',
   },
   {
-    icon: MapPin,
-    title: '4. Google Business Profile & Map Pack Signals',
-    desc: 'We review your primary and secondary GBP categories, Jaipur locality signals, UTM tracking, and why competitors outrank you in Google Maps.',
+    name: 'Indexation, Canonicals, Sitemap & Redirect Chains',
+    look: 'blocked or duplicate pages, wrong canonicals, broken links and redirects that hop more than once.',
   },
   {
-    icon: MousePointerClick,
-    title: '5. Conversion & WhatsApp Lead-Capture Leaks',
-    desc: 'We pinpoint where mobile visitors drop off, unclear above-the-fold offers, buried contact buttons, or missing WhatsApp enquiry triggers.',
+    name: 'On-Page Structure & Schema.org JSON-LD',
+    look: 'clear titles and headings, one purpose per page and structured data that matches visible content.',
   },
+  {
+    name: 'AI-Search (GEO) Readability & Plain-HTML Facts',
+    look: 'whether your services, location and proof can be read in the page HTML. We do not promise AI citations.',
+  },
+  {
+    name: 'Lead Forms, WhatsApp Routing & GA4 Tracking Sanity Check',
+    look: 'broken or awkward forms, dead buttons and missing conversion events that we can see from outside.',
+  },
+  {
+    name: 'Google Business Profile & Local Map Pack Signals',
+    look: 'categories, services, hours, photos, reviews and whether your details match across your site.',
+  },
+];
+
+const deliverables = [
+  ['Priority Fix List', 'The problems that matter most, in the order we would fix them', 'Written list'],
+  ['Technical Crawl & Speed Notes', 'Indexing, redirects, metadata, schema and mobile speed findings', 'Notes with page examples'],
+  ['Conversion & Tracking Checks', 'Forms, calls, WhatsApp links and visible tracking', 'Short checklist'],
+  ['Optional Scope Estimate', 'Likely effort and price range if you want our help', 'Brief summary'],
+];
+
+const steps = [
+  ['Send Your URL & Goal', 'Share the site and what you want more of: calls, orders, demos or visits.'],
+  ['Manual Crawl & Mobile Check', 'An engineer browses the site on a phone and uses crawl and speed tools to confirm findings.'],
+  ['Priority Issue Ranking', 'We rank problems by likely effect on your goal and the effort to fix them.'],
+  ['Written Report + Optional Walkthrough', 'You get the report within 48 hours and can ask for a short call.'],
+  ['Fix In-House or With Us', 'Give the list to your developer or ask us for a written quote.'],
+];
+
+const needs = [
+  ['Live URL', 'The website or store you want checked.'],
+  ['Main city or market', 'Where your customers are.'],
+  ['Top 2 services', 'What you most want to sell.'],
+  ['Google Business Profile link', 'Only if you serve local customers.'],
+  ['Biggest frustration', 'In one or two lines, what is not working.'],
+  ['Where to send the report', 'An email address or WhatsApp number.'],
+];
+
+const goodFit = [
+  'Real businesses with a live website.',
+  'Owners spending on ads and unsure the page is converting.',
+  'Teams planning a redesign or migration.',
+  'Local businesses that depend on Google Maps.',
+];
+
+const badFit = [
+  'Ideas with no website yet.',
+  'Requests for bulk backlinks or spam links.',
+  'Agencies looking for bulk free audits for their own clients.',
+  'Anyone needing a legal, security penetration or accounting audit.',
 ];
 
 const faqs = [
-  {
-    q: 'Is the website and SEO audit actually free with no obligation?',
-    a: 'Yes. The 5-minute video audit and written checklist are 100% free with zero obligation. You can hand the findings to your existing developer or discuss working with Siyara Innovations if you want help fixing them.',
-  },
-  {
-    q: 'What do I receive after requesting the 5-minute audit?',
-    a: 'You receive a personalized 5-minute screen-recorded video walkthrough of your website and Google Business Profile, along with a prioritized fix list covering speed, technical SEO, AI search (GEO), and conversion leaks.',
-  },
-  {
-    q: 'How long does it take to receive my audit report?',
-    a: 'We deliver most audits within 24 to 48 business hours directly on WhatsApp or email, depending on queue volume.',
-  },
-  {
-    q: 'Can you audit my Google Business Profile even if I don\'t have a website yet?',
-    a: 'Yes. If you do not have a website yet, share your Google Maps listing link and business category, we will audit your Map Pack ranking gaps, categories, photos, and review strategy.',
-  },
+  [
+    'Is this audit really manual or generated by an automated tool?',
+    'An engineer reviews your site and writes the findings. We use tools such as crawlers and Lighthouse to measure things, but we check what they flag and remove noise. You do not get a raw score report.',
+  ],
+  [
+    'Do I need to share WordPress, Search Console, or hosting passwords?',
+    'No. The audit uses what is publicly visible. Without private access we cannot confirm your real indexing data, form delivery or analytics settings, and the report will say where that applies.',
+  ],
+  [
+    'How long does it take to receive the audit?',
+    'We aim to deliver within 48 hours of receiving your URL and details. If something is missing, the clock starts once we have it.',
+  ],
+  [
+    'Is there any obligation to hire Siyara Innovations afterwards?',
+    'No. The checklist is yours to keep and use. If you want help, ask for a quote. If not, that is fine.',
+  ],
+  [
+    'Can you audit an e-commerce store, SaaS site, or local Google Business Profile?',
+    'Yes. We focus on your most important templates and journeys, such as product to checkout, pricing to demo or profile to call. Pages behind a login are not included.',
+  ],
+  [
+    'Can my internal developer use your checklist to fix the issues directly?',
+    'Yes. Findings name the affected pages and describe what to change in plain language, so your developer can work from the list without us.',
+  ],
 ];
 
-export default function FreeAuditPage() {
-  const pageUrl = 'https://www.siyaradigitals.com/free-audit';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${URL}#service`,
+      name: 'Free Website, Technical SEO and Lead-Funnel Audit',
+      serviceType: 'Website and SEO audit',
+      description: DESCRIPTION,
+      url: URL,
+      provider: { '@type': 'Organization', name: 'Siyara Innovations', url: 'https://www.siyaradigitals.com' },
+      areaServed: ['Jaipur', 'India', 'Worldwide'],
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.siyaradigitals.com' },
+        { '@type': 'ListItem', position: 2, name: 'Free Audit', item: URL },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+};
 
-  const webPageSchema = {
-    '@type': 'WebPage',
-    '@id': `${pageUrl}#webpage`,
-    url: pageUrl,
-    name: 'Free Website, SEO & GEO Audit Jaipur | Siyara Innovations',
-    description:
-      'Get a free 5-minute technical SEO, Core Web Vitals, Google Maps & AI-search (GEO) video audit for your Jaipur business from Siyara Innovations.',
-    isPartOf: { '@id': 'https://www.siyaradigitals.com/#website' },
-    about: { '@id': 'https://www.siyaradigitals.com/#organization' },
-  };
+const wrap = 'mx-auto max-w-6xl px-5 sm:px-8';
+const h2 = 'max-w-3xl font-serif text-3xl leading-tight sm:text-4xl';
+const lead = 'mt-4 max-w-2xl text-base leading-7 opacity-80';
+const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B08D57]';
+const primary = `inline-block rounded-md bg-[#B08D57] px-6 py-3 font-semibold text-[#141414] ${focus}`;
+const secondary = `inline-block rounded-md border border-current px-6 py-3 font-semibold ${focus}`;
 
-  const breadcrumbsSchema = buildBreadcrumbs([
-    { name: 'Home', url: 'https://www.siyaradigitals.com' },
-    { name: 'Free Audit', url: pageUrl },
-  ]);
-
-  const faqSchema = buildFaqSchema(faqs);
-
-  const schemaGraph = {
-    '@context': 'https://schema.org',
-    '@graph': [webPageSchema, breadcrumbsSchema, faqSchema].filter(Boolean),
-  };
-
-  const whatsappAuditUrl =
-    'https://wa.me/919587269209?text=Hi%20Siyara%20team%2C%20please%20send%20my%20free%205-minute%20Website%2C%20SEO%20%26%20GEO%20audit.%20My%20website%20URL%20is%3A%20';
-
+function Actions() {
   return (
-    <div className="min-h-screen bg-[#070A09] text-[#F3EFE3] pt-32 pb-24">
-      <JsonLd schema={schemaGraph} />
+    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={primary}>
+        Request your free audit on WhatsApp
+      </a>
+      <Link href="/contact" className={secondary}>
+        Use the contact page
+      </Link>
+    </div>
+  );
+}
 
-      {/* 1. HERO */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="max-w-4xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#063C2D]/60 border border-[#0C6B52]/40 mb-6">
-            <Video className="w-3.5 h-3.5 text-[#D9B45F]" />
-            <span className="text-[11px] font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase">
-              Free 5-Minute Video Teardown · Jaipur &amp; India
-            </span>
-          </div>
+export default function FreeAuditPage() {
+  return (
+    <div className="bg-[#F7F3EA] text-[#141414]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
 
-          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal text-[#F3EFE3] leading-[1.08] tracking-tight mb-6">
-            Free 5-Minute Website, Technical SEO &amp; AI-Search (GEO) Audit
-          </h1>
-
-          <p className="font-sans text-base sm:text-lg text-[#ECE7D8]/85 leading-relaxed mb-8 font-light max-w-3xl">
-            Submit your website URL and WhatsApp number to receive a no-fluff 5-minute video teardown from our engineering team. We show you exact speed bottlenecks, SSR crawlability gaps, Google Map Pack misses, and why ChatGPT or Gemini may not cite your business yet.
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} pt-28 pb-20 sm:pt-36 sm:pb-28`}>
+          <p className="text-sm font-semibold tracking-widest text-[#C7C7C7]">
+            MANUAL 48-HOUR DIAGNOSTIC • ZERO AUTOMATED PDF FLUFF
           </p>
-
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
-            <a
-              href={whatsappAuditUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 hover:-translate-y-0.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Request Audit on WhatsApp</span>
-            </a>
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#0D1412] hover:bg-[#152D24] border border-[#D9B45F]/40 hover:border-[#D9B45F] text-[#F3EFE4] rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-            >
-              <span>Submit URL via Form</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
+          <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-tight sm:text-6xl">
+            Free Website, Technical SEO and Lead-Funnel Audit
+          </h1>
+          <div className="mt-6 max-w-2xl space-y-4 text-lg leading-8">
+            <p>
+              Send us your website and what you want it to do. We check it by hand and tell you what
+              is holding it back, what to fix first and why.
+            </p>
+            <p>
+              It is a free technical SEO audit for businesses in India and abroad, with speed,
+              tracking and enquiry checks included. No passwords are needed to start.
+            </p>
           </div>
+          <Actions />
+          <ul className="mt-12 grid border-t border-[#B08D57] sm:grid-cols-2 lg:grid-cols-4">
+            {trust.map((item) => (
+              <li key={item} className="border-b border-[#B08D57]/40 py-4 pr-4 text-sm font-medium">
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* 2. 5 THINGS WE CHECK */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="mb-10">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            01, WHAT WE INSPECT
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            5 Things We Check in Every Free Audit
-          </h2>
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Why automated SEO score tools waste your time</h2>
+        <p className={lead}>Tools are useful for measuring. They are poor at deciding what matters.</p>
+        <div className="mt-10 grid gap-8 md:grid-cols-3">
+          {pains.map((p) => (
+            <article key={p.title} className="border-t-4 border-[#0F3D2E] pt-5">
+              <h3 className="font-serif text-xl">{p.title}</h3>
+              <p className="mt-3 leading-7">{p.body}</p>
+            </article>
+          ))}
         </div>
+      </section>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {auditChecks.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={item.title}
-                className="p-6 sm:p-7 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/40 transition-colors"
-              >
-                <div className="w-10 h-10 rounded-xl bg-[#063C2D]/60 border border-[#D9B45F]/30 flex items-center justify-center mb-5 text-[#D9B45F]">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <h3 className="font-serif text-xl text-[#F3EFE3] mb-3">{item.title}</h3>
-                <p className="font-sans text-sm text-[#9D9B91] leading-relaxed font-light">
-                  {item.desc}
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>The six checks we run manually</h2>
+          <p className={lead}>
+            A free website speed and Core Web Vitals audit, plus the search and lead checks around it.
+          </p>
+          <ol className="mt-10 grid gap-x-10 md:grid-cols-2">
+            {checks.map((c, i) => (
+              <li key={c.name} className="border-t border-[#C7C7C7] py-6">
+                <span className="font-serif text-2xl text-[#0F3D2E]">0{i + 1}</span>
+                <h3 className="mt-2 font-serif text-xl">{c.name}</h3>
+                <p className="mt-2 leading-7">
+                  <span className="font-semibold">What we look for:</span> {c.look}
                 </p>
-              </div>
-            );
-          })}
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
-      {/* 3. AUDIT REQUEST CTA BLOCK */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-5xl mx-auto mb-16 sm:mb-20">
-        <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-[#063C2D]/70 via-[#0D1412] to-[#070A09] border border-[#D9B45F]/35">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7">
-              <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-                02, HOW TO REQUEST YOUR AUDIT
-              </span>
-              <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] mb-4">
-                Send your website URL and WhatsApp number
-              </h2>
-              <p className="font-sans text-sm text-[#ECE7D8]/80 font-light leading-relaxed mb-5">
-                No automated PDF spam. A senior engineer records a 5-minute Loom-style walkthrough of your actual site, Google Maps profile, and conversion path.
-              </p>
-              <ul className="space-y-2 text-xs text-[#9D9B91]">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#19A878] shrink-0" />
-                  <span>Delivered within 24–48 hours on WhatsApp (+91 95872 69209)</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#19A878] shrink-0" />
-                  <span>Actionable fixes prioritized by enquiry impact</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#19A878] shrink-0" />
-                  <span>Zero sales pressure, keep the checklist for your team</span>
-                </li>
-              </ul>
-            </div>
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>What you receive in 48 hours</h2>
+        <div className="mt-10 overflow-x-auto border border-[#141414]">
+          <table className="w-full min-w-[680px] border-collapse bg-white text-left">
+            <caption className="sr-only">Free audit deliverables</caption>
+            <thead className="bg-[#141414] text-[#F7F3EA]">
+              <tr>
+                {['Audit Deliverable', 'What It Covers', 'Format', 'Cost'].map((h) => (
+                  <th key={h} scope="col" className="p-4 font-semibold">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {deliverables.map(([name, covers, format]) => (
+                <tr key={name} className="border-t border-[#C7C7C7]">
+                  <th scope="row" className="p-4 font-semibold">{name}</th>
+                  <td className="p-4">{covers}</td>
+                  <td className="p-4 whitespace-nowrap">{format}</td>
+                  <td className="p-4 whitespace-nowrap">Free</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-            <div className="lg:col-span-5 flex flex-col gap-3">
-              <a
-                href={whatsappAuditUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>Send URL on WhatsApp</span>
-              </a>
-              <Link
-                href="/contact"
-                className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#070A09] hover:bg-[#152D24] border border-[#D9B45F]/40 hover:border-[#D9B45F] text-[#F3EFE4] rounded-full"
-              >
-                <span>Use Contact Form</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </Link>
-              <Link
-                href="/pricing"
-                className="text-center text-xs text-[#D9B45F] hover:underline pt-1"
-              >
-                Or view transparent agency pricing →
-              </Link>
-            </div>
+      <section className="bg-[#141414] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>How the audit works</h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-5 md:gap-5">
+            {steps.map(([title, body], i) => (
+              <li key={title} className="border-t border-[#B08D57] pt-4">
+                <span className="font-serif text-3xl text-[#B08D57]">0{i + 1}</span>
+                <h3 className="mt-3 font-semibold">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#C7C7C7]">{body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Six things to send us</h2>
+        <p className={lead}>No passwords required. A short WhatsApp message is enough.</p>
+        <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+          {needs.map(([title, body]) => (
+            <li key={title} className="border-b border-[#C7C7C7] py-5">
+              <h3 className="font-semibold">{title}</h3>
+              <p className="mt-1 leading-7">{body}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Who this audit is for, and who it is not for</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {[
+              ['Good fit', goodFit, 'border-[#0F3D2E]'],
+              ['Not a fit', badFit, 'border-[#C7C7C7]'],
+            ].map(([title, items, border]) => (
+              <div key={title} className={`border-2 p-6 sm:p-8 ${border}`}>
+                <h3 className="font-serif text-2xl">{title}</h3>
+                <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* 4. FAQs */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
-        <div className="mb-10">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            03, FREQUENTLY ASKED QUESTIONS
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            Free Audit FAQs
-          </h2>
-        </div>
-
-        <div className="space-y-4">
-          {faqs.map((faq) => (
-            <div
-              key={faq.q}
-              className="p-6 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/30"
-            >
-              <h3 className="font-serif text-lg text-[#F3EFE3] mb-2.5">{faq.q}</h3>
-              <p className="font-sans text-sm text-[#9D9B91] font-light leading-relaxed">
-                {faq.a}
-              </p>
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Questions about the free audit</h2>
+        <div className="mt-10 max-w-3xl divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+          {faqs.map(([q, a]) => (
+            <div key={q} className="py-6">
+              <h3 className="font-serif text-xl">{q}</h3>
+              <p className="mt-3 leading-7">{a}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Find out what to fix first</h2>
+          <p className="mt-4 max-w-2xl leading-7">
+            Send your URL, your market and your biggest frustration. We will take it from there.
+          </p>
+          <Actions />
+          <nav aria-label="Related pages" className="mt-12 border-t border-[#B08D57] pt-6">
+            <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm underline underline-offset-4">
+              <li><Link href="/pricing" className={focus}>Pricing</Link></li>
+              <li><Link href="/best-seo-agency-jaipur" className={focus}>SEO agency in Jaipur</Link></li>
+              <li><Link href="/services/website-redesign-jaipur" className={focus}>Website redesign</Link></li>
+              <li><Link href="/services/google-business-profile-jaipur" className={focus}>Google Business Profile</Link></li>
+              <li><Link href="/case-studies" className={focus}>Case studies</Link></li>
+              <li><Link href="/contact" className={focus}>Contact Siyara</Link></li>
+            </ul>
+          </nav>
         </div>
       </section>
     </div>

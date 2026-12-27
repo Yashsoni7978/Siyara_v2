@@ -1,261 +1,397 @@
-import React from 'react';
 import Link from 'next/link';
-import { ArrowUpRight, MessageCircle, Layers, Database, MapPin, CheckCircle2 } from 'lucide-react';
-import JsonLd, { buildBreadcrumbs } from '../../src/components/common/JsonLd';
-import { siteConfig } from '@/data/siteConfig';
+
+const URL = 'https://www.siyaradigitals.com/case-studies';
+const WHATSAPP =
+  'https://wa.me/919587269209?text=Hi%20Siyara%20team%2C%20I%20saw%20your%20shipped%20systems%20and%20want%20to%20discuss%20a%20project.';
+const DESCRIPTION =
+  'Architecture teardowns and shipped Next.js websites, PostgreSQL CRMs, technical SEO builds, and local search systems by Siyara Innovations.';
 
 export const metadata = {
-  title: 'Technical Case Studies & Architecture',
-  description:
-    'Explore real engineering breakdowns from Siyara Innovations: Next.js SSR & SEO migrations, custom PostgreSQL lead CRMs, and Jaipur Map Pack systems.',
-  alternates: {
-    canonical: 'https://www.siyaradigitals.com/case-studies',
-  },
+  title: 'Web, SEO & CRM Case Studies',
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  robots: { index: true, follow: true },
   openGraph: {
+    title: 'Web, SEO & CRM Case Studies | Siyara Innovations',
+    description: DESCRIPTION,
+    url: URL,
     type: 'website',
-    url: 'https://www.siyaradigitals.com/case-studies',
-    siteName: 'Siyara Innovations',
-    title: 'Technical Case Studies & Architecture | Siyara Innovations',
-    description:
-      'Explore real engineering breakdowns from Siyara Innovations: Next.js SSR & SEO migrations, custom PostgreSQL lead CRMs, and Jaipur Map Pack systems.',
     images: [
       {
-        url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
+        url: '/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Technical Case Studies & Architecture · Siyara Innovations',
+        alt: 'Web, SEO and CRM Case Studies - Siyara Innovations',
       },
     ],
-    locale: 'en_IN',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Technical Case Studies & Architecture | Siyara Innovations',
-    description:
-      'Explore real engineering breakdowns from Siyara Innovations: Next.js SSR & SEO migrations, custom PostgreSQL lead CRMs, and Jaipur Map Pack systems.',
-    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
-const caseStudies = [
+const trust = [
+  'Real Shipped Production Code',
+  'Zero Fabricated Percentage Claims',
+  'Full Repo & Hosting Handovers',
+  'NDA Client Work Kept Private',
+];
+
+const reasons = [
   {
-    id: '01',
-    icon: Layers,
-    tag: 'Next.js SSR & GEO Architecture',
-    title: 'Full-Stack Next.js SSR, Hub Consolidation & AI-Search (GEO) Overhaul',
-    challenge:
-      'Client-side Suspense boundaries were trapping primary page copy inside hidden fallback templates, legacy URLs created multi-hop redirect chains, and fragmented service slugs diluted crawl budget.',
-    architecture:
-      'Consolidated service hubs onto canonical routes, mapped legacy URLs with 1-hop permanent 301 redirects, removed SSR opacity:0 traps so 100% of copy renders in initial HTML, implemented linked @graph JSON-LD schemas, and shipped a complete llms.txt.',
-    outcome: [
-      '100% server-rendered content visibility for Googlebot, GPTBot, and PerplexityBot',
-      'Zero redirect chains or 301-to-noindex traps across the entire route table',
-      'Clean sitemap.xml parity across all indexable services, industries, and guides',
-    ],
-    link: { label: 'Explore Web & Next.js Services', href: '/services/web-design-development' },
+    title: 'A percentage hides its starting point',
+    body: 'A "+400% traffic" badge can mean ten visits became fifty. Without the dates, the source and the baseline, you cannot tell whether it brought a single enquiry.',
   },
   {
-    id: '02',
-    icon: Database,
-    tag: 'Custom Next.js + PostgreSQL CRM',
-    title: 'Custom Next.js + PostgreSQL Internal Lead & Cold-Calling CRM',
-    challenge:
-      'Outreach and sales teams were losing hot follow-ups inside disconnected spreadsheets while facing rising per-seat SaaS fees for rigid off-the-shelf CRMs.',
-    architecture:
-      'Engineered a role-based Next.js + PostgreSQL portal featuring dedicated caller workspaces, Kanban pipeline stages, lead scoring, one-tap WhatsApp templates, inbound form webhooks, AI follow-up drafting, and daily target reporting.',
-    outcome: [
-      'Zero recurring per-seat SaaS fees as calling and sales teams scale',
-      'Full PostgreSQL database and source-code ownership on client infrastructure',
-      'Mobile-first outreach workflow built for fast daily call and WhatsApp follow-ups',
-    ],
-    link: { label: 'Explore AI Automation & CRM', href: '/services/ai-automation-crm' },
+    title: 'Growth has many causes',
+    body: 'Season, ad spend, news, price changes and the client\'s own sales team all move numbers. Giving the whole result to the website or the agency is rarely honest.',
   },
   {
-    id: '03',
-    icon: MapPin,
-    tag: 'Local Map Pack & Attribution',
-    title: 'Dual-Location Jaipur Google Business Profile & Local Map Pack Architecture',
-    challenge:
-      'Inconsistent NAP citations, unoptimized secondary categories, and untagged profile links made it impossible to measure which Jaipur localities drove real calls and website enquiries.',
-    architecture:
-      'Aligned primary and secondary GBP categories, structured Jaipur locality service areas (Malviya Nagar, Vaishali Nagar, Mansarovar, C-Scheme, Jhotwara), established a structured review-reply cadence, and deployed UTM-tagged website links.',
-    outcome: [
-      'Clean enquiry and call attribution in analytics across separate location profiles',
-      'Consistent NAP parity across website Schema.org JSON-LD, footer, and directory listings',
-      'Sustained local Map Pack discovery without paid ad dependency',
-    ],
-    link: {
-      label: 'Explore Jaipur GBP Optimization',
-      href: '/services/google-business-profile-jaipur',
-    },
+    title: 'Real proof can be inspected',
+    body: 'You can open a sitemap, view page source, test a form or ask to see software running. Those show how we work, whatever a chart says.',
   },
 ];
 
-export default function CaseStudiesPage() {
-  const pageUrl = 'https://www.siyaradigitals.com/case-studies';
+const systems = [
+  {
+    name: 'Siyara CRM',
+    stack: 'Next.js, PostgreSQL and Prisma. Internal and client-ready sales CRM.',
+    problem: 'Leads scattered across spreadsheets and WhatsApp with no follow-up accountability.',
+    shipped: 'Phone normalization, inbound lead webhooks, lead scoring, a drag-and-drop Kanban pipeline, a quote modal, daily team targets, stale-lead alerts and CSV export.',
+    inspect: 'Ask for a live walkthrough on a discovery call, using demo or masked data.',
+    links: [],
+  },
+  {
+    name: 'Anchor Yash (yashsoni.in)',
+    stack: 'Next.js App Router migration and local SEO. Our founder\'s own brand, not an outside client.',
+    problem: 'Growing event visibility across Jaipur and Rajasthan without relying on thin doorway pages.',
+    shipped: 'A live portfolio with 100+ URLs in its sitemap covering service pages, city pages and articles, with canonical tags, mobile-focused rendering and direct WhatsApp booking paths.',
+    inspect: 'Open the live site and its sitemap, then view the source of any page.',
+    links: [
+      ['https://yashsoni.in', 'Visit yashsoni.in'],
+      ['https://yashsoni.in/sitemap.xml', 'View its sitemap'],
+    ],
+  },
+  {
+    name: 'Siyara Digitals (siyaradigitals.com)',
+    stack: 'Technical SEO and GEO architecture. Our own agency site, built as a reference you can inspect.',
+    problem: 'We need to show the standards we recommend on a site anyone can check.',
+    shipped: 'A canonical sitemap.xml built for zero-redirect parity, server-rendered @graph JSON-LD (Service, BreadcrumbList, FAQPage), llms.txt and statically delivered pages on Vercel.',
+    inspect: 'Open the files below and view the source of any service page.',
+    links: [
+      ['/sitemap.xml', 'Open sitemap.xml'],
+      ['/llms.txt', 'Open llms.txt'],
+    ],
+  },
+  {
+    name: 'Confidential white-label and direct client work',
+    stack: 'NDA protected agency builds and client portals.',
+    problem: 'Agency partners and some clients need their names and systems kept private.',
+    shipped: 'Figma-to-Next.js sites, WordPress migrations with 301 redirects, Razorpay and Shopify storefronts, and Google Business Profile overhauls.',
+    inspect: 'Where the agreement permits, we can talk through the architecture live on a call without exposing private data.',
+    links: [],
+  },
+];
 
-  const collectionPageSchema = {
-    '@type': 'CollectionPage',
-    '@id': `${pageUrl}#webpage`,
-    url: pageUrl,
-    name: 'Technical Case Studies & Architecture | Siyara Innovations',
-    description:
-      'Explore real engineering breakdowns from Siyara Innovations: Next.js SSR & SEO migrations, custom PostgreSQL lead CRMs, and Jaipur Map Pack systems.',
-    isPartOf: { '@id': 'https://www.siyaradigitals.com/#website' },
-    about: { '@id': 'https://www.siyaradigitals.com/#organization' },
-  };
+const gates = [
+  ['SSR HTML & Landmarks', 'Page source, headings and the main landmark', 'Core content is in the HTML, with one H1 and one main element'],
+  ['Sitemap & 301 Redirect Parity', 'Listed URLs and old addresses', 'Listed URLs load directly and moved URLs redirect once'],
+  ['Mobile Speed & Core Web Vitals', 'Key templates on phones and in Lighthouse', 'Results are recorded and major issues fixed or explained'],
+  ['JSON-LD Schema Sync', 'Structured data against visible text', 'Valid markup that matches what visitors read'],
+  ['Form, Webhook & Payment Testing', 'Success and failure paths', 'Test entries arrive and failures are visible'],
+  ['Full Account Handover', 'Repository, hosting, domain and data access', 'You can sign in and control each agreed account'],
+];
 
-  const breadcrumbsSchema = buildBreadcrumbs([
-    { name: 'Home', url: 'https://www.siyaradigitals.com' },
-    { name: 'Case Studies', url: pageUrl },
-  ]);
+const steps = [
+  ['Architecture & Scope', 'We map users, pages, data, integrations and what is out of scope.'],
+  ['Written Quote & Milestones', 'Price, timeline and payment stages are agreed before work begins.'],
+  ['Staging Build & Review', 'You test working pages on a private link and send feedback.'],
+  ['Pre-Launch Verification Gates', 'We run the checks in the table that apply to your project.'],
+  ['Launch & Full Handover', 'We deploy, verify the live site and pass over code, access and notes.'],
+];
 
-  const schemaGraph = {
-    '@context': 'https://schema.org',
-    '@graph': [collectionPageSchema, breadcrumbsSchema],
-  };
+const callItems = [
+  ['Live CRM walkthrough', 'See the pipeline, lead handling and alerts working with safe data.'],
+  ['Next.js repository structure', 'Look through a staging repository to see how code is organised.'],
+  ['Search Console migration checklist', 'The steps we follow to protect URLs and watch indexing.'],
+  ['Sample fixed-scope quote', 'How deliverables, exclusions, price and milestones are written.'],
+];
 
+const goodFit = [
+  'Buyers who want to inspect how something is built before signing.',
+  'Founders and agencies with a defined project and a decision maker.',
+  'Teams that value code, data and account ownership.',
+  'Businesses comfortable with honest timelines and no promised percentages.',
+];
+
+const badFit = [
+  'Anyone who needs a guaranteed traffic or revenue figure.',
+  'Requests to see another client\'s private code or data.',
+  'Projects that require invented reviews or results.',
+  'Buyers choosing on the lowest price alone.',
+];
+
+const faqs = [
+  [
+    'Why do you show shipped architecture and technical gates instead of giant traffic-percentage badges?',
+    'Because you can check them. A percentage without a baseline, dates and source tells you little. Architecture, live files and working software show what was built. Where a client permits sharing real numbers, they should come with that context.',
+  ],
+  [
+    'Why are some agency and client projects not listed by name?',
+    'Many are covered by NDAs or white-label terms, so the work carries the agency\'s or client\'s brand. We do not publish names, screenshots or data without permission.',
+  ],
+  [
+    'Can we see a live technical walkthrough of your Next.js and CRM code on a call?',
+    'Yes, for our own systems and safe samples. We use demo or masked data and do not show another client\'s private repository or records.',
+  ],
+  [
+    'Do you build every site with the same technical SEO and schema standards shown here?',
+    'These are our standard gates, applied where they fit. A private portal does not need a sitemap, and some platforms limit what can be changed. Your written scope says which checks apply.',
+  ],
+  [
+    'Can you show examples relevant to our specific industry before we sign?',
+    'Sometimes. If we have a shareable example we will show it. If not, we will say so and walk through a similar technical pattern instead of presenting work we did not do.',
+  ],
+  [
+    'Who owns the repository and live deployment once a project ships?',
+    'You do, once the agreed fee is paid. The repository, hosting and domain are placed in your accounts, while third-party libraries and services keep their own terms.',
+  ],
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'CollectionPage', '@id': `${URL}#webpage`, url: URL, name: 'Web, SEO & CRM Case Studies', description: DESCRIPTION },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.siyaradigitals.com' },
+        { '@type': 'ListItem', position: 2, name: 'Case Studies', item: URL },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+};
+
+const wrap = 'mx-auto max-w-6xl px-5 sm:px-8';
+const h2 = 'max-w-3xl font-serif text-3xl leading-tight sm:text-4xl';
+const lead = 'mt-4 max-w-2xl text-base leading-7 opacity-80';
+const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B08D57]';
+const primary = `inline-block rounded-md bg-[#B08D57] px-6 py-3 font-semibold text-[#141414] ${focus}`;
+const secondary = `inline-block rounded-md border border-current px-6 py-3 font-semibold ${focus}`;
+const inline = `font-semibold underline underline-offset-4 ${focus}`;
+
+function Actions() {
   return (
-    <div className="min-h-screen bg-[#070A09] text-[#F3EFE3] pt-32 pb-24">
-      <JsonLd schema={schemaGraph} />
+    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={primary}>
+        Discuss a project on WhatsApp
+      </a>
+      <Link href="/free-audit" className={secondary}>
+        Request a free audit
+      </Link>
+    </div>
+  );
+}
 
-      {/* 1. HERO */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="max-w-4xl">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-4">
-            VERIFIABLE ARCHITECTURE BREAKDOWNS
-          </span>
-          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal text-[#F3EFE3] leading-[1.08] tracking-tight mb-6">
-            Engineering &amp; Growth Case Studies
-          </h1>
-          <p className="font-sans text-base sm:text-lg text-[#ECE7D8]/85 leading-relaxed mb-8 font-light max-w-3xl">
-            No inflated revenue claims or stock-photo testimonials. Below are three real technical architectures built by Siyara Innovations across Next.js SSR/GEO, custom PostgreSQL lead CRMs, and Jaipur Map Pack attribution.
+export default function CaseStudiesPage() {
+  return (
+    <div className="bg-[#F7F3EA] text-[#141414]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
+
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} pt-28 pb-20 sm:pt-36 sm:pb-28`}>
+          <p className="text-sm font-semibold tracking-widest text-[#C7C7C7]">
+            SHIPPED SYSTEMS & ARCHITECTURE TEARDOWNS • VERIFIED WORK
           </p>
+          <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-tight sm:text-6xl">
+            Shipped Websites, Custom CRMs and Technical SEO Systems
+          </h1>
+          <div className="mt-6 max-w-2xl space-y-4 text-lg leading-8">
+            <p>
+              This is the Siyara Innovations portfolio without inflated badges. For each system we
+              set out the problem, what we built and what you can check for yourself.
+            </p>
+            <p>
+              Some of it is our own, and we say so. Private client work stays private.
+            </p>
+          </div>
+          <Actions />
+          <ul className="mt-12 grid border-t border-[#B08D57] sm:grid-cols-2 lg:grid-cols-4">
+            {trust.map((item) => (
+              <li key={item} className="border-b border-[#B08D57]/40 py-4 pr-4 text-sm font-medium">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-          <div className="flex flex-wrap items-center gap-3.5">
-            <Link
-              href="/free-audit"
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-lg"
-            >
-              <span>Request Free Audit</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/work"
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#0D1412] hover:bg-[#152D24] border border-[#D9B45F]/40 hover:border-[#D9B45F] text-[#F3EFE4] rounded-full"
-            >
-              <span>View Portfolio Showcases</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Why we publish architecture teardowns instead of percentage badges</h2>
+        <div className="mt-10 grid gap-8 md:grid-cols-3">
+          {reasons.map((r) => (
+            <article key={r.title} className="border-t-4 border-[#0F3D2E] pt-5">
+              <h3 className="font-serif text-xl">{r.title}</h3>
+              <p className="mt-3 leading-7">{r.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Four shipped systems and teardowns</h2>
+          <p className={lead}>
+            Including a custom PostgreSQL CRM case study, a website migration and a technical SEO and
+            sitemap architecture example.
+          </p>
+          <div className="mt-10 divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+            {systems.map((s) => (
+              <article key={s.name} className="grid gap-4 py-10 md:grid-cols-[1fr_2fr] md:gap-10">
+                <div>
+                  <h3 className="font-serif text-2xl">{s.name}</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#0F3D2E]">{s.stack}</p>
+                </div>
+                <dl className="space-y-4 leading-7">
+                  <div>
+                    <dt className="font-semibold">Problem solved</dt>
+                    <dd>{s.problem}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-semibold">System shipped</dt>
+                    <dd>{s.shipped}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-semibold">What you can inspect</dt>
+                    <dd>{s.inspect}</dd>
+                    {s.links.length > 0 && (
+                      <dd className="mt-2 flex flex-wrap gap-6">
+                        {s.links.map(([href, label]) => (
+                          <a key={href} href={href}
+                            target={href.startsWith('http') ? '_blank' : undefined}
+                            rel={href.startsWith('http') ? 'noopener noreferrer' : undefined} className={inline}>{label}</a>
+                        ))}
+                      </dd>
+                    )}
+                  </div>
+                </dl>
+              </article>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* 2. CASE STUDIES */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto space-y-8 mb-16 sm:mb-20">
-        {caseStudies.map((study) => {
-          const Icon = study.icon;
-          return (
-            <article
-              key={study.id}
-              className="p-7 sm:p-10 rounded-3xl bg-[#0D1412] border border-[#0C6B52]/35 hover:border-[#D9B45F]/40 transition-colors"
-            >
-              <div className="flex flex-wrap items-center gap-3 mb-5">
-                <div className="w-10 h-10 rounded-xl bg-[#063C2D]/70 border border-[#D9B45F]/30 flex items-center justify-center text-[#D9B45F]">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <span className="text-xs font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase">
-                  Case Study {study.id} · {study.tag}
-                </span>
-              </div>
-
-              <h2 className="font-serif text-2xl sm:text-3xl text-[#F3EFE3] mb-6">
-                {study.title}
-              </h2>
-
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
-                <div className="p-5 rounded-2xl bg-[#070A09]/70 border border-[#0C6B52]/20">
-                  <h3 className="text-xs font-sans font-semibold tracking-[0.18em] text-[#D9B45F] uppercase mb-2.5">
-                    The Challenge
-                  </h3>
-                  <p className="font-sans text-sm text-[#9D9B91] font-light leading-relaxed">
-                    {study.challenge}
-                  </p>
-                </div>
-
-                <div className="p-5 rounded-2xl bg-[#070A09]/70 border border-[#0C6B52]/20">
-                  <h3 className="text-xs font-sans font-semibold tracking-[0.18em] text-[#D9B45F] uppercase mb-2.5">
-                    Architecture Built
-                  </h3>
-                  <p className="font-sans text-sm text-[#9D9B91] font-light leading-relaxed">
-                    {study.architecture}
-                  </p>
-                </div>
-
-                <div className="p-5 rounded-2xl bg-[#070A09]/70 border border-[#0C6B52]/20">
-                  <h3 className="text-xs font-sans font-semibold tracking-[0.18em] text-[#19A878] uppercase mb-2.5">
-                    Engineering Outcome
-                  </h3>
-                  <ul className="space-y-2">
-                    {study.outcome.map((point) => (
-                      <li
-                        key={point}
-                        className="flex items-start gap-2 text-xs sm:text-sm text-[#ECE7D8]/85 font-light"
-                      >
-                        <CheckCircle2 className="w-4 h-4 text-[#19A878] shrink-0 mt-0.5" />
-                        <span>{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              <Link
-                href={study.link.href}
-                className="inline-flex items-center gap-2 text-xs font-sans font-semibold tracking-[0.16em] uppercase text-[#D9B45F] hover:text-[#F3EFE3] transition-colors"
-              >
-                <span>{study.link.label}</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </Link>
-            </article>
-          );
-        })}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>How we verify every build before handover</h2>
+        <div className="mt-10 overflow-x-auto border border-[#141414]">
+          <table className="w-full min-w-[680px] border-collapse bg-white text-left">
+            <caption className="sr-only">Verification gates before handover</caption>
+            <thead className="bg-[#141414] text-[#F7F3EA]">
+              <tr>
+                {['Verification Gate', 'What We Check', 'Pass Standard'].map((h) => (
+                  <th key={h} scope="col" className="p-4 font-semibold">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {gates.map(([gate, check, pass]) => (
+                <tr key={gate} className="border-t border-[#C7C7C7] align-top">
+                  <th scope="row" className="p-4 font-semibold whitespace-nowrap">{gate}</th>
+                  <td className="p-4">{check}</td>
+                  <td className="p-4">{pass}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
-      {/* 3. CTA */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#063C2D] via-[#071E18] to-[#070A09] border border-[#D9B45F]/40 text-center">
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal mb-4">
-            Want this architecture applied to your business?
-          </h2>
-          <p className="font-sans text-sm sm:text-base text-[#ECE7D8]/80 max-w-xl mx-auto mb-8 font-light leading-relaxed">
-            Start with a free 5-minute video audit, review our transparent ₹ pricing, or book a direct discovery call.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
-            <Link
-              href="/free-audit"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-bold tracking-[0.16em] uppercase bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] text-[#F3EFE4] rounded-full"
-            >
-              <span>Free 5-Min Audit</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/pricing"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-semibold tracking-[0.16em] uppercase bg-[#0D1412] hover:bg-[#152D24] border border-[#D9B45F]/40 text-[#F3EFE4] rounded-full"
-            >
-              <span>View Pricing</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <a
-              href={siteConfig.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-semibold tracking-[0.16em] uppercase bg-[#0D1412] hover:bg-[#152D24] border border-[#0C6B52]/50 text-[#F3EFE4] rounded-full"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>WhatsApp</span>
-            </a>
+      <section className="bg-[#141414] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Five steps to a shipped system</h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-5 md:gap-5">
+            {steps.map(([title, body], i) => (
+              <li key={title} className="border-t border-[#B08D57] pt-4">
+                <span className="font-serif text-3xl text-[#B08D57]">0{i + 1}</span>
+                <h3 className="mt-3 font-semibold">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#C7C7C7]">{body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>What you can ask to see on a discovery call</h2>
+        <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+          {callItems.map(([title, body]) => (
+            <li key={title} className="border-b border-[#C7C7C7] py-5">
+              <h3 className="font-semibold">{title}</h3>
+              <p className="mt-1 leading-7">{body}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Good fit and not a fit</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {[
+              ['Good fit', goodFit, 'border-[#0F3D2E]'],
+              ['Not a fit', badFit, 'border-[#C7C7C7]'],
+            ].map(([title, items, border]) => (
+              <div key={title} className={`border-2 p-6 sm:p-8 ${border}`}>
+                <h3 className="font-serif text-2xl">{title}</h3>
+                <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
+        </div>
+      </section>
+
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Questions about our work</h2>
+        <div className="mt-10 max-w-3xl divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+          {faqs.map(([q, a]) => (
+            <div key={q} className="py-6">
+              <h3 className="font-serif text-xl">{q}</h3>
+              <p className="mt-3 leading-7">{a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Ask us to show you the working system</h2>
+          <p className="mt-4 max-w-2xl leading-7">
+            Tell us what you want built and which part you would like to inspect first.
+          </p>
+          <Actions />
+          <nav aria-label="Related pages" className="mt-12 border-t border-[#B08D57] pt-6">
+            <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm underline underline-offset-4">
+              <li><Link href="/pricing" className={focus}>Pricing</Link></li>
+              <li><Link href="/free-audit" className={focus}>Free audit</Link></li>
+              <li><Link href="/best-seo-agency-jaipur" className={focus}>SEO agency in Jaipur</Link></li>
+              <li><Link href="/nextjs-development-agency-india" className={focus}>Next.js development</Link></li>
+              <li><Link href="/white-label-partner" className={focus}>For agencies</Link></li>
+              <li><Link href="/services/ai-automation-crm" className={focus}>AI automation and CRM</Link></li>
+              <li><Link href="/contact" className={focus}>Contact Siyara</Link></li>
+            </ul>
+          </nav>
         </div>
       </section>
     </div>
