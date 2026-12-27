@@ -45,6 +45,8 @@ const tables = [
       ['WordPress / Wix / Webflow to Next.js Migration', '2 - 4 weeks', '₹45,000 - ₹1,50,000', '$850 - $3,000'],
       ['Shopify D2C Storefront', '2 - 3 weeks', '₹45,000 - ₹1,10,000', '$850 - $2,000'],
       ['Custom Next.js E-Commerce Store', '3 - 5 weeks', '₹85,000 - ₹2,50,000', '$1,500 - $4,500'],
+      ['WooCommerce / Legacy Store Migration', '2 - 4 weeks', '₹50,000 - ₹1,50,000', '$900 - $2,800'],
+      ['Product SEO, Schema & Speed Pack', '1 - 2 weeks', '₹20,000 - ₹55,000', '$400 - $1,000'],
     ],
   },
   {
@@ -57,6 +59,7 @@ const tables = [
       ['Custom PostgreSQL CRM / Internal Portal', '3 - 6 weeks', '₹90,000 - ₹3,50,000', '$1,600 - $6,000'],
       ['SaaS MVP / Client Portal', '4 - 8 weeks', '₹1,50,000 - ₹5,00,000', '$2,800 - $9,000'],
       ['Cross-Platform Mobile App (React Native / PWA)', '6 - 10 weeks', '₹1,80,000 - ₹5,50,000', '$3,200 - $10,000'],
+      ['API, WhatsApp & Payment Integration Sprint', '1 - 2 weeks', '₹30,000 - ₹85,000', '$550 - $1,600'],
     ],
   },
   {

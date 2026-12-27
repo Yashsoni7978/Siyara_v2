@@ -1,324 +1,389 @@
-import React from 'react';
 import Link from 'next/link';
-import {
-  ArrowUpRight,
-  MessageCircle,
-  Code2,
-  Smartphone,
-  Database,
-  Webhook,
-  BarChart3,
-  ShieldCheck,
-} from 'lucide-react';
-import JsonLd, {
-  buildBreadcrumbs,
-  buildServiceSchema,
-  buildFaqSchema,
-} from '../../../src/components/common/JsonLd';
-import { siteConfig } from '@/data/siteConfig';
+
+const URL = 'https://www.siyaradigitals.com/services/app-development-jaipur';
+const WHATSAPP =
+  'https://wa.me/919587269209?text=Hi%20Siyara%20team%2C%20I%20want%20to%20discuss%20a%20web%20or%20mobile%20app.';
+const DESCRIPTION =
+  'Custom web apps, SaaS MVPs, internal business portals, and React Native mobile apps built in Jaipur with Next.js, PostgreSQL, and full code ownership.';
 
 export const metadata = {
   title: 'Web & Mobile App Development Jaipur',
-  description:
-    'Custom web apps, SaaS MVPs, internal business portals, and React Native mobile apps built in Jaipur with Next.js, PostgreSQL, and full code ownership.',
-  alternates: {
-    canonical: 'https://www.siyaradigitals.com/services/app-development-jaipur',
-  },
+  description: DESCRIPTION,
+  alternates: { canonical: URL },
+  robots: { index: true, follow: true },
   openGraph: {
-    type: 'website',
-    url: 'https://www.siyaradigitals.com/services/app-development-jaipur',
-    siteName: 'Siyara Innovations',
     title: 'Web & Mobile App Development Jaipur | Siyara Innovations',
-    description:
-      'Custom web apps, SaaS MVPs, internal business portals, and React Native mobile apps built in Jaipur with Next.js, PostgreSQL, and full code ownership.',
+    description: DESCRIPTION,
+    url: URL,
+    type: 'website',
     images: [
       {
-        url: 'https://www.siyaradigitals.com/images/siyara_og_image.png',
+        url: '/images/siyara_og_image.png',
         width: 1200,
         height: 630,
-        alt: 'Web & Mobile App Development Jaipur · Siyara Innovations',
+        alt: 'Web and Mobile App Development in Jaipur - Siyara Innovations',
       },
     ],
-    locale: 'en_IN',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Web & Mobile App Development Jaipur | Siyara Innovations',
-    description:
-      'Custom web apps, SaaS MVPs, internal business portals, and React Native mobile apps built in Jaipur with Next.js, PostgreSQL, and full code ownership.',
-    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 
-const deliverables = [
+const trust = [
+  'Next.js & React Native',
+  'PostgreSQL & Prisma Schemas',
+  'Role-Based Auth & APIs',
+  '100% GitHub & Cloud Ownership',
+];
+
+const pains = [
   {
-    icon: Code2,
-    title: '1. Custom Web Apps & SaaS MVPs',
-    desc: 'Fast Next.js and React applications built for founders launching SaaS products, booking portals, or multi-user tools.',
+    title: 'The first version tries to do everything',
+    body: 'Every idea goes into release one. The budget stretches, the date slips and no real user touches the product for months. When they do, half the features turn out to be unnecessary.',
   },
   {
-    icon: Smartphone,
-    title: '2. Cross-Platform Mobile Apps',
-    desc: 'React Native Android and iOS apps as well as installable Progressive Web Apps (PWAs) tuned for everyday Indian mobile networks.',
+    title: 'The business runs on spreadsheets',
+    body: 'Orders, stock, staff tasks and payments live in separate files. People overwrite each other, totals disagree and the owner waits for someone to prepare a report before deciding anything.',
   },
   {
-    icon: Database,
-    title: '3. PostgreSQL Database & Role-Based Auth',
-    desc: 'Clean relational schemas, secure login sessions, and separate permission levels for admins, managers, staff, and clients.',
-  },
-  {
-    icon: Webhook,
-    title: '4. REST APIs, Webhooks & Integrations',
-    desc: 'Direct connections to WhatsApp Business APIs, Razorpay, Google Sheets, and existing third-party software.',
-  },
-  {
-    icon: BarChart3,
-    title: '5. Admin Dashboards & Daily Reporting',
-    desc: 'Clear internal screens for tracking leads, orders, team targets, and CSV or PDF exports without fighting slow spreadsheets.',
-  },
-  {
-    icon: ShieldCheck,
-    title: '6. 100% GitHub & Server Ownership',
-    desc: 'Deployed on your own cloud infrastructure with full source-code handover and zero per-seat SaaS lock-in fees.',
+    title: 'Nobody else can maintain the code',
+    body: 'The old developer holds the server password, there are no setup notes and the database has grown without a plan. A small change becomes a long investigation and switching teams feels impossible.',
   },
 ];
 
-const processSteps = [
+const services = [
   {
-    step: '01',
-    title: 'Scope & Database Schema',
-    desc: 'We document user roles, core screens, API integrations, and PostgreSQL data models before writing production code.',
+    name: 'Internal business portals and admin tools',
+    time: '3 - 5 weeks',
+    body: 'Internal business portal development for orders, staff tasks, approvals, inventory or reports, with role-based access so each person sees what their job needs.',
+    ask: 'Send us: current spreadsheets, user roles and the reports you need.',
   },
   {
-    step: '02',
-    title: 'Clickable Prototype & Architecture',
-    desc: 'You review the screen flow early so there are zero surprises around navigation, mobile usability, or admin controls.',
+    name: 'Custom web apps and SaaS MVPs',
+    time: '4 - 8 weeks',
+    body: 'A Next.js PostgreSQL SaaS MVP with login, the core workflow, an admin view and billing if needed. As an app development company in Jaipur, we keep release one small enough to test.',
+    ask: 'Send us: who the users are and the main job they must finish.',
   },
   {
-    step: '03',
-    title: 'Sprint Builds & QA',
-    desc: 'We ship working milestones on a private staging URL every week, testing authentication, webhooks, and edge cases.',
+    name: 'React Native mobile apps and PWAs',
+    time: '6 - 10 weeks',
+    body: 'React Native mobile app development for Android and iOS from one codebase, or a PWA when a browser-based app is enough. Camera, location and notifications are planned early.',
+    ask: 'Send us: target devices, key screens and offline needs.',
   },
   {
-    step: '04',
-    title: 'Cloud Deploy & Handover',
-    desc: 'We deploy to your cloud server, transfer full GitHub repository ownership, and train your team on daily operations.',
+    name: 'API, WhatsApp and payment integration sprints',
+    time: '1 - 2 weeks',
+    body: 'API and WhatsApp webhook integration, payment gateways and CRM connections, with validation, retries where safe and logs when something fails.',
+    ask: 'Send us: API documents, sandbox access and account owners.',
   },
+];
+
+const pricing = [
+  ['Internal Business Portal / Admin Tool', '3 - 5 weeks', '₹90,000 - ₹2,50,000', '$1,600 - $4,500'],
+  ['Custom Web App / SaaS MVP', '4 - 8 weeks', '₹1,50,000 - ₹5,00,000', '$2,800 - $9,000'],
+  ['Cross-Platform Mobile App (React Native / PWA)', '6 - 10 weeks', '₹1,80,000 - ₹5,50,000', '$3,200 - $10,000'],
+  ['API, WhatsApp & Payment Integration Sprint', '1 - 2 weeks', '₹30,000 - ₹85,000', '$550 - $1,600'],
+];
+
+const steps = [
+  ['Problem & Users', 'We define who uses the product, what they must finish and how you will judge the first release.'],
+  ['Scope & Schema', 'You approve features, exclusions, database structure, integrations, price and timeline.'],
+  ['Build in Slices', 'Working pieces appear on staging so you can correct direction early.'],
+  ['Test Roles & Failures', 'We check permissions, bad input, failed payments or APIs and real devices.'],
+  ['Release & Handover', 'We deploy, help with store submission where needed and hand over code and notes.'],
+];
+
+const checklist = [
+  ['GitHub repository', 'Source code and history under your control, with no secrets committed.'],
+  ['Database and migrations', 'PostgreSQL in your account, with a versioned schema and an export route.'],
+  ['Cloud accounts', 'Hosting, storage and domains billed to you, with access you can revoke.'],
+  ['Store accounts', 'Apple and Google developer accounts registered to your business.'],
+  ['Backups and error logs', 'A backup routine and a place to see what failed and when.'],
+  ['Setup notes', 'How to run, deploy and configure the product for the next developer.'],
+];
+
+const goodFit = [
+  'Founders with a defined problem and early users to test with.',
+  'Jaipur and Indian businesses replacing manual operations.',
+  'Teams with one decision maker who can review work weekly.',
+  'Owners who want code, data and accounts in their name.',
+];
+
+const badFit = [
+  'A simple brochure website with no logins or workflow.',
+  'A copy of a large marketplace or social app on a starter budget.',
+  'Projects where scope cannot be agreed in writing.',
+  'Anyone who needs guaranteed app store approval or user growth.',
 ];
 
 const faqs = [
-  {
-    q: 'Do you build both web applications and Android or iOS mobile apps?',
-    a: 'Yes. We build custom web applications and internal portals in Next.js + PostgreSQL, as well as cross-platform Android and iOS apps in React Native and installable PWAs.',
-  },
-  {
-    q: 'Do we get full ownership of the source code and database after launch?',
-    a: 'Yes, 100%. Upon milestone completion, you receive full ownership of the GitHub repository, source code, and PostgreSQL database on your own cloud accounts.',
-  },
-  {
-    q: 'How long does it take to launch an MVP or internal business portal?',
-    a: 'Focused internal portals and SaaS MVPs typically launch in 4 to 8 weeks from scope sign-off, depending on third-party integrations and user roles.',
-  },
-  {
-    q: 'Can you connect our app to WhatsApp, Razorpay, or existing CRMs?',
-    a: 'Yes. We regularly wire custom apps to WhatsApp webhooks, Razorpay payment gateways, email notifications, and existing CRM or ERP APIs.',
-  },
+  [
+    'Should we build a web app, a PWA, or a React Native mobile app?',
+    'Build a web app for desktop work and easy access by link. Add PWA features if people want it on their home screen. Choose React Native when you need app store presence, reliable notifications or deeper use of the phone. Start with the cheapest option that fits how users behave.',
+  ],
+  [
+    'Who owns the GitHub repository, PostgreSQL database, and cloud accounts?',
+    'You do, once the agreed fee is paid. Your data is yours throughout. We can build inside your accounts from the start, and third-party libraries and services keep their own terms.',
+  ],
+  [
+    'How long does it take to launch a usable SaaS MVP or internal portal?',
+    'An internal portal usually takes 3 - 5 weeks and a SaaS MVP 4 - 8 weeks. Mobile apps take 6 - 10 weeks. These assume a clear scope and timely feedback. Store review and third-party approvals can add time.',
+  ],
+  [
+    'Can you integrate WhatsApp Business webhooks, Razorpay/Stripe, and existing CRMs?',
+    'Yes, where the provider allows it and your account is approved. WhatsApp automation needs the Business Platform and customer consent. Stripe is invite-only for new Indian business accounts. A CRM needs an API, webhook or export we can use.',
+  ],
+  [
+    'How do Apple App Store and Google Play Store submissions work?',
+    'You register developer accounts in your business name and pay the store fees. We prepare the build and listing details and submit with you. Apple and Google review each app and may ask for changes or reject it. Some new Google accounts must complete a testing period first.',
+  ],
+  [
+    'What post-launch support and bug-fix warranty do you include?',
+    'Defects against the agreed scope are fixed at no extra charge for 14 days after launch. New features are quoted separately. Ongoing maintenance can be arranged monthly, with hours and response time written into the agreement.',
+  ],
 ];
 
-export default function AppDevelopmentJaipurPage() {
-  const pageUrl = 'https://www.siyaradigitals.com/services/app-development-jaipur';
-
-  const serviceSchema = {
-    ...buildServiceSchema({
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${URL}#service`,
       name: 'Web App, SaaS and Mobile App Development in Jaipur',
-      serviceType: 'Web & Mobile Application Development',
-      description:
-        'Custom web apps, SaaS MVPs, internal business portals, and React Native mobile apps built in Jaipur with Next.js, PostgreSQL, and full code ownership.',
-      url: pageUrl,
-    }),
-    areaServed: [
-      { '@type': 'City', name: 'Jaipur' },
-      { '@type': 'Country', name: 'India' },
-      'Worldwide',
-    ],
-  };
+      serviceType: 'Web and mobile application development',
+      description: DESCRIPTION,
+      url: URL,
+      provider: { '@type': 'Organization', name: 'Siyara Innovations', url: 'https://www.siyaradigitals.com' },
+      areaServed: ['Jaipur', 'India'],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.siyaradigitals.com' },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.siyaradigitals.com/services' },
+        { '@type': 'ListItem', position: 3, name: 'App Development Jaipur', item: URL },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+};
 
-  const breadcrumbsSchema = buildBreadcrumbs([
-    { name: 'Home', url: 'https://www.siyaradigitals.com' },
-    { name: 'Services', url: 'https://www.siyaradigitals.com/services' },
-    { name: 'Web & Mobile App Development Jaipur', url: pageUrl },
-  ]);
+const wrap = 'mx-auto max-w-6xl px-5 sm:px-8';
+const h2 = 'max-w-3xl font-serif text-3xl leading-tight sm:text-4xl';
+const lead = 'mt-4 max-w-2xl text-base leading-7 opacity-80';
+const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B08D57]';
+const primary = `inline-block rounded-md bg-[#B08D57] px-6 py-3 font-semibold text-[#141414] ${focus}`;
+const secondary = `inline-block rounded-md border border-current px-6 py-3 font-semibold ${focus}`;
+const inline = `font-semibold underline underline-offset-4 ${focus}`;
 
-  const faqSchema = buildFaqSchema(faqs);
-
-  const schemaGraph = {
-    '@context': 'https://schema.org',
-    '@graph': [serviceSchema, breadcrumbsSchema, faqSchema].filter(Boolean),
-  };
-
+function Actions() {
   return (
-    <div className="min-h-screen bg-[#070A09] text-[#F3EFE3] pt-32 pb-24">
-      <JsonLd schema={schemaGraph} />
+    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={primary}>
+        Discuss your app on WhatsApp
+      </a>
+      <Link href="/contact" className={secondary}>
+        Send us your brief
+      </Link>
+    </div>
+  );
+}
 
-      {/* 1. HERO */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="max-w-4xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#063C2D]/60 border border-[#0C6B52]/40 mb-6">
-            <Code2 className="w-3.5 h-3.5 text-[#D9B45F]" />
-            <span className="text-[11px] font-sans font-semibold tracking-[0.2em] text-[#D9B45F] uppercase">
-              Next.js · PostgreSQL · React Native
-            </span>
-          </div>
+export default function AppDevelopmentJaipurPage() {
+  return (
+    <div className="bg-[#F7F3EA] text-[#141414]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
 
-          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal text-[#F3EFE3] leading-[1.08] tracking-tight mb-6">
+      {/* 1. Hero */}
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} pt-28 pb-20 sm:pt-36 sm:pb-28`}>
+          <p className="text-sm font-semibold tracking-widest text-[#C7C7C7]">
+            WEB APPS, SAAS &amp; MOBILE ENGINEERING • JAIPUR &amp; INDIA
+          </p>
+          <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-tight sm:text-6xl">
             Web App, SaaS and Mobile App Development in Jaipur
           </h1>
+          <div className="mt-6 max-w-2xl space-y-4 text-lg leading-8">
+            <p>
+              An app is worth building when it saves real work or lets customers do something they
+              could not before. We help you find the smallest version that proves that.
+            </p>
+            <p>
+              Siyara Innovations offers custom web app development in Jaipur for startups and
+              businesses across India, from internal portals to SaaS products and mobile apps.
+            </p>
+          </div>
+          <Actions />
+          <ul className="mt-12 grid border-t border-[#B08D57] sm:grid-cols-2 lg:grid-cols-4">
+            {trust.map((item) => (
+              <li key={item} className="border-b border-[#B08D57]/40 py-4 pr-4 text-sm font-medium">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-          <p className="font-sans text-base sm:text-lg text-[#ECE7D8]/85 leading-relaxed mb-8 font-light max-w-3xl">
-            Practical software engineering for founders and growing teams who have outgrown spreadsheets and rigid SaaS subscriptions. We build fast web apps, client portals, and mobile apps with clean PostgreSQL databases.
-          </p>
+      {/* 2. Pain points */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>Problems we are usually asked to fix</h2>
+        <p className={lead}>Most app projects start with one of these.</p>
+        <div className="mt-10 grid gap-8 md:grid-cols-3">
+          {pains.map((p) => (
+            <article key={p.title} className="border-t-4 border-[#0F3D2E] pt-5">
+              <h3 className="font-serif text-xl">{p.title}</h3>
+              <p className="mt-3 leading-7">{p.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
 
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2.5 px-8 py-4 text-xs font-bold tracking-[0.16em] uppercase transition-all duration-300 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] rounded-full shadow-xl"
-            >
-              <span>Scope Your Web or Mobile App</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <a
-              href={siteConfig.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 text-xs font-semibold tracking-[0.16em] uppercase transition-all duration-300 bg-[#0D1412] hover:bg-[#152D24] border border-[#D9B45F]/40 hover:border-[#D9B45F] text-[#F3EFE4] rounded-full"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Chat on WhatsApp</span>
-            </a>
+      {/* 3. Services */}
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>What we build</h2>
+          <p className={lead}>Web first where it fits, mobile where the phone matters.</p>
+          <div className="mt-10 divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+            {services.map((s) => (
+              <article key={s.name} className="grid gap-3 py-8 md:grid-cols-[1fr_2fr] md:gap-10">
+                <div>
+                  <h3 className="font-serif text-xl">{s.name}</h3>
+                  <p className="mt-2 font-semibold text-[#0F3D2E]">{s.time}</p>
+                </div>
+                <div className="leading-7">
+                  <p>{s.body}</p>
+                  <p className="mt-2 text-sm font-medium">{s.ask}</p>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* 2. 6 CORE DELIVERABLES */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="mb-10">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            01 : CORE DELIVERABLES
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            6 Core Capabilities We Engineer
-          </h2>
+      {/* 4. Pricing */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>App development pricing</h2>
+        <p className={lead}>Planning ranges. Screens, roles and integrations decide your quote.</p>
+        <div className="mt-10 overflow-x-auto border border-[#141414]">
+          <table className="w-full min-w-[680px] border-collapse bg-white text-left">
+            <caption className="sr-only">App development pricing in INR and USD</caption>
+            <thead className="bg-[#141414] text-[#F7F3EA]">
+              <tr>
+                {['Scope', 'Timeline', 'India (INR)', 'International (USD)'].map((h) => (
+                  <th key={h} scope="col" className="p-4 font-semibold">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {pricing.map(([name, time, inr, usd]) => (
+                <tr key={name} className="border-t border-[#C7C7C7]">
+                  <th scope="row" className="p-4 font-semibold">{name}</th>
+                  <td className="p-4 whitespace-nowrap">{time}</td>
+                  <td className="p-4 whitespace-nowrap">{inr}</td>
+                  <td className="p-4 whitespace-nowrap">{usd}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
+        <p className="mt-4 text-sm leading-6">
+          GST is added where applicable. Cloud hosting, PostgreSQL database, Apple and Google
+          developer accounts and paid APIs are billed directly to your accounts. See{' '}
+          <Link href="/pricing" className={inline}>all pricing</Link>.
+        </p>
+      </section>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {deliverables.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={item.title}
-                className="p-6 sm:p-7 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/40 transition-colors"
-              >
-                <div className="w-10 h-10 rounded-xl bg-[#063C2D]/60 border border-[#D9B45F]/30 flex items-center justify-center mb-5 text-[#D9B45F]">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <h3 className="font-serif text-xl text-[#F3EFE3] mb-3">{item.title}</h3>
-                <p className="font-sans text-sm text-[#9D9B91] leading-relaxed font-light">
-                  {item.desc}
-                </p>
+      {/* 5. Workflow */}
+      <section className="bg-[#141414] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>From problem to release</h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-5 md:gap-5">
+            {steps.map(([title, body], i) => (
+              <li key={title} className="border-t border-[#B08D57] pt-4">
+                <span className="font-serif text-3xl text-[#B08D57]">0{i + 1}</span>
+                <h3 className="mt-3 font-semibold">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#C7C7C7]">{body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 6. Ownership */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>What you own at handover</h2>
+        <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+          {checklist.map(([title, body]) => (
+            <li key={title} className="border-b border-[#C7C7C7] py-5">
+              <h3 className="font-semibold">{title}</h3>
+              <p className="mt-1 leading-7">{body}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* 7. Fit */}
+      <section className="bg-white">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Who this is for, and who it is not for</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {[
+              ['Good fit', goodFit, 'border-[#0F3D2E]'],
+              ['Not a fit', badFit, 'border-[#C7C7C7]'],
+            ].map(([title, items, border]) => (
+              <div key={title} className={`border-2 p-6 sm:p-8 ${border}`}>
+                <h3 className="font-serif text-2xl">{title}</h3>
+                <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+                  {items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
-            );
-          })}
+            ))}
+          </div>
         </div>
       </section>
 
-      {/* 3. 4-STEP BUILD PROCESS */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto mb-16 sm:mb-20">
-        <div className="mb-10">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            02 : HOW WE BUILD
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            4-Step Application Build Process
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
-          {processSteps.map((step) => (
-            <div
-              key={step.step}
-              className="p-6 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/30"
-            >
-              <span className="font-sans text-xs font-semibold tracking-[0.2em] text-[#D9B45F] block mb-3">
-                {step.step}
-              </span>
-              <h3 className="font-serif text-xl text-[#F3EFE3] mb-2.5">{step.title}</h3>
-              <p className="font-sans text-xs sm:text-sm text-[#9D9B91] font-light leading-relaxed">
-                {step.desc}
-              </p>
+      {/* 8. FAQs */}
+      <section className={`${wrap} py-20`}>
+        <h2 className={h2}>App development questions</h2>
+        <div className="mt-10 max-w-3xl divide-y divide-[#C7C7C7] border-y border-[#C7C7C7]">
+          {faqs.map(([q, a]) => (
+            <div key={q} className="py-6">
+              <h3 className="font-serif text-xl">{q}</h3>
+              <p className="mt-3 leading-7">{a}</p>
             </div>
           ))}
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <Link
-            href="/services/ai-automation-crm"
-            className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
-          >
-            <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] mb-1">
-              AI Automation &amp; Custom CRM
-            </h3>
-            <p className="text-xs text-[#9D9B91] font-light">
-              Role-based calling CRMs and WhatsApp lead automation.
-            </p>
-          </Link>
-          <Link
-            href="/case-studies"
-            className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
-          >
-            <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] mb-1">
-              Engineering Case Studies
-            </h3>
-            <p className="text-xs text-[#9D9B91] font-light">
-              Inspect our PostgreSQL CRM and Next.js architecture breakdowns.
-            </p>
-          </Link>
-          <Link
-            href="/pricing"
-            className="p-5 rounded-xl bg-[#0D1412] border border-[#0C6B52]/30 hover:border-[#D9B45F]/50 transition-colors group"
-          >
-            <h3 className="font-serif text-base text-[#F3EFE3] group-hover:text-[#D9B45F] mb-1">
-              Transparent App Pricing
-            </h3>
-            <p className="text-xs text-[#9D9B91] font-light">
-              Custom web apps and portals starting at ₹1,00,000+ (excl. 18% GST).
-            </p>
-          </Link>
         </div>
       </section>
 
-      {/* 4. FAQs */}
-      <section className="px-4 sm:px-8 lg:px-16 max-w-4xl mx-auto">
-        <div className="mb-10">
-          <span className="text-[11px] font-sans font-semibold tracking-[0.22em] text-[#D9B45F] uppercase block mb-3">
-            03 : FREQUENTLY ASKED QUESTIONS
-          </span>
-          <h2 className="font-serif text-2xl sm:text-4xl text-[#F3EFE3] font-normal">
-            App Development FAQs
-          </h2>
-        </div>
-
-        <div className="space-y-4">
-          {faqs.map((faq) => (
-            <div
-              key={faq.q}
-              className="p-6 rounded-2xl bg-[#0D1412] border border-[#0C6B52]/30"
-            >
-              <h3 className="font-serif text-lg text-[#F3EFE3] mb-2.5">{faq.q}</h3>
-              <p className="font-sans text-sm text-[#9D9B91] font-light leading-relaxed">
-                {faq.a}
-              </p>
-            </div>
-          ))}
+      {/* 9. Final CTA */}
+      <section className="bg-[#0F3D2E] text-[#F7F3EA]">
+        <div className={`${wrap} py-20`}>
+          <h2 className={h2}>Describe the one job your app must do well</h2>
+          <p className="mt-4 max-w-2xl leading-7">
+            Tell us who will use it, how they manage today and your target date. We will suggest a
+            sensible first release.
+          </p>
+          <Actions />
+          <nav aria-label="Related pages" className="mt-12 border-t border-[#B08D57] pt-6">
+            <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm underline underline-offset-4">
+              <li><Link href="/services/ai-automation-crm" className={focus}>AI automation and CRM</Link></li>
+              <li><Link href="/nextjs-development-agency-india" className={focus}>Next.js development</Link></li>
+              <li><Link href="/industries/saas-b2b" className={focus}>SaaS and B2B</Link></li>
+              <li><Link href="/case-studies" className={focus}>Case studies</Link></li>
+              <li><Link href="/pricing" className={focus}>Pricing</Link></li>
+              <li><Link href="/contact" className={focus}>Contact Siyara</Link></li>
+            </ul>
+          </nav>
         </div>
       </section>
     </div>
