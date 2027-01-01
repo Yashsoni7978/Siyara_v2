@@ -2,136 +2,207 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
-import { siteConfig } from '@/data/siteConfig';
+import Link from 'next/link';
+import { ArrowDown, ArrowRight } from 'lucide-react';
 
 export default function ServicesHero() {
-  const shouldReduceMotion = useReducedMotion();
-  const easeCustom = [0.16, 1, 0.3, 1];
-
-  const fadeUp = (delayMs = 0) => ({
-    hidden: { opacity: 0, y: shouldReduceMotion ? 0 : 18 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.35, ease: easeCustom },
-    },
-  });
-
   return (
     <section
       id="services-hero"
       aria-label="Services Hero"
-      className="relative min-h-[85svh] pt-32 pb-16 lg:pt-36 lg:pb-20 bg-[#080B0A] text-[#F3EFE4] overflow-hidden flex items-center"
+      className="relative pt-32 pb-24 lg:pt-36 lg:pb-28 bg-[#042119] text-[#F3EFE4] overflow-hidden"
     >
-      {/* Background Atmosphere: Deep Emerald & Obsidian Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#080B0A] via-[#05261C] to-[#041710] pointer-events-none" />
-
-      {/* Subtle Radial Glow */}
+      {/* Subtle architectural grid lines */}
       <div
-        className="absolute top-1/3 right-1/4 -translate-y-1/2 w-[700px] h-[500px] rounded-full pointer-events-none opacity-25"
+        aria-hidden="true"
+        className="absolute inset-0 pointer-events-none opacity-[0.07]"
         style={{
-          background: 'radial-gradient(circle at center, rgba(25, 168, 120, 0.35) 0%, transparent 70%)',
-        }}
-      />
-      <div
-        className="absolute -top-24 left-1/4 w-[500px] h-[300px] rounded-full pointer-events-none opacity-15"
-        style={{
-          background: 'radial-gradient(circle at center, rgba(212, 175, 55, 0.3) 0%, transparent 70%)',
+          backgroundImage:
+            'linear-gradient(to right, rgba(223, 193, 123, 0.45) 1px, transparent 1px), linear-gradient(to bottom, rgba(223, 193, 123, 0.45) 1px, transparent 1px)',
+          backgroundSize: '64px 64px',
         }}
       />
 
-      <div className="max-w-[1360px] mx-auto px-6 sm:px-8 lg:px-12 w-full relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          
-          {/* LEFT COLUMN: Editorial Typography & Actions */}
-          <div className="lg:col-span-7 flex flex-col justify-center min-h-[calc(100svh-160px)] lg:min-h-0">
-            
-            {/* Eyebrow Label */}
-            <motion.div
-              initial={false}
-              animate="visible"
-              variants={fadeUp(150)}
-              className="flex items-center gap-2.5 mb-5 sm:mb-6"
-            >
-              <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.22em] text-[#D4AF37] uppercase">
-                — OUR SERVICES —
+      {/* Soft ambient emerald glow on the right */}
+      <div
+        aria-hidden="true"
+        className="absolute top-1/2 right-0 -translate-y-1/2 translate-x-1/4 w-[660px] h-[660px] rounded-full pointer-events-none"
+        style={{
+          background:
+            'radial-gradient(circle at center, rgba(25, 168, 120, 0.22) 0%, rgba(6, 44, 34, 0.12) 45%, transparent 72%)',
+        }}
+      />
+
+      <div className="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+          {/* LEFT COLUMN (6 cols) */}
+          <div className="lg:col-span-6 flex flex-col items-start">
+            {/* Eyebrow pill (no star/sparkle icons) */}
+            <div className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#062C22]/90 border border-[#DFC17B]/30 mb-6">
+              <span className="font-roboto text-[11px] font-semibold tracking-[0.18em] text-[#DFC17B] uppercase">
+                Our Services · Siyara Innovations
               </span>
-            </motion.div>
+            </div>
 
-            {/* Main Headline */}
-            <motion.h1
-              initial={false}
-              animate="visible"
-              variants={fadeUp(300)}
-              className="font-roboto text-4xl sm:text-5xl lg:text-[54px] xl:text-[60px] font-normal text-[#F3EFE4] leading-[1.1] tracking-tight mb-5 sm:mb-6"
-            >
-              Four services built to<br />
-              bring in{' '}
-              <span className="font-lora italic text-[#E5C378]">consistent enquiries.</span>
-            </motion.h1>
+            <h1 className="font-roboto text-4xl sm:text-5xl lg:text-[54px] font-medium text-[#FFFFFF] leading-[1.06] tracking-tight mb-5">
+              Four services built to bring in{' '}
+              <span className="font-lora italic font-normal text-[#DFC17B]">
+                consistent enquiries.
+              </span>
+            </h1>
 
-            {/* Supporting Copy */}
-            <motion.p
-              initial={false}
-              animate="visible"
-              variants={fadeUp(450)}
-              className="font-lora text-sm sm:text-base lg:text-[17px] text-[#C5D2CE] font-light leading-relaxed max-w-xl mb-8 sm:mb-10"
-            >
-              We build fast custom Next.js websites, fix technical and local SEO, shape clear brand identities, and run tracked social campaigns for businesses across India and worldwide.
-            </motion.p>
+            <p className="font-roboto text-sm sm:text-base lg:text-[17px] text-[#C5D2CE] font-normal leading-relaxed max-w-xl mb-8">
+              Custom Next.js websites, technical SEO, content marketing, social media management,
+              and lead automation built under one roof.
+            </p>
 
-            {/* Dual CTAs */}
-            <motion.div
-              initial={false}
-              animate="visible"
-              variants={fadeUp(600)}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-5"
-            >
-              {/* Primary: Explore All Services */}
-              <a
-                href="#disciplines"
-                className="inline-flex items-center justify-center min-h-[48px] gap-2.5 px-8 py-3.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] text-xs sm:text-sm font-roboto font-bold tracking-[0.14em] rounded-full transition-all duration-300 shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] hover:-translate-y-0.5 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+            {/* CTA Pair */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 w-full sm:w-auto mb-7">
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#DFC17B] hover:bg-[#E7CE93] text-[#042119] font-roboto text-xs sm:text-sm font-bold tracking-[0.04em] transition-all duration-200 shadow-lg hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DFC17B]"
               >
-                <span>Explore All Services</span>
-                <ArrowDown className="w-4 h-4 stroke-[2.5] transition-transform duration-300 group-hover:translate-y-0.5" />
-              </a>
+                <span>Book a Discovery Call</span>
+                <ArrowRight className="w-4 h-4 stroke-[2.2]" />
+              </Link>
 
-              {/* Secondary: Talk to Our Team */}
               <a
-                href={siteConfig.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Talk to our team on WhatsApp"
-                className="inline-flex items-center justify-center min-h-[48px] gap-2.5 px-8 py-3.5 bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] text-xs sm:text-sm font-roboto font-medium tracking-[0.14em] rounded-full transition-all duration-300 shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] hover:-translate-y-0.5 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+                href="#core-services"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#062C22]/85 hover:bg-[#09382C] border border-white/15 hover:border-[#DFC17B]/45 text-[#F3EFE4] font-roboto text-xs sm:text-sm font-medium tracking-[0.04em] transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DFC17B]"
               >
-                <span>Talk to Our Team</span>
-                <ArrowUpRight className="w-4 h-4 stroke-[2] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <span>Explore Services</span>
+                <ArrowDown className="w-4 h-4 stroke-[2]" />
               </a>
-            </motion.div>
+            </div>
 
+            {/* Inline Proof Line */}
+            <p className="font-roboto text-xs text-[#9BB0A5] tracking-wide">
+              Custom Next.js &nbsp;·&nbsp; Technical SEO &amp; AI Search &nbsp;·&nbsp; Content
+              &amp; SMM &nbsp;·&nbsp; Automation
+            </p>
           </div>
 
-          {/* RIGHT COLUMN: Flowing Emerald & Champagne Gold Abstract Artwork */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end relative">
-            <div className="relative w-full max-w-[460px] lg:max-w-none aspect-[4/3] lg:aspect-square rounded-2xl overflow-hidden shadow-2xl bg-[#03150E]/80">
-              <Image
-                src="/images/siyara_hero_artwork.webp"
-                alt="Siyara Innovations flowing emerald and champagne gold luxury abstract visual"
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 550px"
-                className="object-cover object-center"
-                priority
-                fetchPriority="high"
-              />
-              {/* Subtle ambient soft edges */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#080B0A]/70 via-transparent to-transparent pointer-events-none" />
-              <div className="absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/10 pointer-events-none" />
+          {/* RIGHT COLUMN (6 cols): 2x2 Real-Photo Collage */}
+          <div className="lg:col-span-6 relative">
+            <div className="flex justify-end mb-3">
+              <div className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#062C22]/95 border border-[#DFC17B]/35 font-roboto text-[10px] font-semibold tracking-[0.14em] text-[#DFC17B] uppercase shadow-lg">
+                4 Core Services
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {/* 1. Website Design & Next.js */}
+              <div className="relative aspect-[4/3] rounded-xl border border-white/15 shadow-2xl overflow-hidden bg-[#062C22]">
+                <Image
+                  src="/images/about-story-workspace.webp"
+                  alt="Website Design and Next.js engineering workspace"
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 100vw, 280px"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#042119]/90 via-[#042119]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+                  <div>
+                    <div className="font-roboto text-xs font-semibold text-white">
+                      Website Design &amp; Next.js
+                    </div>
+                    <div className="font-roboto text-[10px] text-[#DFC17B] mt-0.5">
+                      98+ Core Web Vitals
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* 2. SEO & AI Search (GEO) with minimal SVG ranking curve */}
+              <div className="relative aspect-[4/3] rounded-xl border border-white/15 shadow-2xl overflow-hidden bg-[#062C22]">
+                <Image
+                  src="/images/blog/website-project-scope-planning.webp"
+                  alt="SEO and AI Search strategy planning"
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 100vw, 280px"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#042119]/90 via-[#042119]/25 to-transparent" />
+                <div className="absolute top-2.5 right-2.5 px-2.5 py-1.5 rounded-lg bg-[#042119]/85 border border-white/15 backdrop-blur-md">
+                  <svg viewBox="0 0 64 24" className="w-12 h-5" aria-hidden="true">
+                    <path
+                      d="M 2 20 C 18 19, 28 13, 40 12 C 50 11, 56 5, 62 2"
+                      fill="none"
+                      stroke="#19A878"
+                      strokeWidth="2.2"
+                      strokeLinecap="round"
+                    />
+                    <circle cx="62" cy="2" r="2.5" fill="#DFC17B" />
+                  </svg>
+                </div>
+                <div className="absolute bottom-3 left-3 right-3">
+                  <div className="font-roboto text-xs font-semibold text-white">
+                    SEO &amp; AI Search (GEO)
+                  </div>
+                  <div className="font-roboto text-[10px] text-[#DFC17B] mt-0.5">
+                    Search &amp; Map Visibility
+                  </div>
+                </div>
+              </div>
+
+              {/* 3. Content & Social Media */}
+              <div className="relative aspect-[4/3] rounded-xl border border-white/15 shadow-2xl overflow-hidden bg-[#062C22]">
+                <Image
+                  src="/images/services/service-content-studio-photo.webp"
+                  alt="Content creation and social media marketing production"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 280px"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#042119]/90 via-[#042119]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <div className="font-roboto text-xs font-semibold text-white">
+                    Content &amp; Social Media
+                  </div>
+                  <div className="font-roboto text-[10px] text-[#DFC17B] mt-0.5">
+                    +140% Organic Reach
+                  </div>
+                </div>
+              </div>
+
+              {/* 4. AI Automation & Custom CRM */}
+              <div className="relative aspect-[4/3] rounded-xl border border-white/15 shadow-2xl overflow-hidden bg-[#062C22]">
+                <Image
+                  src="/images/services/service-automation-crm-photo.webp"
+                  alt="AI automation and custom CRM workflow setup"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 280px"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#042119]/90 via-[#042119]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <div className="font-roboto text-xs font-semibold text-white">
+                    AI Automation &amp; Custom CRM
+                  </div>
+                  <div className="font-roboto text-[10px] text-[#DFC17B] mt-0.5">
+                    5.2× Lead Response
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-
         </div>
+      </div>
+
+      {/* Gentle convex bottom curve transitioning into warm ivory (#F8F6F0) */}
+      <div
+        aria-hidden="true"
+        className="absolute bottom-0 left-0 right-0 overflow-hidden leading-none pointer-events-none"
+      >
+        <svg
+          viewBox="0 0 1440 56"
+          preserveAspectRatio="none"
+          className="w-full h-8 sm:h-12 lg:h-14 block"
+        >
+          <path d="M0,56 L0,20 Q720,64 1440,20 L1440,56 Z" fill="#F8F6F0" />
+        </svg>
       </div>
     </section>
   );

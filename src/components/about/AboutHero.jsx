@@ -1,112 +1,128 @@
 'use client';
 
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { ArrowDown, ArrowRight } from 'lucide-react';
 
 export default function AboutHero() {
-  const shouldReduceMotion = useReducedMotion();
-  const easeCustom = [0.16, 1, 0.3, 1];
-
   return (
-    <section 
-      id="about-hero" 
-      aria-label="About Siyara Innovations Hero"
-      className="relative min-h-[85vh] pt-28 sm:pt-36 lg:pt-40 pb-16 sm:pb-20 lg:pb-24 bg-[#080B0A] text-[#F3EFE4] overflow-hidden flex items-center"
+    <section
+      id="about-hero"
+      aria-label="About Siyara Innovations"
+      className="relative pt-32 pb-20 lg:pt-36 lg:pb-28 bg-[#042119] text-[#F3EFE4] border-b border-white/10 overflow-hidden"
     >
-      {/* Background Atmosphere */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#063C2D]/35 via-[#080B0A] to-[#080B0A] pointer-events-none" />
+      {/* Subtle architectural grid lines */}
       <div
-        className="absolute top-1/4 left-1/4 -translate-x-1/2 w-[600px] h-[600px] rounded-full pointer-events-none opacity-30"
+        aria-hidden="true"
+        className="absolute inset-0 pointer-events-none opacity-[0.07]"
         style={{
-          background: 'radial-gradient(circle at center, rgba(25, 168, 120, 0.2) 0%, transparent 70%)',
+          backgroundImage:
+            'linear-gradient(to right, rgba(223, 193, 123, 0.45) 1px, transparent 1px), linear-gradient(to bottom, rgba(223, 193, 123, 0.45) 1px, transparent 1px)',
+          backgroundSize: '64px 64px',
         }}
       />
-      
-      {/* Architectural Background Lines */}
-      <div className="absolute right-0 top-0 bottom-0 w-1/3 border-l border-[#D4AF37]/10 bg-gradient-to-l from-[#063C2D]/15 to-transparent pointer-events-none hidden lg:block" />
 
-      <div className="max-w-[1360px] mx-auto px-6 sm:px-8 lg:px-12 w-full relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          
-          {/* LEFT COLUMN: Editorial Hero Content */}
-          <div className="lg:col-span-7 flex flex-col justify-center min-h-[calc(100svh-160px)] lg:min-h-0">
-            {/* Section Identifier */}
-            <div className="flex items-center gap-2.5 mb-6 sm:mb-8">
-              <span className="text-xs sm:text-sm font-roboto font-semibold tracking-[0.2em] text-[#D4AF37]">
-                01
-              </span>
-              <span className="text-xs sm:text-sm text-[#D4AF37]/50 font-normal">—</span>
-              <span className="text-[11px] sm:text-xs font-roboto font-bold tracking-[0.22em] text-[#F3EFE4] uppercase">
-                ABOUT SIYARA
-              </span>
+      {/* Soft volumetric emerald glow on the right */}
+      <div
+        aria-hidden="true"
+        className="absolute top-1/2 right-0 -translate-y-1/2 translate-x-1/4 w-[660px] h-[660px] rounded-full pointer-events-none"
+        style={{
+          background:
+            'radial-gradient(circle at center, rgba(25, 168, 120, 0.22) 0%, rgba(6, 44, 34, 0.12) 45%, transparent 72%)',
+        }}
+      />
+
+      <div className="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+          {/* LEFT COLUMN (6 cols) */}
+          <div className="lg:col-span-6 flex flex-col items-start">
+            <div className="mb-5">
+              <div className="font-roboto text-[11px] font-semibold tracking-[0.2em] text-[#DFC17B] uppercase">
+                ABOUT SIYARA INNOVATIONS · JAIPUR, INDIA
+              </div>
+              <div className="font-roboto text-[10px] tracking-[0.24em] text-[#8FA89C] uppercase mt-1.5">
+                26.9124° N, 75.7873° E
+              </div>
             </div>
 
-            {/* Main Headline */}
-            <h1 className="font-lora text-3xl sm:text-5xl lg:text-[52px] xl:text-[58px] font-normal leading-[1.12] sm:leading-[1.1] tracking-tight text-[#F3EFE4] mb-6 sm:mb-8">
-              Custom websites and SEO{' '}
-              <span className="italic text-[#E5C378]">
-                built to bring real enquiries.
+            <h1 className="font-roboto text-4xl sm:text-5xl lg:text-[4rem] font-medium text-[#FFFFFF] leading-[1.06] tracking-tight mb-6">
+              We build fast websites and SEO that bring{' '}
+              <span className="font-lora italic font-normal text-[#DFC17B]">
+                real enquiries.
               </span>
             </h1>
 
-            {/* Brand Introduction — Cleaned of 'digital architecture studio' phrase */}
-            <div className="max-w-xl space-y-4 mb-8 sm:mb-10">
-              <p className="font-lora text-base sm:text-lg text-[#C5D2CE] font-light leading-relaxed">
-                Siyara Innovations unites brand strategy, custom web engineering, and commercial growth systems into one connected discipline.
-              </p>
-              <p className="font-lora text-sm sm:text-base text-[#9D9B91] font-light leading-relaxed">
-                We believe that good businesses should not have to navigate disconnected vendors, fragmented tools, and inconsistent digital execution. We design and engineer cohesive systems built to scale.
-              </p>
-            </div>
+            <p className="font-roboto text-sm sm:text-base lg:text-[17px] text-[#C5D2CE] font-normal leading-relaxed max-w-xl mb-8">
+              Custom Next.js websites, SEO, content marketing, and social media management built
+              under one roof to bring in real enquiries.
+            </p>
 
-            {/* CTAs */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-              <a
-                href="#our-story"
-                className="inline-flex items-center justify-center min-h-[48px] px-8 rounded-full bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] text-xs font-roboto font-bold tracking-[0.16em] uppercase transition-all duration-300 shadow-xl hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] hover:scale-105 active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
-              >
-                <span>OUR STORY</span>
-                <ArrowRight className="w-4 h-4 ml-2" />
-              </a>
+            {/* CTA Pair */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 w-full sm:w-auto mb-8">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center min-h-[48px] px-8 rounded-full bg-[#152D24] hover:bg-[#1C3B30] border border-[#0B5741] hover:border-[#147A5C] text-[#F3EFE4] text-xs font-roboto font-semibold tracking-[0.16em] uppercase transition-all duration-300 shadow-lg hover:shadow-[0_0_16px_rgba(25,168,120,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#19A878]"
+                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#DFC17B] hover:bg-[#E7CE93] text-[#042119] font-roboto text-xs sm:text-sm font-bold tracking-[0.04em] transition-all duration-200 shadow-lg hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DFC17B]"
               >
-                <span>START A PROJECT</span>
-                <ArrowUpRight className="w-4 h-4 ml-2" />
+                <span>Book a Call</span>
+                <ArrowRight className="w-4 h-4 stroke-[2.2]" />
               </Link>
+
+              <a
+                href="#selected-work"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#062C22]/75 hover:bg-[#09382C] border border-white/20 hover:border-[#DFC17B]/50 text-[#F3EFE4] font-roboto text-xs sm:text-sm font-medium tracking-[0.04em] transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DFC17B]"
+              >
+                <span>See Our Work</span>
+                <ArrowDown className="w-4 h-4 stroke-[2]" />
+              </a>
             </div>
+
+            {/* Baseline Metadata */}
+            <p className="font-roboto text-xs text-[#9BB0A5] tracking-wide">
+              Studio in Jaipur &nbsp;·&nbsp; Global Delivery &nbsp;·&nbsp; 50+ Systems Shipped
+              &nbsp;·&nbsp; 99/100 Core Web Vitals
+            </p>
           </div>
 
-          {/* RIGHT COLUMN: Brand Identity Artwork */}
-          <div className="lg:col-span-5 relative flex justify-center items-center">
-            <div className="relative w-full max-w-[440px] aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-[#D4AF37]/25 group bg-[#063C2D]/20">
+          {/* RIGHT COLUMN (6 cols): Minimalist Workspace Photography (No people) */}
+          <div className="lg:col-span-6 relative">
+            <div className="relative aspect-[4/3] sm:aspect-[5/4] rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-[#062C22]">
               <Image
-                src="/images/siyara_hero_artwork.webp"
-                alt="Siyara Innovations Brand Identity & Digital Systems Artwork"
-                priority
-                fetchPriority="high"
+                src="/images/about-story-workspace.webp"
+                alt="Sunlit architectural desk and studio workspace at Siyara Innovations in Jaipur"
                 fill
-                sizes="(max-width: 768px) 100vw, 440px"
-                className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                priority
+                sizes="(max-width: 768px) 100vw, 600px"
+                className="object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#080B0A]/80 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#042119]/65 via-transparent to-[#042119]/25 pointer-events-none" />
 
-              {/* Studio Emblem Badge */}
-              <div className="absolute bottom-5 left-5 right-5 p-4 rounded-2xl bg-[#080B0A]/85 border border-[#D4AF37]/30 backdrop-blur-md">
-                <span className="text-[10px] font-roboto font-semibold tracking-[0.2em] text-[#D4AF37] uppercase block mb-1">
-                  SIYARA INNOVATIONS
+              {/* Top Pill */}
+              <div className="absolute top-4 left-4 z-10 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#042119]/85 border border-[#DFC17B]/35 backdrop-blur-md shadow-lg">
+                <span className="relative flex h-2 w-2" aria-hidden="true">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#DFC17B] opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-[#DFC17B]" />
                 </span>
-                <p className="font-lora text-xs text-[#F3EFE4]/90 font-light leading-snug">
-                  Strategy · Design · Technology · Growth
-                </p>
+                <span className="font-roboto text-[10px] font-semibold tracking-[0.14em] text-[#DFC17B] uppercase">
+                  Jaipur Studio · Global Delivery
+                </span>
+              </div>
+
+              {/* Middle-Left Badge */}
+              <div className="hidden sm:flex absolute bottom-16 left-4 z-10 px-3.5 py-2 rounded-xl bg-[#042119]/85 border border-white/15 backdrop-blur-md shadow-xl items-center gap-2">
+                <span className="font-roboto text-sm font-bold text-[#DFC17B]">50+</span>
+                <span className="font-roboto text-xs text-[#F3EFE4]">Systems Shipped</span>
+              </div>
+
+              {/* Bottom-Right Badge */}
+              <div className="absolute bottom-4 right-4 z-10 px-3.5 py-2 rounded-xl bg-[#042119]/90 border border-white/15 backdrop-blur-md shadow-xl flex items-center gap-2.5">
+                <span className="w-2 h-2 rounded-full bg-[#19A878]" aria-hidden="true" />
+                <span className="font-roboto text-xs font-semibold text-[#F3EFE4]">
+                  99/100 Core Web Vitals
+                </span>
               </div>
             </div>
           </div>
-
         </div>
       </div>
     </section>

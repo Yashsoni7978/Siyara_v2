@@ -26,7 +26,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'About Our Web & SEO Studio | Siyara Innovations',
     description: 'Meet Siyara Innovations—an engineering-led web design, Next.js, technical SEO & branding studio in Jaipur serving businesses across India & worldwide.',
-    images: ['https://www.siyaradigitals.com/images/siyaradigitals_og_image.png'],
+    images: ['https://www.siyaradigitals.com/images/siyara_og_image.png'],
   },
 };
 

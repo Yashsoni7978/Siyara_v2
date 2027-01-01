@@ -1,12 +1,13 @@
 'use client';
 
 import React, { useEffect } from 'react';
-import SectionConnector from '../components/common/SectionConnector.jsx';
 import ServicesHero from '../components/services/ServicesHero.jsx';
 import ServicesDisciplines from '../components/services/ServicesDisciplines.jsx';
-import ServicesGrid from '../components/services/ServicesGrid.jsx';
+import ServicesCapabilities from '../components/services/ServicesCapabilities.jsx';
+import ServicesDeliverables from '../components/services/ServicesDeliverables.jsx';
+import ServicesEngagement from '../components/services/ServicesEngagement.jsx';
 import ServicesProcess from '../components/services/ServicesProcess.jsx';
-import ServicesImpact from '../components/services/ServicesImpact.jsx';
+import ServicesFAQ from '../components/services/ServicesFAQ.jsx';
 import ServicesCTA from '../components/services/ServicesCTA.jsx';
 
 export default function Services() {
@@ -15,35 +16,29 @@ export default function Services() {
   }, []);
 
   return (
-    <div className="bg-[#080B0A] text-[#F3EFE4] selection:bg-[#063C2D] selection:text-[#D4AF37]">
-      {/* 01. HERO (DARK EMERALD / OBSIDIAN) */}
+    <div className="bg-[#042119] text-[#F3EFE4] selection:bg-[#063C2D] selection:text-[#DFC17B]">
+      {/* 01. ASYMMETRIC SPLIT HERO (DARK EMERALD #042119) */}
       <ServicesHero />
 
-      {/* CONNECTOR: DARK → IVORY */}
-      <SectionConnector fromDark={true} />
-
-      {/* 02. EIGHT DISCIPLINES & FEATURED SERVICE (WARM IVORY) */}
+      {/* 02. FOUR FOCUSED SERVICES (WARM IVORY #F8F6F0) */}
       <ServicesDisciplines />
 
-      {/* 03. EXPLORE ALL SERVICES (WARM IVORY) */}
-      <ServicesGrid />
+      {/* 03. SPECIALIZED CAPABILITIES (DEEP EMERALD #042119) */}
+      <ServicesCapabilities />
 
-      {/* CONNECTOR: IVORY → DARK */}
-      <SectionConnector fromDark={false} />
+      {/* 04. DELIVERABLES BREAKDOWN (WARM IVORY #F8F6F0) */}
+      <ServicesDeliverables />
 
-      {/* 04. OUR PROCESS (DEEP EMERALD) */}
+      {/* 05. ENGAGEMENT MODELS (DEEP EMERALD #042119) */}
+      <ServicesEngagement />
+
+      {/* 06. OUR PROCESS 6-STEP TIMELINE (WARM IVORY #F8F6F0) */}
       <ServicesProcess />
 
-      {/* CONNECTOR: DARK → IVORY */}
-      <SectionConnector fromDark={true} />
+      {/* 07. METRICS STRIP & FAQS (SOFT SAND #F3EFE6) */}
+      <ServicesFAQ />
 
-      {/* 05. IMPACT / REAL RESULTS (WARM IVORY) */}
-      <ServicesImpact />
-
-      {/* CONNECTOR: IVORY → DARK */}
-      <SectionConnector fromDark={false} />
-
-      {/* 06. FINAL CTA: READY TO ELEVATE YOUR BRAND? (DEEP EMERALD) */}
+      {/* 08. BOTTOM CTA (DARK EMERALD #042119) */}
       <ServicesCTA />
     </div>
   );
